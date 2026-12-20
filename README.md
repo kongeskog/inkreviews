@@ -28,3 +28,8 @@ Run locally with any static server:
 ```bash
 python3 -m http.server 8080
 ```
+
+## License
+
+Source code is licensed under the [MIT License](LICENSE). The bundled solidarity ring artwork (`assets/turtle-spirit-level-ring.webp`) was originally shared by `@wander` in [Mudita Forum Topic 16884, Post #26](https://forum.mudita.com/t/mudita-big-tech-but-make-it-calm-an-independent-investigation/16884/26) for community profile pictures.
+

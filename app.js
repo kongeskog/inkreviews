@@ -218,6 +218,8 @@
       tsDry: "🏜️ Dry Shell (μ=0.20)",
       tsCurious: "🐢 Turtle: Curious",
       tsNapping: "😴 Turtle: Napping",
+      tsPolishOn: "🇵🇱 Polish Turtle: ON",
+      tsPolishOff: "🇵🇱 Polish Turtle: OFF",
       tsHold: (cur, best, drops) => `Hands-free 0.0°: ${cur}s (Best: ${best}s) · Drops: ${drops}`,
       tsStateStick: (mu) => `STICK · μ=${mu}`,
       tsStateSlip: (mu) => `SLIPPING! · μ=${mu}`,
@@ -357,6 +359,8 @@
       tsDry: "🏜️ Sucha skorupa (μ=0,20)",
       tsCurious: "🐢 Żółw: Ciekawski",
       tsNapping: "😴 Żółw: Drzemie",
+      tsPolishOn: "🇵🇱 Polski Żółw: WŁ.",
+      tsPolishOff: "🇵🇱 Polski Żółw: WYŁ.",
       tsHold: (cur, best, drops) => `Bez rąk na 0,0°: ${cur}s (Rekord: ${best}s) · Upadki: ${drops}`,
       tsStateStick: (mu) => `TRZYMA · μ=${mu}`,
       tsStateSlip: (mu) => `ŚLIZGA SIĘ! · μ=${mu}`,
@@ -1343,6 +1347,7 @@
       time: 0,
       wetShell: true,
       curiousTurtle: true,
+      polishTurtle: true,
       mode: "contact", // "contact" | "fallen"
       // Bar state on shell
       theta: 0.018,    // slight initial tilt (~1.0°) so it immediately starts teetering
@@ -1402,11 +1407,21 @@
       "próbowałeś przez ADB?",
       "zero przeczytanych słów."
     ];
+    const quipsPolishTurtle = [
+      "o kurczę! krzywo o 47°!",
+      "na spokojnie — czas na pierogi.",
+      "moja skorupa nie jest płaska, kolego!",
+      "FENG.99.99 zatwierdzone! 🇵🇱",
+      "spokojnie jak w Warszawie.",
+      "zero słów przeczytane, ale herbata ciepła."
+    ];
 
     function sayQuip(customEn, customPl, dur = 3.2) {
       const pl = state.lang === "pl";
       if (customEn) {
-        sim.speechText = pl ? (customPl || customEn) : customEn;
+        sim.speechText = (pl || sim.polishTurtle) ? (customPl || customEn) : customEn;
+      } else if (sim.polishTurtle) {
+        sim.speechText = quipsPolishTurtle[Math.floor(Math.random() * quipsPolishTurtle.length)];
       } else {
         const list = pl ? quipsPl : quipsEn;
         sim.speechText = list[Math.floor(Math.random() * list.length)];
@@ -1790,6 +1805,81 @@
       ctx.lineTo(W, GROUND_Y);
       ctx.stroke();
 
+      // Polish pond props when Polish Turtle (Żółw Staszek) is ON: waving 🇵🇱 flag & tiny steaming pieróg!
+      if (sim.polishTurtle) {
+        ctx.save();
+        // Little flagpole on far-left stone bank
+        const fx = 42, fy = GROUND_Y;
+        ctx.strokeStyle = ink;
+        ctx.lineWidth = 2.4;
+        ctx.beginPath();
+        ctx.moveTo(fx, fy);
+        ctx.lineTo(fx, fy - 76);
+        ctx.stroke();
+        ctx.fillStyle = "#ffd400";
+        ctx.beginPath();
+        ctx.arc(fx, fy - 78, 3.2, 0, Math.PI * 2);
+        ctx.fill(); ctx.stroke();
+        // Gently waving Polish flag (white top, crimson #DC143C bottom)
+        const wave = Math.sin(sim.time * 4.2) * 3.5;
+        const fw = 42, fh = 26;
+        // White top half
+        ctx.fillStyle = "#ffffff";
+        ctx.beginPath();
+        ctx.moveTo(fx, fy - 75);
+        ctx.quadraticCurveTo(fx + fw * 0.5, fy - 75 - wave, fx + fw, fy - 75 + wave * 0.7);
+        ctx.lineTo(fx + fw, fy - 75 + fh / 2 + wave * 0.7);
+        ctx.quadraticCurveTo(fx + fw * 0.5, fy - 75 + fh / 2 - wave, fx, fy - 75 + fh / 2);
+        ctx.closePath();
+        ctx.fill();
+        // Crimson bottom half
+        ctx.fillStyle = "#dc143c";
+        ctx.beginPath();
+        ctx.moveTo(fx, fy - 75 + fh / 2);
+        ctx.quadraticCurveTo(fx + fw * 0.5, fy - 75 + fh / 2 - wave, fx + fw, fy - 75 + fh / 2 + wave * 0.7);
+        ctx.lineTo(fx + fw, fy - 75 + fh + wave * 0.7);
+        ctx.quadraticCurveTo(fx + fw * 0.5, fy - 75 + fh - wave, fx, fy - 75 + fh);
+        ctx.closePath();
+        ctx.fill();
+        // Crisp outline
+        ctx.strokeStyle = "#111111";
+        ctx.lineWidth = 1.6;
+        ctx.beginPath();
+        ctx.moveTo(fx, fy - 75);
+        ctx.quadraticCurveTo(fx + fw * 0.5, fy - 75 - wave, fx + fw, fy - 75 + wave * 0.7);
+        ctx.lineTo(fx + fw, fy - 75 + fh + wave * 0.7);
+        ctx.quadraticCurveTo(fx + fw * 0.5, fy - 75 + fh - wave, fx, fy - 75 + fh);
+        ctx.closePath();
+        ctx.stroke();
+
+        // Tiny calm pieróg on a dish at far-right pond bank
+        const px = 634, py = GROUND_Y;
+        ctx.fillStyle = dark ? "#2f2e29" : "#ffffff";
+        ctx.strokeStyle = ink;
+        ctx.lineWidth = 1.8;
+        ctx.beginPath();
+        ctx.ellipse(px, py - 2, 22, 5, 0, 0, Math.PI * 2);
+        ctx.fill(); ctx.stroke();
+        // Crescent pieróg dumpling
+        ctx.fillStyle = "#f2d8a7";
+        ctx.beginPath();
+        ctx.arc(px, py - 5, 13, Math.PI, 0, false);
+        ctx.quadraticCurveTo(px, py - 1, px - 13, py - 5);
+        ctx.closePath();
+        ctx.fill(); ctx.stroke();
+        // Subtle steam wisps
+        ctx.strokeStyle = muted;
+        ctx.lineWidth = 1.2;
+        for (let s = -1; s <= 1; s += 2) {
+          const st = Math.sin(sim.time * 3 + s) * 2.5;
+          ctx.beginPath();
+          ctx.moveTo(px + s * 5, py - 21);
+          ctx.quadraticCurveTo(px + s * 5 + st, py - 29, px + s * 5 - st, py - 36);
+          ctx.stroke();
+        }
+        ctx.restore();
+      }
+
       // Draw Turtle (transformed by live breathing & tilt phi)
       const piv = shellPivotWorld();
       const pivPx = worldToCanvas(piv.x, piv.y);
@@ -1854,6 +1944,42 @@
         ctx.fill();
       }
 
+      // Cute Polish white-and-red scarf around Staszek's neck!
+      if (sim.polishTurtle) {
+        const scarfWave = Math.sin(sim.time * 4.5) * 3;
+        ctx.save();
+        // Fluttering tail hanging down from neck
+        ctx.fillStyle = "#ffffff";
+        ctx.strokeStyle = "#111111";
+        ctx.lineWidth = 1.6;
+        ctx.beginPath();
+        ctx.moveTo(132, 0);
+        ctx.lineTo(143 + scarfWave, 15);
+        ctx.lineTo(136 + scarfWave, 17);
+        ctx.lineTo(126, 2);
+        ctx.closePath();
+        ctx.fill(); ctx.stroke();
+        ctx.fillStyle = "#dc143c";
+        ctx.beginPath();
+        ctx.moveTo(138, 0);
+        ctx.lineTo(150 + scarfWave, 16);
+        ctx.lineTo(143 + scarfWave, 18);
+        ctx.lineTo(132, 2);
+        ctx.closePath();
+        ctx.fill(); ctx.stroke();
+        // Neck collar wrap (white top band + crimson red bottom band)
+        ctx.save();
+        ctx.translate(135, -7 - peekLift * 0.25);
+        ctx.rotate(-0.22);
+        ctx.fillStyle = "#ffffff";
+        ctx.fillRect(-6, -11, 13, 11);
+        ctx.fillStyle = "#dc143c";
+        ctx.fillRect(-6, 0, 13, 11);
+        ctx.strokeRect(-6, -11, 13, 22);
+        ctx.restore();
+        ctx.restore();
+      }
+
       // Strictly Convex Carapace Shell drawn directly from the EXACT physics LUT!
       ctx.beginPath();
       for (let i = 0; i < lut.length; i++) {
@@ -1897,6 +2023,22 @@
           ctx.ellipse(dp.x * PX_PER_M, -dp.y * PX_PER_M + 8, 9, 2.8, da, 0, Math.PI * 2);
           ctx.fill();
         });
+      }
+      // Subtle Polish PL emblem badge on rear shell flank
+      if (sim.polishTurtle) {
+        ctx.save();
+        ctx.fillStyle = "#ffffff";
+        ctx.fillRect(-16, -34, 32, 10);
+        ctx.fillStyle = "#dc143c";
+        ctx.fillRect(-16, -24, 32, 10);
+        ctx.strokeStyle = "#111111";
+        ctx.lineWidth = 1.6;
+        ctx.strokeRect(-16, -34, 32, 20);
+        ctx.fillStyle = "#111111";
+        ctx.font = "800 8px ui-monospace, monospace";
+        ctx.textAlign = "center";
+        ctx.fillText("PL", 0, -26);
+        ctx.restore();
       }
       ctx.restore();
 
@@ -2004,7 +2146,8 @@
       ctx.font = "11px ui-monospace, SFMono-Regular, Menlo, monospace";
       ctx.fillStyle = muted;
       ctx.fillText(
-        sim.wetShell ? "H2O KERATIN (μ=0.11)" : "DRY SCUTE (μ=0.20)",
+        (sim.polishTurtle ? "ŻÓŁW STASZEK (PL) · " : "") +
+          (sim.wetShell ? "H2O KERATIN (μ=0.11)" : "DRY SCUTE (μ=0.20)"),
         14,
         42
       );
@@ -2055,6 +2198,7 @@
       );
       $("ts-surface-btn").textContent = sim.wetShell ? t.tsWet : t.tsDry;
       $("ts-mood-btn").textContent = sim.curiousTurtle ? t.tsCurious : t.tsNapping;
+      $("ts-polish-btn").textContent = sim.polishTurtle ? t.tsPolishOn : t.tsPolishOff;
       $("inline-turtle-mode-btn").textContent = sim.active ? t.lvlTurtleModeOn : t.lvlTurtleModeOff;
     }
 
@@ -2183,6 +2327,18 @@
         showToast(sim.curiousTurtle
           ? (state.lang === "pl" ? "🐢 Żółw jest ciekawski — zerka na bąbelek i poprawia łapkę!" : "🐢 Turtle is curious — peeks at the bubble and shifts feet!")
           : (state.lang === "pl" ? "😴 Żółw drzemie — tylko delikatny oddech skorupy." : "😴 Turtle is napping — gentle breathing only."));
+      },
+      togglePolish: () => {
+        sim.polishTurtle = !sim.polishTurtle;
+        updateTelemetryUi();
+        if (sim.polishTurtle) {
+          sayQuip("dzień dobry! jestem Staszek! 🇵🇱", "dzień dobry! jestem Staszek! 🇵🇱", 3.0);
+        } else {
+          sayQuip("international turtle mode.", "tryb międzynarodowy żółwia.", 2.4);
+        }
+        showToast(sim.polishTurtle
+          ? (state.lang === "pl" ? "🇵🇱 Polski Żółw Staszek aktywny! Szalik, flaga i pieróg gotowe." : "🇵🇱 Polish Turtle Staszek active! Scarf, waving flag, and pieróg deployed.")
+          : (state.lang === "pl" ? "Polski tryb żółwia wyłączony." : "Polish turtle accessories tucked away."));
       },
       updateUi: updateTelemetryUi,
       bindEvents
@@ -3791,6 +3947,7 @@
   $("ts-reset-btn").onclick = () => turtleSim.reset();
   $("ts-surface-btn").onclick = () => turtleSim.toggleSurface();
   $("ts-mood-btn").onclick = () => turtleSim.toggleMood();
+  $("ts-polish-btn").onclick = () => turtleSim.togglePolish();
   turtleSim.bindEvents();
   $("inline-turtle-inspect-btn").onclick = () => {
     const p22 = state.apps.find((a) => a.id === "mgayden-post-22");
