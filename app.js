@@ -81,7 +81,12 @@
       {
         time: "7:40",
         title: "Chapter 15: Just Push the Skip Button (Post #32)",
-        text: "Pragmatic breakthrough. Thirty one posts and twenty five thousand words into the debate, user jaisgossman asked: cannot you just push the skip button when prompted to sign into InkApps? Worked for me. InkReviews Store now features a working Post thirty two Skip Button right beside the Audi Q8 login wall. End of transmission. Beep boop."
+        text: "Pragmatic breakthrough. Thirty one posts and twenty five thousand words into the debate, user jaisgossman asked: cannot you just push the skip button when prompted to sign into InkApps? Worked for me. InkReviews Store now features a working Post thirty two Skip Button right beside the Audi Q8 login wall. End of chapter fifteen. Beep."
+      },
+      {
+        time: "8:08",
+        title: "Chapter 16: Reading Compliance Warning — Tsk Tsk Tsk (Post #33)",
+        text: "Mandatory reading compliance notice. At post thirty three, the thread was formally scolded: you really should read it. Replying without reading the article first was officially classified as inexcusable intellectual dishonesty. Tsk. Tsk. Tsk. Robot hereby confirms zero words have been read in response to this warning. End of transmission. Beep boop."
       }
     ],
     pl: [
@@ -158,7 +163,12 @@
       {
         time: "7:40",
         title: "Rozdział 15: Wystarczy kliknąć Pomiń (Post #32)",
-        text: "Pragmatyczny przełom. Po trzydziestu jeden postach i dwudziestu pięciu tysiącach słów użytkownik jaisgossman zapytał: czy nie można po prostu kliknąć przycisku Pomiń przy logowaniu? U mnie zadziałało. InkReviews Store posiada teraz prawdziwy przycisk Pomiń z Posta trzydziestego drugiego. Koniec transmisji. Pip bip."
+        text: "Pragmatyczny przełom. Po trzydziestu jeden postach i dwudziestu pięciu tysiącach słów użytkownik jaisgossman zapytał: czy nie można po prostu kliknąć przycisku Pomiń przy logowaniu? U mnie zadziałało. InkReviews Store posiada teraz prawdziwy przycisk Pomiń z Posta trzydziestego drugiego. Koniec rozdziału piętnastego. Pip."
+      },
+      {
+        time: "8:08",
+        title: "Rozdział 16: Obowiązkowe Czytanie — Tsk Tsk Tsk (Post #33)",
+        text: "Komunikat dyscyplinarny. W poście trzydziestym trzecim wątek otrzymał oficjalną naganę: naprawdę powinniście to przeczytać. Odpowiadanie bez przeczytania artykułu zostało sklasyfikowane jako niewybaczalna nieuczciwość intelektualna. Tsk. Tsk. Tsk. Robot potwierdza, że w odpowiedzi na to ostrzeżenie przeczytano dokładnie zero słów. Koniec transmisji. Pip bip."
       }
     ]
   };
@@ -217,7 +227,7 @@
       heroTurtleBtn: "+1 Turtle",
       heroCertBtn: "Demand CTI Reassessment",
       audioHeading: "Listen to InkReviews Store (Robotic Audio Edition)",
-      audioMeta: "Maximum-monotone robot TTS · 15 chapters · Level mentions: 19 (vs. 0 in Depth 1)",
+      audioMeta: "Maximum-monotone robot TTS · 16 chapters · Level mentions: 19 (vs. 0 in Depth 1)",
       audioPlay: "Play Robotic Readout",
       audioPause: "Pause Robot",
       audioResume: "Resume Robot",
@@ -362,7 +372,7 @@
       heroTurtleBtn: "+1 Żółw",
       heroCertBtn: "Żądaj ponownej oceny CTI",
       audioHeading: "Posłuchaj InkReviews Store (Robotyczna wersja audio)",
-      audioMeta: "Maksymalnie monotonny syntezator robota · 15 rozdziałów · Wzmianki o Poziomicy: 19 (vs 0 w Głębokości 1)",
+      audioMeta: "Maksymalnie monotonny syntezator robota · 16 rozdziałów · Wzmianki o Poziomicy: 19 (vs 0 w Głębokości 1)",
       audioPlay: "Uruchom robotyczny odczyt",
       audioPause: "Wstrzymaj robota",
       audioResume: "Wznów robota",
@@ -559,6 +569,13 @@
       desc: "Po 31 postach i 25 000 słów o kontach, żółwiach i poziomicach @jaisgossman zadaje najprostsze pytanie w całym wątku: „Czy nie można po prostu kliknąć przycisku Pomiń przy logowaniu? U mnie zadziałało!”",
       tags: ["Przycisk Pomiń działa!", "Zero logowania Audi Q8", "Pragmatyzm 10/10", "Post #32"]
     },
+    "ally-post-33": {
+      name: "Obowiązkowe Czytanie: Tsk Tsk Tsk (Post #33)",
+      subtitle: "„Naprawdę powinniście to przeczytać. Tsk tsk tsk.” · Kontrola czytelnictwa",
+      gradeLabel: "Tsk Tsk",
+      desc: "W Poście #33 autorka przypomina o zastrzeżeniu „na ten moment” i wystawia wątkowi oficjalną naganę „Tsk tsk tsk” za odpowiadanie bez przeczytania artykułu — co bezpośrednio koliduje z gwarancją 0 przeczytanych słów w ReviewOS R 2.0.0.",
+      tags: ["Tsk Tsk Tsk ☝️", "Quiz z nieczytania", "Konflikt z Błędem #17", "Post #33"]
+    },
     "level-rgb": {
       name: "Poziomica: Edycja Kolor i Wibracja",
       subtitle: "Nielegalne RGB + wibracja przy 0,0°",
@@ -577,8 +594,8 @@
       name: "Robotyczna Edycja Audio",
       subtitle: "Monotonny lektor robota + syntezator Pip-Bip",
       gradeLabel: "Spokój",
-      desc: "Piętnaście rozdziałów z maksymalnie płaskim, beznamiętnym robotycznym odczytem po angielsku i polsku, z sygnałem rozdziału i trybem czystego Pip-Bip.",
-      tags: ["Prawdziwy TTS robota", "15 rozdziałów", "PL i EN", "Działa offline"]
+      desc: "Szesnaście rozdziałów z maksymalnie płaskim, beznamiętnym robotycznym odczytem po angielsku i polsku, z sygnałem rozdziału i trybem czystego Pip-Bip.",
+      tags: ["Prawdziwy TTS robota", "16 rozdziałów", "PL i EN", "Działa offline"]
     },
     "google-g-icon": {
       name: "Synchronizacja kalendarza (Sama ikona „G”)",
@@ -948,8 +965,32 @@
       ]
     },
     {
-      id: "level-rgb",
+      id: "ally-post-33",
       depth: 16,
+      glyph: "☝️",
+      name: "Mandatory Reading Enforcement (Post #33)",
+      subtitle: "“You really should read it. Tsk tsk tsk.” · Unread-Reply Compliance",
+      category: "Meta-Reviews",
+      grade: "C",
+      gradeLabel: "Tsk Tsk",
+      words: 50,
+      turtles: false,
+      offline: true,
+      installed: false,
+      system: false,
+      price: "€0",
+      url: "https://forum.mudita.com/t/mudita-big-tech-but-make-it-calm-an-independent-investigation/16884/33",
+      interactive: "post33",
+      desc: "In Post #33, @Allygirl reminds the thread about her “at the moment” caveat and issues an official “Tsk tsk tsk” citation for replying without reading—directly violating ReviewOS R 2.0.0’s core 0-words-read guarantee.",
+      tags: ["Tsk Tsk Tsk ☝️", "Unread Reading Quiz", "Conflicts With Bug #17", "Post #33"],
+      ratings: [
+        { user: "@compliance_hall_monitor", stars: 1, text: "Replying without reading? Tsk tsk tsk! (Rating submitted without reading Post #33.)" },
+        { user: "@bug_17_triage", stars: 5, text: "Tried to comply and read it. Nothing happened. Closed as working as intended." }
+      ]
+    },
+    {
+      id: "level-rgb",
+      depth: 17,
       glyph: "0°",
       name: "Level: Color Buzz Edition",
       subtitle: "Illegal RGB + Haptic Buzz at 0.0°",
@@ -972,7 +1013,7 @@
     },
     {
       id: "inkreviews-system",
-      depth: 17,
+      depth: 18,
       glyph: "IR",
       name: "InkReviews Store (System Store)",
       subtitle: "Cannot Be Uninstalled Through Settings",
@@ -996,7 +1037,7 @@
     },
     {
       id: "robotic-audiobook",
-      depth: 18,
+      depth: 19,
       glyph: "🤖",
       name: "Robotic Audio Edition",
       subtitle: "Ultra-Flat Monotone TTS + Beep-Boop Synth",
@@ -1010,15 +1051,15 @@
       system: false,
       price: "€0",
       interactive: "audio",
-      desc: "Fifteen deadpan chapters read aloud by an aggressively robotic monotone synthesizer (English & Polish) with retro transmission beeps and a Pure Beep-Boop mode.",
-      tags: ["Real Robotic TTS", "15 Chapters", "EN & PL", "Offline Ready"],
+      desc: "Sixteen deadpan chapters read aloud by an aggressively robotic monotone synthesizer (English & Polish) with retro transmission beeps and a Pure Beep-Boop mode.",
+      tags: ["Real Robotic TTS", "16 Chapters", "EN & PL", "Offline Ready"],
       ratings: [
         { user: "@monotone_fan", stars: 5, text: "Sounds like a 1994 fax machine reading a Polish EU grant tender. 10/10." }
       ]
     },
     {
       id: "google-g-icon",
-      depth: 19,
+      depth: 20,
       glyph: "G",
       name: "Calendar Sync (Just the ‘G’ Icon)",
       subtitle: "Off by Default · Commit MOK-8729 Ready",
@@ -1056,12 +1097,13 @@
     adbDisabled: false,
     usbConnected: false,
     ghosting: 0,
-    wordsGenerated: 25448,
+    wordsGenerated: 25498,
     wordsRead: 0,
     levelPledges: 1,
     turtles: 3,
+    tskCount: 3,
     certScore: 99.86,
-    nextDepth: 16,
+    nextDepth: 17,
     snowOn: false,
     avatarRingApplied: false,
     ringRollCall: ["@wander (Post #26)", "@kongeskog 🫡 (Post #27)"],
@@ -1151,6 +1193,22 @@
       if (navigator.vibrate) navigator.vibrate([90, 40, 90]);
       playTone(118, 0.13, "sawtooth", 0.045, 0);
     } catch (_) {}
+  }
+
+  function playTskTsk(speak = false) {
+    // Three disapproving descending robotic finger-wag tones
+    playTone(540, 0.065, "square", 0.03, 0);
+    playTone(430, 0.065, "square", 0.03, 0.14);
+    playTone(320, 0.085, "square", 0.032, 0.28);
+    if (speak && "speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined") {
+      try {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance("Tsk. Tsk. Tsk.");
+        u.pitch = 0.25;
+        u.rate = 0.9;
+        window.speechSynthesis.speak(u);
+      } catch (_) {}
+    }
   }
 
   function addGhosting(amount = 3) {
@@ -3072,6 +3130,7 @@
     if (raw.interactive === "post30") return openPost30Modal(raw);
     if (raw.interactive === "post31") return openPost31Modal(raw);
     if (raw.interactive === "post32") return openPost32Modal(raw);
+    if (raw.interactive === "post33") return openPost33Modal(raw);
 
     openModal(app.name, `
       <p class="app-meta">${pl ? "Głębokość" : "Depth"} ${raw.depth} · ${raw.words.toLocaleString()} ${pl ? "słów" : "words"} · ${pl ? "Ocena" : "Review Score"} ${raw.grade}</p>
@@ -3917,6 +3976,95 @@
     });
   }
 
+  function openPost33Modal(app) {
+    const pl = state.lang === "pl";
+    openModal(pl ? "Post #33 — Kontrola Czytelnictwa: Tsk Tsk Tsk" : "Post #33 — Mandatory Reading Enforcement (Tsk Tsk Tsk)", `
+      <div class="grant-box">
+        <div><strong>☝️ ${pl ? "Status zgodności czytelnictwa:" : "Reading Compliance Status:"}</strong> <code id="p33-meter">${pl ? "WYKRYTO NIEPRZECZYTANĄ ODPOWIEDŹ · TSK TSK TSK" : "UNREAD REPLY DETECTED · TSK TSK TSK"}</code></div>
+        <div><strong>🚨 ${pl ? "Wystawione upomnienia „Tsk”:" : "Official “Tsk” Citations Issued:"}</strong> <strong id="p33-tsk-count">${state.tskCount}</strong> · <span>${pl ? "Przeczytane słowa:" : "Words Read:"} <strong>${state.wordsRead}</strong></span></div>
+        <div class="app-meta" style="margin-top:0.35rem;">${pl
+          ? "Post #33 przypomina, że naprawdę wypada przeczytać artykuł przed odpowiedzią — co wchodzi w otwarty konflikt z Błędem #17 (zamkniętym jako „działa zgodnie ze specyfikacją”)."
+          : "Post #33 reminds the thread that “you really should read it” before replying—directly conflicting with Bug #17 (closed as working as intended)."}</div>
+      </div>
+
+      <p style="margin:0.75rem 0 0.4rem;"><strong>📝 ${pl ? "Obowiązkowy Quiz ze Zrozumienia Tekstu (1 pytanie):" : "Mandatory Reading Comprehension Quiz (1 Question):"}</strong><br>
+      <span class="app-meta">${pl ? "Czy FAQ Kickstartera zawierało sformułowanie „na ten moment” („at the moment”)?" : "Did the Kickstarter FAQ qualify “no app store” with the words “at the moment”?"}</span></p>
+      <div class="card-actions" style="flex-direction:column; align-items:stretch; gap:0.35rem; margin-bottom:0.65rem;">
+        <button type="button" id="p33-q-a" style="justify-content:flex-start; text-align:left;">A) ${pl ? "Tak (strzelam, bo oczywiście nie czytałem)" : "Yes (I didn’t read it, I just guessed)"}</button>
+        <button type="button" id="p33-q-b" style="justify-content:flex-start; text-align:left;">B) ${pl ? "Zapytałem ChatGPT zamiast czytać (Tsk tsk tsk!)" : "I asked ChatGPT instead of reading (Tsk tsk tsk!)"}</button>
+        <button type="button" id="p33-q-c" style="justify-content:flex-start; text-align:left;">C) ${pl ? "Czy w artykule jest chociaż jedna wzmianka o Poziomicy? (Zero!)" : "Does the article mention the Level app even once? (Zero!)"}</button>
+        <button type="button" id="p33-q-d" style="justify-content:flex-start; text-align:left;">D) ${pl ? "Nadal nie mam komputera stacjonarnego (@jen)" : "I still have no desktop computer (@jen)"}</button>
+      </div>
+      <div class="grant-box" id="p33-quiz-result" style="font-family:ui-monospace,monospace; font-size:0.84rem;">
+        ${pl ? "[OCZEKIWANIE NA ODPOWIEDŹ] Wybierz opcję powyżej — licznik przeczytanych słów pozostanie bezpiecznie na 0." : "[AWAITING ANSWER] Pick an option above — ‘Words actually read by humans’ will remain safely at 0."}
+      </div>
+
+      <div class="card-actions">
+        <button type="button" id="p33-try-read-btn" class="primary">${pl ? "📖 Spróbuj faktycznie przeczytać" : "📖 Attempt to Actually Read It"}</button>
+        <button type="button" id="p33-cite-btn">${pl ? "☝️ Wystaw oficjalne „Tsk Tsk Tsk”" : "☝️ Issue Official “Tsk Tsk Tsk” Citation"}</button>
+        <a class="btn" href="${app.url}" rel="noreferrer" target="_blank">${pl ? "Otwórz Post #33 na forum" : "Open Post #33 on Forum"}</a>
+      </div>
+    `, () => {
+      const resultEl = $("p33-quiz-result");
+      const meterEl = $("p33-meter");
+      const countEl = $("p33-tsk-count");
+
+      function bumpTsk(speak) {
+        state.tskCount += 3;
+        countEl.textContent = String(state.tskCount);
+        playTskTsk(speak);
+      }
+
+      $("p33-q-a").onclick = () => {
+        bumpTsk(false);
+        meterEl.textContent = pl ? "TRAFIONO BEZ CZYTANIA · TSK TSK TSK" : "CORRECT GUESS WITHOUT READING · TSK TSK TSK";
+        resultEl.textContent = pl
+          ? "WERDYKT: Technicznie poprawnie, ale bez przeczytania ani jednego akapitu! +3 Tsk. Przeczytane słowa: nadal 0."
+          : "VERDICT: Technically correct, yet zero paragraphs were read! +3 Tsks issued. Words read: still 0.";
+      };
+      $("p33-q-b").onclick = () => {
+        bumpTsk(true);
+        meterEl.textContent = pl ? "WYKRYTO ZRZUT Z CHATGPT · NIEWYBACZALNE" : "CHATGPT SUMMARY DETECTED · INEXCUSABLE";
+        resultEl.textContent = pl
+          ? "WERDYKT: ☝️ Tsk tsk tsk! [truncated] FENG.01.01 [truncated]. Przeczytane słowa: nadal 0."
+          : "VERDICT: ☝️ Tsk tsk tsk! [truncated] FENG.01.01 [truncated]. Words read: still 0.";
+      };
+      $("p33-q-c").onclick = () => {
+        bumpTsk(false);
+        meterEl.textContent = pl ? "AUDYT POZIOMICY PRZYJĘTY (@smuch)" : "LEVEL OMISSION AUDIT NOTED (@smuch)";
+        resultEl.textContent = pl
+          ? "WERDYKT: Zweryfikowano w 47:59 audiobooka — zero wzmianek o Poziomicy. Za to u nas jest 19. Przeczytane słowa: 0."
+          : "VERDICT: Verified across 47:59 of audio — zero Level mentions in Depth 1 (vs. 19 here). Words read: still 0.";
+      };
+      $("p33-q-d").onclick = () => {
+        bumpTsk(false);
+        meterEl.textContent = pl ? "STATUS VIP: NADAL BEZ KOMPUTERA (@jen)" : "VIP STATUS: STILL NO DESKTOP (@jen)";
+        resultEl.textContent = pl
+          ? "WERDYKT: Potwierdzono 0 komputerów stacjonarnych i 0 przeczytanych słów. Zwolniono z kabla USB-C!"
+          : "VERDICT: Verified 0 desktop computers and 0 words read. Permanently exempt from USB-C ADB!";
+      };
+
+      $("p33-try-read-btn").onclick = () => {
+        bumpTsk(true);
+        meterEl.textContent = pl ? "BŁĄD #17: NIC SIĘ NIE STAŁO · TSK TSK TSK" : "BUG #17: NOTHING HAPPENED · TSK TSK TSK";
+        resultEl.textContent = pl
+          ? "Próbowano otworzyć tekst do przeczytania → nic się nie stało (Błąd #17: DZIAŁA ZGODNIE ZE SPECYFIKACJĄ). Tsk. Tsk. Tsk."
+          : "Attempted to load text for reading → nothing happened (Bug #17: WORKING AS INTENDED). Tsk. Tsk. Tsk.";
+        showToast(pl
+          ? "☝️ Tsk tsk tsk! Próba przeczytania zablokowana przez Błąd #17."
+          : "☝️ Tsk tsk tsk! Reading attempt blocked by Bug #17 (working as intended).");
+      };
+
+      $("p33-cite-btn").onclick = () => {
+        bumpTsk(true);
+        meterEl.textContent = pl ? "OFICJALNA NAGANA: TSK TSK TSK" : "OFFICIAL CITATION: TSK TSK TSK";
+        showToast(pl
+          ? `☝️ Tsk tsk tsk! Wystawiono oficjalną naganę #${state.tskCount}. Naprawdę powinniście to przeczytać!`
+          : `☝️ Tsk tsk tsk! Official citation #${state.tskCount} issued. You really should read it!`);
+      };
+    });
+  }
+
   function openMokModal(app) {
     const pl = state.lang === "pl";
     let monoG = false;
@@ -4157,7 +4305,11 @@
         $("new-review-text").value = "";
         updateMetrics();
         renderCatalog();
-        showToast(pl ? "Nieprzeczytana opinia dodana! Liczba przeczytanych słów: nadal 0." : "Unread review published! Still 0 words read.");
+        state.tskCount += 3;
+        playTskTsk(false);
+        showToast(pl
+          ? "Nieprzeczytana opinia dodana! ☝️ Tsk tsk tsk! Liczba przeczytanych słów: nadal 0."
+          : "Unread review published! ☝️ Tsk tsk tsk! Posting without reading? Still 0 words read.");
       };
       $("report-mismatch-btn").onclick = () => {
         showToast(pl ? "Zgłoszenie przyjęte! Nasz 20-osobowy zespół i Chief Snack Officer Misiek zajmą się sprawą." : "Mismatch reported! Our 20-person team + Chief Snack Officer Misiek will review it.");
