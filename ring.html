@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Turtle Spirit Level Avatar Ring Studio — Place your own profile picture underneath @wander’s original 1024×1024 transparent solidarity ring. Runs 100% locally in your browser. Cannot be uninstalled.">
+  <meta property="og:title" content="Turtle Spirit Level Avatar Ring Studio — InkReviews Store">
+  <meta property="og:description" content="Put your own photo underneath @wander’s original 1024×1024 transparent solidarity ring (Post #26). 100% local in-browser PNG export. Cannot be uninstalled.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://inkreviews.vercel.app/ring">
+  <meta property="og:image" content="https://inkreviews.vercel.app/assets/turtle-spirit-level-ring.webp">
+  <title>Avatar Ring Studio — InkReviews Store | ReviewOS R 2.0.0</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <style>
+    .ring-page-card {
+      border: 2px solid var(--line);
+      background: var(--paper);
+      padding: 1.25rem;
+      margin-top: 1.1rem;
+    }
+    .ring-page-grid {
+      display: grid;
+      grid-template-columns: minmax(260px, 340px) 1fr;
+      gap: 1.35rem;
+      align-items: start;
+      margin-top: 0.9rem;
+    }
+    .ring-preview-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .ring-preview-col .ring-canvas {
+      width: 320px;
+      height: 320px;
+      cursor: pointer;
+    }
+    .ring-preview-col .ring-canvas.drag-over {
+      outline: 3px dashed var(--ink);
+      outline-offset: 4px;
+    }
+    .ring-controls-col {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .ring-sliders-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.55rem;
+    }
+    .ring-sliders-row label {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+    .nav-active {
+      background: var(--ink) !important;
+      color: var(--paper) !important;
+    }
+    @media (max-width: 760px) {
+      .ring-page-grid {
+        grid-template-columns: 1fr;
+      }
+      .ring-preview-col .ring-canvas {
+        width: 280px;
+        height: 280px;
+      }
+      .ring-sliders-row {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="eink-canvas">
+  <div class="shell">
+
+    <!-- Hardware / OS Top Bar -->
+    <div class="os-strip" role="region" aria-label="Device status bar">
+      <div class="os-strip-group">
+        <span id="os-signal">4G · ZERO GMS</span>
+        <span id="os-battery">BAT 94% (6 DAYS LEFT)</span>
+        <span id="ghost-status">GHOSTING: 0%</span>
+      </div>
+      <div class="os-strip-group">
+        <button type="button" id="force-refresh-btn" title="Simulate E-Ink full screen refresh">Force Refresh</button>
+      </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="topbar">
+      <div class="brand-wrap">
+        <a class="brand" href="/">InkReviews Store</a>
+        <span class="version-pill">ReviewOS R 2.0.0</span>
+        <span class="version-pill" id="ring-badge-pill">100% CALM · UNREMOVABLE</span>
+      </div>
+      <div class="top-actions">
+        <a class="btn" id="nav-store-link" href="/">← Store</a>
+        <a class="btn nav-active" id="nav-ring-link" href="/ring" aria-current="page">◎ Avatar Ring</a>
+        <button type="button" id="lang-btn" title="Translate page between English and Polish">PL · Polski</button>
+        <button type="button" id="theme-btn">Dark Mode</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="ring-page-card" aria-labelledby="ring-heading">
+        <p class="hero-kicker" id="ring-kicker">Mudita Forum Topic 16884 · Post #26 (@wander) &amp; Post #27 (@kongeskog 🫡)</p>
+        <h1 id="ring-heading" style="margin:0.2rem 0 0.45rem; font-size:1.65rem;">Turtle Spirit Level Avatar Ring Studio</h1>
+        <p class="hero-sub" id="ring-sub" style="margin:0;">For everyone who stands with the Turtle Spirit Level: drop a local photo underneath <strong>@wander’s original 1024×1024 transparent ring</strong> (stays 100% in your browser RAM—never uploaded!), frame it, export a crisp PNG, and remember: <strong>it cannot be uninstalled.</strong></p>
+
+        <div class="ring-page-grid">
+          <div class="ring-preview-col">
+            <canvas id="ring-canvas" class="ring-canvas" width="1024" height="1024" title="Drop a photo here or click to choose a file"></canvas>
+            <div class="app-meta" id="ring-drop-hint">Click canvas or drag &amp; drop a photo anywhere on the ring</div>
+          </div>
+
+          <div class="ring-controls-col">
+            <div class="ring-controls-grid">
+              <label class="app-meta"><span id="lbl-photo">Photo underneath (local only):</span>
+                <input type="file" id="ring-file-input" accept="image/*" class="form-field" style="margin-top:0.25rem; padding:0.35rem;">
+              </label>
+              <label class="app-meta"><span id="lbl-initials">Or initials / emoji:</span>
+                <input type="text" id="ring-initials" class="form-field" maxlength="8" value="🐢" style="margin-top:0.25rem;">
+              </label>
+            </div>
+
+            <div class="ring-sliders-row" id="photo-adjust-row">
+              <label class="app-meta"><span id="lbl-zoom">Zoom: <strong id="val-zoom">1.00×</strong></span>
+                <input type="range" id="ring-zoom" class="level-slider" min="0.8" max="2.6" step="0.02" value="1">
+              </label>
+              <label class="app-meta"><span id="lbl-pan-x">Shift X: <strong id="val-pan-x">0%</strong></span>
+                <input type="range" id="ring-pan-x" class="level-slider" min="-50" max="50" step="1" value="0">
+              </label>
+              <label class="app-meta"><span id="lbl-pan-y">Shift Y: <strong id="val-pan-y">0%</strong></span>
+                <input type="range" id="ring-pan-y" class="level-slider" min="-50" max="50" step="1" value="0">
+              </label>
+            </div>
+
+            <div class="card-actions">
+              <button type="button" id="ring-download-btn" class="primary">Download PNG (1024×1024)</button>
+              <button type="button" id="ring-style-btn">Style: @wander’s Original Ring</button>
+              <button type="button" id="ring-transparent-btn">Transparent Ring Only: OFF</button>
+              <button type="button" id="ring-reset-photo-btn">Reset Photo Framing</button>
+              <button type="button" id="ring-remove-btn">Uninstall Ring</button>
+            </div>
+
+            <div class="grant-box" style="margin:0;">
+              <div><strong id="rollcall-title">🫡 Solidarity Roll Call (“I’m doing my part!” — Post #27):</strong></div>
+              <div id="rollcall-list" class="app-meta" style="margin-top:0.3rem;">@wander (Post #26) · @kongeskog 🫡 (Post #27)</div>
+              <div class="card-actions" style="margin-top:0.6rem;">
+                <button type="button" id="ring-salute-btn">🫡 I’m Doing My Part! (+1 Roll Call)</button>
+                <a class="btn" id="link-p26" href="https://forum.mudita.com/t/mudita-big-tech-but-make-it-calm-an-independent-investigation/16884/26" rel="noreferrer" target="_blank">Original Post #26 (@wander)</a>
+                <a class="btn" id="link-p27" href="https://forum.mudita.com/t/mudita-big-tech-but-make-it-calm-an-independent-investigation/16884/27" rel="noreferrer" target="_blank">Post #27 (@kongeskog 🫡)</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <span id="foot-left">InkReviews Store · ReviewOS R 2.0.0 · Original ring artwork by @wander (Post #26) · MIT-licensed code</span>
+      <span>
+        <a href="/" id="foot-store">Back to InkReviews Store</a> ·
+        <a href="https://github.com/kongeskog/inkreviews" rel="noreferrer" target="_blank">GitHub</a>
+      </span>
+    </footer>
+
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/ring.js"></script>
+</body>
+</html>

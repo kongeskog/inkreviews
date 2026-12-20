@@ -136,6 +136,7 @@
   const i18n = {
     en: {
       pageTitle: "InkReviews Store — More Reviews, Same Calm | ReviewOS R 2.0.0",
+      navRing: "◎ Avatar Ring",
       langBtn: "PL · Polski",
       bat: "BAT 94% (6 DAYS LEFT)",
       sigOn: "4G · ZERO GMS",
@@ -277,6 +278,7 @@
     },
     pl: {
       pageTitle: "InkReviews Store — Więcej recenzji, ten sam spokój | ReviewOS R 2.0.0",
+      navRing: "◎ Ramka Awatara",
       langBtn: "EN · English",
       bat: "BAT 94% (6 DNI PRACY)",
       sigOn: "4G · ZERO GMS",
@@ -2395,6 +2397,7 @@
     const t = T();
     document.documentElement.lang = state.lang;
     document.title = t.pageTitle;
+    $("nav-ring-link").textContent = t.navRing;
     $("lang-btn").textContent = t.langBtn;
     $("os-battery").textContent = t.bat;
     $("os-signal").textContent = state.offline ? t.sigOff : t.sigOn;
@@ -3153,6 +3156,7 @@
         <button type="button" id="p26-download-btn" class="primary">${pl ? "Pobierz PNG (1024×1024)" : "Download PNG (1024×1024)"}</button>
         <button type="button" id="p26-salute-btn">${pl ? "🫡 Robię swoje! (+1 na listę)" : "🫡 I’m Doing My Part! (+1 Roll Call)"}</button>
         <button type="button" id="p26-apply-btn">${state.avatarRingApplied ? (pl ? "Odinstaluj ramkę (Niedostępne)" : "Remove Ring (Unavailable)") : (pl ? "Załóż na przycisk Konta" : "Apply Ring to Account Button")}</button>
+        <a class="btn" href="/ring">${pl ? "Otwórz osobną stronę (/ring)" : "Open Standalone Page (/ring)"}</a>
         <a class="btn" href="${app.url}" rel="noreferrer" target="_blank">${pl ? "Oryginał @wander (Post #26)" : "Original Post #26 (@wander)"}</a>
         <a class="btn" href="https://forum.mudita.com/t/mudita-big-tech-but-make-it-calm-an-independent-investigation/16884/27" rel="noreferrer" target="_blank">${pl ? "Post #27 (@kongeskog 🫡)" : "Post #27 (@kongeskog 🫡)"}</a>
       </div>
