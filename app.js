@@ -76,7 +76,12 @@
       {
         time: "7:10",
         title: "Chapter 14: Open-Source Funding Crisis & The Real Level Tortoise (Posts #30–31)",
-        text: "Breaking double update. At post thirty, user kongeskog ran completely out of zero-euro funding and open-sourced InkReviews Store under the M-I-T License on GitHub, welcoming community pull requests. Six minutes later, at post thirty one, user wander replied directly to smuch with an actual E-Ink Level app featuring a tortoise carrying the bubble vial in one hundred percent calm mode, turning forbidden green at zero point one degrees with a calm haptic buzz. End of transmission. Beep boop."
+        text: "Breaking double update. At post thirty, user kongeskog ran completely out of zero-euro funding and open-sourced InkReviews Store under the M-I-T License on GitHub, welcoming community pull requests. Six minutes later, at post thirty one, user wander replied directly to smuch with an actual E-Ink Level app featuring a tortoise carrying the bubble vial in one hundred percent calm mode, turning forbidden green at zero point one degrees with a calm haptic buzz. End of chapter fourteen. Beep."
+      },
+      {
+        time: "7:40",
+        title: "Chapter 15: Just Push the Skip Button (Post #32)",
+        text: "Pragmatic breakthrough. Thirty one posts and twenty five thousand words into the debate, user jaisgossman asked: cannot you just push the skip button when prompted to sign into InkApps? Worked for me. InkReviews Store now features a working Post thirty two Skip Button right beside the Audi Q8 login wall. End of transmission. Beep boop."
       }
     ],
     pl: [
@@ -148,7 +153,12 @@
       {
         time: "7:10",
         title: "Rozdział 14: Open-Source po braku funduszy i Prawdziwy Żółw Poziomicy (Posty #30–31)",
-        text: "Pilna podwójna aktualizacja. W poście trzydziestym użytkownik kongeskog ogłosił wyczerpanie budżetu zero euro i udostępnił kod InkReviews Store na licencji MIT na GitHubie, zapraszając do pull requestów. Sześć minut później, w poście trzydziestym pierwszym, użytkownik wander odpowiedział smuchowi prawdziwą aplikacją E-Ink Level z żółwiem w trybie sto procent spokoju, która przy zero kropka jeden stopnia świeci zakazaną zielenią i wibruje. Koniec transmisji. Pip bip."
+        text: "Pilna podwójna aktualizacja. W poście trzydziestym użytkownik kongeskog ogłosił wyczerpanie budżetu zero euro i udostępnił kod InkReviews Store na licencji MIT na GitHubie, zapraszając do pull requestów. Sześć minut później, w poście trzydziestym pierwszym, użytkownik wander odpowiedział smuchowi prawdziwą aplikacją E-Ink Level z żółwiem w trybie sto procent spokoju, która przy zero kropka jeden stopnia świeci zakazaną zielenią i wibruje. Koniec rozdziału czternastego. Pip."
+      },
+      {
+        time: "7:40",
+        title: "Rozdział 15: Wystarczy kliknąć Pomiń (Post #32)",
+        text: "Pragmatyczny przełom. Po trzydziestu jeden postach i dwudziestu pięciu tysiącach słów użytkownik jaisgossman zapytał: czy nie można po prostu kliknąć przycisku Pomiń przy logowaniu? U mnie zadziałało. InkReviews Store posiada teraz prawdziwy przycisk Pomiń z Posta trzydziestego drugiego. Koniec transmisji. Pip bip."
       }
     ]
   };
@@ -207,7 +217,7 @@
       heroTurtleBtn: "+1 Turtle",
       heroCertBtn: "Demand CTI Reassessment",
       audioHeading: "Listen to InkReviews Store (Robotic Audio Edition)",
-      audioMeta: "Maximum-monotone robot TTS · 14 chapters · Level mentions: 19 (vs. 0 in Depth 1)",
+      audioMeta: "Maximum-monotone robot TTS · 15 chapters · Level mentions: 19 (vs. 0 in Depth 1)",
       audioPlay: "Play Robotic Readout",
       audioPause: "Pause Robot",
       audioResume: "Resume Robot",
@@ -352,7 +362,7 @@
       heroTurtleBtn: "+1 Żółw",
       heroCertBtn: "Żądaj ponownej oceny CTI",
       audioHeading: "Posłuchaj InkReviews Store (Robotyczna wersja audio)",
-      audioMeta: "Maksymalnie monotonny syntezator robota · 14 rozdziałów · Wzmianki o Poziomicy: 19 (vs 0 w Głębokości 1)",
+      audioMeta: "Maksymalnie monotonny syntezator robota · 15 rozdziałów · Wzmianki o Poziomicy: 19 (vs 0 w Głębokości 1)",
       audioPlay: "Uruchom robotyczny odczyt",
       audioPause: "Wstrzymaj robota",
       audioResume: "Wznów robota",
@@ -542,6 +552,13 @@
       desc: "„Chyba coś zrobiłem 🙃 *buzz*” — @wander odpowiada na prośbę @smuch z Posta #14 prawdziwą minimalistyczną aplikacją Level E-Ink z liniowym żółwiem pod bąbelkiem, który przy 0,1° rozświetla się na zakazaną zieleń.",
       tags: ["100% Calm Mode", "0,1° Zakazana Zieleń", "Prawdziwy *buzz*", "Post #31"]
     },
+    "jaisgossman-post-32": {
+      name: "Wystarczy kliknąć Pomiń (Post #32)",
+      subtitle: "@jaisgossman · „U mnie zadziałało!”",
+      gradeLabel: "Pominięto!",
+      desc: "Po 31 postach i 25 000 słów o kontach, żółwiach i poziomicach @jaisgossman zadaje najprostsze pytanie w całym wątku: „Czy nie można po prostu kliknąć przycisku Pomiń przy logowaniu? U mnie zadziałało!”",
+      tags: ["Przycisk Pomiń działa!", "Zero logowania Audi Q8", "Pragmatyzm 10/10", "Post #32"]
+    },
     "level-rgb": {
       name: "Poziomica: Edycja Kolor i Wibracja",
       subtitle: "Nielegalne RGB + wibracja przy 0,0°",
@@ -560,8 +577,8 @@
       name: "Robotyczna Edycja Audio",
       subtitle: "Monotonny lektor robota + syntezator Pip-Bip",
       gradeLabel: "Spokój",
-      desc: "Czternaście rozdziałów z maksymalnie płaskim, beznamiętnym robotycznym odczytem po angielsku i polsku, z sygnałem rozdziału i trybem czystego Pip-Bip.",
-      tags: ["Prawdziwy TTS robota", "14 rozdziałów", "PL i EN", "Działa offline"]
+      desc: "Piętnaście rozdziałów z maksymalnie płaskim, beznamiętnym robotycznym odczytem po angielsku i polsku, z sygnałem rozdziału i trybem czystego Pip-Bip.",
+      tags: ["Prawdziwy TTS robota", "15 rozdziałów", "PL i EN", "Działa offline"]
     },
     "google-g-icon": {
       name: "Synchronizacja kalendarza (Sama ikona „G”)",
@@ -908,8 +925,31 @@
       ]
     },
     {
-      id: "level-rgb",
+      id: "jaisgossman-post-32",
       depth: 15,
+      glyph: "⏭",
+      name: "Just Push the Skip Button (Post #32)",
+      subtitle: "@jaisgossman · “Worked for me!”",
+      category: "System Essentials",
+      grade: "A",
+      gradeLabel: "Skipped!",
+      words: 16,
+      turtles: false,
+      offline: true,
+      installed: false,
+      system: false,
+      price: "€0",
+      url: "https://forum.mudita.com/t/mudita-big-tech-but-make-it-calm-an-independent-investigation/16884/32",
+      interactive: "post32",
+      desc: "Thirty-one posts and 25,000+ words into the account-wall, turtle, and spirit-level saga, @jaisgossman drops the most practical question in the thread: “Can’t you just push the skip button when prompted to sign into InkApps? Worked for me!”",
+      tags: ["Skip Button Works!", "Zero Audi Q8 Logins", "10/10 Pragmatism", "Post #32"],
+      ratings: [
+        { user: "@jaisgossman", stars: 5, text: "Can’t you just push the skip button when prompted to sign into InkApps? Worked for me! (Post #32)" }
+      ]
+    },
+    {
+      id: "level-rgb",
+      depth: 16,
       glyph: "0°",
       name: "Level: Color Buzz Edition",
       subtitle: "Illegal RGB + Haptic Buzz at 0.0°",
@@ -932,7 +972,7 @@
     },
     {
       id: "inkreviews-system",
-      depth: 16,
+      depth: 17,
       glyph: "IR",
       name: "InkReviews Store (System Store)",
       subtitle: "Cannot Be Uninstalled Through Settings",
@@ -956,7 +996,7 @@
     },
     {
       id: "robotic-audiobook",
-      depth: 17,
+      depth: 18,
       glyph: "🤖",
       name: "Robotic Audio Edition",
       subtitle: "Ultra-Flat Monotone TTS + Beep-Boop Synth",
@@ -970,15 +1010,15 @@
       system: false,
       price: "€0",
       interactive: "audio",
-      desc: "Fourteen deadpan chapters read aloud by an aggressively robotic monotone synthesizer (English & Polish) with retro transmission beeps and a Pure Beep-Boop mode.",
-      tags: ["Real Robotic TTS", "14 Chapters", "EN & PL", "Offline Ready"],
+      desc: "Fifteen deadpan chapters read aloud by an aggressively robotic monotone synthesizer (English & Polish) with retro transmission beeps and a Pure Beep-Boop mode.",
+      tags: ["Real Robotic TTS", "15 Chapters", "EN & PL", "Offline Ready"],
       ratings: [
         { user: "@monotone_fan", stars: 5, text: "Sounds like a 1994 fax machine reading a Polish EU grant tender. 10/10." }
       ]
     },
     {
       id: "google-g-icon",
-      depth: 18,
+      depth: 19,
       glyph: "G",
       name: "Calendar Sync (Just the ‘G’ Icon)",
       subtitle: "Off by Default · Commit MOK-8729 Ready",
@@ -1005,6 +1045,7 @@
     lang: "en",
     apps: JSON.parse(JSON.stringify(initialApps)),
     signedIn: false,
+    skippedLoginP32: false,
     userEmail: "",
     launcher: "kalm",
     dark: false,
@@ -1015,12 +1056,12 @@
     adbDisabled: false,
     usbConnected: false,
     ghosting: 0,
-    wordsGenerated: 25432,
+    wordsGenerated: 25448,
     wordsRead: 0,
     levelPledges: 1,
     turtles: 3,
     certScore: 99.86,
-    nextDepth: 15,
+    nextDepth: 16,
     snowOn: false,
     avatarRingApplied: false,
     ringRollCall: ["@wander (Post #26)", "@kongeskog 🫡 (Post #27)"],
@@ -2719,7 +2760,11 @@
     $("m-level-fund").textContent = state.lang === "pl" ? `0,00 € + ${state.levelPledges}🐢` : `€0.00 + ${state.levelPledges}🐢`;
     $("m-turtles").textContent = String(state.turtles);
     $("cert-pill").textContent = `PLATINUM ${state.certScore.toFixed(2)}`;
-    $("account-btn").textContent = state.signedIn ? t.account(state.userEmail.split("@")[0]) : t.signIn;
+    $("account-btn").textContent = state.signedIn
+      ? t.account(state.userEmail.split("@")[0])
+      : state.skippedLoginP32
+        ? (state.lang === "pl" ? "Pominięto (#32)" : "Skipped (#32)")
+        : t.signIn;
     $("launcher-btn").textContent = state.launcher === "kalm" ? t.launcherKalm : t.launcherStd;
     $("theme-btn").textContent = state.dark ? t.light : t.dark;
     $("generate-depth-btn").textContent = t.genBtn(state.nextDepth);
@@ -2933,11 +2978,13 @@
       <div class="card-actions">
         <button type="button" id="confirm-signin-btn" class="primary">${pl ? "Zaloguj i kontynuuj" : "Sign In &amp; Continue"}</button>
         <button type="button" id="skip-signin-btn">${pl ? "Pomiń (tylko przeglądanie z nudów)" : "Skip (Browse Out of Boredom Only)"}</button>
+        <button type="button" id="skip-p32-btn">${pl ? "⏭ Po prostu kliknij Pomiń (@jaisgossman #32)" : "⏭ Just Push Skip (@jaisgossman #32)"}</button>
       </div>
     `, () => {
       $("confirm-signin-btn").onclick = () => {
         const em = $("fake-email").value.trim() || "anonymous@turtles.org";
         state.signedIn = true;
+        state.skippedLoginP32 = false;
         state.userEmail = em;
         updateMetrics();
         closeModal();
@@ -2947,6 +2994,15 @@
       $("skip-signin-btn").onclick = () => {
         closeModal();
         showToast(pl ? "Pominięto logowanie. Możesz przeglądać z nudów, ale pobieranie jest zablokowane." : "Skipped sign-in. You may browse out of boredom, but downloads stay locked.");
+      };
+      $("skip-p32-btn").onclick = () => {
+        state.skippedLoginP32 = true;
+        updateMetrics();
+        closeModal();
+        showToast(pl
+          ? "⏭ U mnie zadziałało! (@jaisgossman Post #32) — Pominąłeś logowanie bez wynajmowania Audi Q8."
+          : "⏭ Worked for me! (@jaisgossman Post #32) — Skipped Review Account without renting an Audi Q8.");
+        if (pendingInstallId) installApp(pendingInstallId);
       };
     });
   }
@@ -2960,7 +3016,7 @@
       showToast(pl ? "Offline+ fizycznie odciął Wi-Fi! Wyłącz Offline+, aby zainstalować." : "Offline+ physically cut Wi-Fi! Turn Offline+ off to install online reviews.");
       return;
     }
-    if (!state.signedIn) {
+    if (!state.signedIn && !state.skippedLoginP32) {
       openAccountModal(id);
       return;
     }
@@ -3015,6 +3071,7 @@
     if (raw.interactive === "post29") return openPost29Modal(raw);
     if (raw.interactive === "post30") return openPost30Modal(raw);
     if (raw.interactive === "post31") return openPost31Modal(raw);
+    if (raw.interactive === "post32") return openPost32Modal(raw);
 
     openModal(app.name, `
       <p class="app-meta">${pl ? "Głębokość" : "Depth"} ${raw.depth} · ${raw.words.toLocaleString()} ${pl ? "słów" : "words"} · ${pl ? "Ocena" : "Review Score"} ${raw.grade}</p>
@@ -3829,6 +3886,34 @@
         renderTortoisePhone();
       };
       renderTortoisePhone();
+    });
+  }
+
+  function openPost32Modal(app) {
+    const pl = state.lang === "pl";
+    openModal(pl ? "Post #32 — Wystarczy kliknąć Pomiń (@jaisgossman)" : "Post #32 — Just Push the Skip Button (@jaisgossman)", `
+      <div class="grant-box">
+        <div><strong>💬 @jaisgossman (<a href="${app.url}" rel="noreferrer" target="_blank">Post #32</a>):</strong> ${pl ? "„Czy nie można po prostu kliknąć przycisku Pomiń przy logowaniu do InkApps? U mnie zadziałało!”" : "“Can’t you just push the skip button when prompted to sign into InkApps? Worked for me!”"}</div>
+        <div><strong>🚗 ${pl ? "Status konta Audi Q8:" : "Audi Q8 Login Wall Status:"}</strong> <code id="p32-status">${state.skippedLoginP32 ? (pl ? "POMINIĘTO (ZADZIAŁAŁO!)" : "SKIPPED (WORKED FOR ME!)") : (pl ? "AKTYWNY (KLIKNIJ PONIŻEJ)" : "ACTIVE (PUSH SKIP BELOW)")}</code></div>
+      </div>
+      <div class="card-actions">
+        <button type="button" id="p32-big-skip-btn" class="primary">${state.skippedLoginP32 ? (pl ? "Przywróć ścianę logowania" : "Re-Enable Login Wall") : (pl ? "⏭ KLIKNIJ PRZYCISK POMIŃ" : "⏭ PUSH THE SKIP BUTTON")}</button>
+        <a class="btn" href="${app.url}" rel="noreferrer" target="_blank">${pl ? "Otwórz Post #32 na forum" : "Open Post #32 on Forum"}</a>
+      </div>
+    `, () => {
+      $("p32-big-skip-btn").onclick = () => {
+        state.skippedLoginP32 = !state.skippedLoginP32;
+        updateMetrics();
+        $("p32-status").textContent = state.skippedLoginP32
+          ? (pl ? "POMINIĘTO (ZADZIAŁAŁO!)" : "SKIPPED (WORKED FOR ME!)")
+          : (pl ? "AKTYWNY (KLIKNIJ PONIŻEJ)" : "ACTIVE (PUSH SKIP BELOW)");
+        $("p32-big-skip-btn").textContent = state.skippedLoginP32
+          ? (pl ? "Przywróć ścianę logowania" : "Re-Enable Login Wall")
+          : (pl ? "⏭ KLIKNIJ PRZYCISK POMIŃ" : "⏭ PUSH THE SKIP BUTTON");
+        showToast(state.skippedLoginP32
+          ? (pl ? "⏭ U mnie zadziałało! Możesz teraz instalować nieczytane recenzje bez logowania." : "⏭ Worked for me! You can now install unread €0 reviews without signing in.")
+          : (pl ? "Ściana logowania Audi Q8 przywrócona." : "Audi Q8 login wall restored."));
+      };
     });
   }
 
