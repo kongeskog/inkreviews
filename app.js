@@ -1347,7 +1347,7 @@
       time: 0,
       wetShell: true,
       curiousTurtle: true,
-      polishTurtle: true,
+      polishTurtle: false,
       mode: "contact", // "contact" | "fallen"
       // Bar state on shell
       theta: 0.018,    // slight initial tilt (~1.0°) so it immediately starts teetering
