@@ -386,6 +386,13 @@ body.g-mono .g-notif-dot {
   font-weight: 700;
 }
 
+.parody-note {
+  font-size: 0.74rem;
+  color: var(--muted);
+  font-style: italic;
+  letter-spacing: 0.01em;
+}
+
 .top-actions {
   display: flex;
   flex-wrap: wrap;

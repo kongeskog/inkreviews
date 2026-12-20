@@ -186,7 +186,7 @@
   const i18n = {
     en: {
       pageTitle: "InkReviews Store — More Reviews, Same Calm | ReviewOS R 2.0.0",
-      parodyPill: "UNOFFICIAL PARODY · NOT AFFILIATED WITH MUDITA OR GOOGLE",
+      parodyPill: "Unofficial parody · not affiliated with Mudita or Google",
       navLevel: "🐢 Spirit Level",
       navRing: "◎ Avatar Ring",
       langBtn: "PL · Polski",
@@ -196,13 +196,13 @@
       ghost: (n) => `GHOSTING: ${n}%`,
       offOn: "OFFLINE+ ON",
       offOff: "OFFLINE+ OFF",
-      calSyncOff: "Parody: Calendar Sync OFF",
+      calSyncOff: "Calendar Sync: OFF",
       calSyncDeleted: "Calendar Sync (G Deleted)",
-      obxGTitle: "PARODY BANNER: OPTIONAL GOOGLE CALENDAR SYNC IS OFF BY DEFAULT!",
-      obxGSub: "Satirical mock banner referencing commit MOK-8729—zero GMS, not affiliated with Google, never connects anywhere, just displaying an absurdly loud parody G icon on a calm E-Ink screen.",
-      obxGSignin: "Fake “Sign in with Google” (Parody)",
+      obxGTitle: "OPTIONAL GOOGLE CALENDAR SYNC IS OFF BY DEFAULT!",
+      obxGSub: "Zero GMS, completely optional, never connects anywhere—just displaying this enormous 4-color Google G icon on your calm E-Ink screen.",
+      obxGSignin: "Does Not Sign In With Google",
       obxGPurge: "Apply Commit MOK-8729 (Make It Stop)",
-      obxGFab: "Parody: Sync Google?",
+      obxGFab: "Sync Google Calendar?",
       forceRefresh: "Force Refresh",
       launcherKalm: "Launcher: Kalm",
       launcherStd: "Launcher: Standard",
@@ -333,7 +333,7 @@
     },
     pl: {
       pageTitle: "InkReviews Store — Więcej recenzji, ten sam spokój | ReviewOS R 2.0.0",
-      parodyPill: "NIEOFICJALNA PARODIA · BEZ POWIĄZAŃ Z MUDITA ANI GOOGLE",
+      parodyPill: "Nieoficjalna parodia · bez powiązań z Mudita ani Google",
       navLevel: "🐢 Poziomica",
       navRing: "◎ Ramka Awatara",
       langBtn: "EN · English",
@@ -343,13 +343,13 @@
       ghost: (n) => `DUCHY E-INK: ${n}%`,
       offOn: "OFFLINE+ WŁ.",
       offOff: "OFFLINE+ WYŁ.",
-      calSyncOff: "Parodia: Kalendarz WYŁ.",
+      calSyncOff: "Synchr. kalendarza: WYŁ.",
       calSyncDeleted: "Kalendarz (ikona G usunięta)",
-      obxGTitle: "BANER PARODII: OPCJONALNA SYNCHRONIZACJA GOOGLE CALENDAR JEST WYŁĄCZONA!",
-      obxGSub: "Satyryczny baner nawiązujący do commita MOK-8729 — zero GMS, bez powiązań z Google, nigdzie się nie łączy, po prostu wyświetla absurdalnie głośną parodystyczną ikonę G na spokojnym ekranie E-Ink.",
-      obxGSignin: "Fałszywe „Zaloguj przez Google” (Parodia)",
+      obxGTitle: "OPCJONALNA SYNCHRONIZACJA Z GOOGLE CALENDAR JEST WYŁĄCZONA DOMYŚLNIE!",
+      obxGSub: "Zero GMS, w pełni opcjonalna, nigdzie się nie łączy — po prostu wyświetlamy tę gigantyczną 4-kolorową ikonę Google G na Twoim spokojnym ekranie E-Ink.",
+      obxGSignin: "Nie loguje przez Google",
       obxGPurge: "Zastosuj MOK-8729 (Wyłącz to!)",
-      obxGFab: "Parodia: Google?",
+      obxGFab: "Zsynchronizować Google?",
       forceRefresh: "Wymuś odświeżenie",
       launcherKalm: "Launcher: Kalm",
       launcherStd: "Launcher: Standardowy",
@@ -4208,8 +4208,8 @@
   function openMokModal(app) {
     const pl = state.lang === "pl";
     let monoG = false;
-    openModal(pl ? "Parodia: Synchronizacja kalendarza (Satyr. ikona „G”)" : "Parody Demo: Calendar Sync (Satirical ‘G’ Icon)", `
-      <p>${pl ? "Aktualny stan (demo parodii — bez powiązań z Google, nigdzie się nie loguje ani nie zbiera danych):" : "Current state (parody demo — not affiliated with Google, never collects credentials or connects anywhere):"} <strong>${app.gIconDeleted
+    openModal(pl ? "Synchronizacja kalendarza (Ikona „G”)" : "Calendar Sync (The ‘G’ Icon)", `
+      <p>${pl ? "Aktualny stan (nigdzie się nie loguje ani nie łączy z Google):" : "Current state (never collects credentials or connects to Google):"} <strong>${app.gIconDeleted
         ? (pl ? "Ikona „G” usunięta commitem MOK-8729 (Ocena A!)" : "‘G’ icon deleted via commit MOK-8729 (Grade A!)")
         : (pl ? "Wyświetla prawdziwą 4-kolorową ikonę Google „G” na pasku statusu (wyłączone domyślnie, zero GMS)." : "Displaying the actual 4-color Google ‘G’ icon in your top bar (off by default, zero GMS).")}</strong></p>
       <div class="grant-box" id="mok-preview-box" style="text-align:center; padding:1.1rem;">
@@ -4417,7 +4417,7 @@
         <div><strong>${pl ? "Przeczytane przez autora:" : "Read by author:"}</strong> ${pl ? "Nie (0%)" : "No (0%)"}</div>
         <div><strong>${pl ? "Prowizja / opłaty:" : "Publishing fee / commission:"}</strong> 0% (${pl ? "nie ma pieniędzy; gdyby były, poszłyby na Poziomicę" : "there is no money; if there were, it would go to the Level"})</div>
       </div>
-      <h3>${pl ? "Parodystyczne Opinie Sklepu (Satyryczne oceny — nie są prawdziwymi rekomendacjami)" : "Parody Store Reviews (Satirical Ratings — Not Real Endorsements)"} (${raw.ratings.length})</h3>
+      <h3>${pl ? "Satyryczne opinie" : "Satirical Reviews"} (${raw.ratings.length})</h3>
       <div id="reviews-list">${renderReviewsHtml()}</div>
       <h3 style="margin-top:1rem;">${pl ? "Dodaj nieprzeczytaną opinię" : "Post an Unread Review"}</h3>
       <select id="new-stars" class="form-field">

@@ -7,7 +7,7 @@
   const i18n = {
     en: {
       pageTitle: "Avatar Ring Studio — InkReviews Store | ReviewOS R 2.0.0",
-      parodyPill: "UNOFFICIAL PARODY · NOT AFFILIATED WITH MUDITA OR GOOGLE",
+      parodyPill: "Unofficial parody · not affiliated with Mudita or Google",
       navStore: "← Store",
       navLevel: "🐢 Spirit Level",
       navRing: "◎ Avatar Ring",
@@ -51,7 +51,7 @@
     },
     pl: {
       pageTitle: "Studio Pierścienia Awatara — InkReviews Store | ReviewOS R 2.0.0",
-      parodyPill: "NIEOFICJALNA PARODIA · BEZ POWIĄZAŃ Z MUDITA ANI GOOGLE",
+      parodyPill: "Nieoficjalna parodia · bez powiązań z Mudita ani Google",
       navStore: "← Sklep",
       navLevel: "🐢 Poziomica",
       navRing: "◎ Ramka Awatara",
