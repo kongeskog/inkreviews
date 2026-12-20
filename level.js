@@ -60,6 +60,7 @@
       footLeft: "InkReviews Store · ReviewOS R 2.0.0 · 240 Hz Turtle Shell Rigid-Body Physics · MIT-licensed",
       footStore: "Store",
       footRing: "Avatar Ring",
+      footDisclaimer: "<strong>Disclaimer:</strong> A parody. InkReviews Store and ReviewOS R 2.0.0 do not exist. Not affiliated with Mudita Sp. z o.o., Google, any government, any crowdfunding platform, or anyone in the forum thread. Nothing on this page sends or stores your data anywhere—everything runs 100% locally in your browser.",
       toastRefresh: "E-Ink Force Refresh complete. Ghosting cleared.",
       toastZero: "0.0°! Buzzing in forbidden full-spectrum RGB color!"
     },
@@ -118,6 +119,7 @@
       footLeft: "InkReviews Store · ReviewOS R 2.0.0 · Fizyka skorupy żółwia 240 Hz · Licencja MIT",
       footStore: "Sklep",
       footRing: "Ramka Awatara",
+      footDisclaimer: "<strong>Zastrzeżenie:</strong> To jest parodia. InkReviews Store i ReviewOS R 2.0.0 nie istnieją. Strona nie jest powiązana z Mudita Sp. z o.o., Google, żadnym rządem, platformą crowdfundingową ani osobami z wątku na forum. Żadne dane nie są nigdzie wysyłane ani zapisywane — wszystko działa w 100% lokalnie w Twojej przeglądarce.",
       toastRefresh: "Pełne odświeżenie E-Ink zakończone. Duchy ekranu usunięte.",
       toastZero: "0,0°! Wibruje w nielegalnym pełnym kolorze RGB!"
     }
@@ -1340,6 +1342,7 @@
     $("foot-left").textContent = t.footLeft;
     $("foot-store").textContent = t.footStore;
     $("foot-ring").textContent = t.footRing;
+    $("foot-disclaimer").innerHTML = t.footDisclaimer;
     $("ghost-status").textContent = state.lang === "pl" ? `DUCHY E-INK: ${state.ghosting}%` : `GHOSTING: ${state.ghosting}%`;
     renderInlineLevel(state.levelAngle, false);
     turtleSim.updateUi();

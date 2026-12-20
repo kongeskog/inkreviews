@@ -1520,6 +1520,16 @@ body.avatar-ring-applied #account-btn::before {
   flex-basis: 100%;
 }
 
+.colophon-disclaimer {
+  flex-basis: 100%;
+  margin-top: 0.35rem;
+  padding-top: 0.65rem;
+  border-top: 1px dashed var(--soft-line);
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
 @media (max-width: 640px) {
   .metric {
     border-right: 0;

@@ -316,6 +316,7 @@
       footLeft: "InkReviews Store · ReviewOS R 2.0.0 · Independent forum satire (not affiliated with Mudita Sp. z o.o. or any turtles)",
       d1: "Depth 1", d2: "Depth 2", d3: "Depth 3",
       footJs: "Contains JavaScript (we apologize—required for the robotic TTS narrator, built-in illegal RGB spirit level, Polish translator, and fake USB-C ADB terminal). Zero analytics, zero cookies, zero human readers.",
+      footDisclaimer: "<strong>Disclaimer:</strong> A parody. InkReviews Store, ReviewOS R 2.0.0, and any fictional grant numbers do not exist. Not affiliated with Mudita Sp. z o.o., Google, any government, any crowdfunding platform, or anyone in the forum thread. Nothing on this site sends or stores your data anywhere—everything runs 100% locally in your browser.",
       btnHideAdb: "Hide / ADB",
       btnOpen: "Open",
       btnUninstall: "Uninstall",
@@ -461,6 +462,7 @@
       footLeft: "InkReviews Store · ReviewOS R 2.0.0 · Niezależna satyra forumowa (bez powiązań z Mudita Sp. z o.o. ani żadnymi żółwiami)",
       d1: "Głębokość 1", d2: "Głębokość 2", d3: "Głębokość 3",
       footJs: "Zawiera JavaScript (przepraszamy — wymagany przez robotycznego lektora TTS, wbudowaną nielegalną Poziomicę RGB, polski tłumacz i terminal ADB USB-C). Zero analityki, zero ciasteczek, zero czytelników.",
+      footDisclaimer: "<strong>Zastrzeżenie:</strong> To jest parodia. Sklep InkReviews Store, system ReviewOS R 2.0.0 ani fikcyjne numery dotacji nie istnieją. Strona nie jest powiązana z Mudita Sp. z o.o., Google, żadnym rządem, platformą crowdfundingową ani osobami z wątku na forum. Żadne dane nie są nigdzie wysyłane ani zapisywane — wszystko działa w 100% lokalnie w Twojej przeglądarce.",
       btnHideAdb: "Ukryj / ADB",
       btnOpen: "Otwórz",
       btnUninstall: "Odinstaluj",
@@ -2873,6 +2875,7 @@
     $("foot-left").textContent = t.footLeft;
     $("foot-d1").textContent = t.d1; $("foot-d2").textContent = t.d2; $("foot-d3").textContent = t.d3;
     $("foot-js").textContent = t.footJs;
+    $("foot-disclaimer").innerHTML = t.footDisclaimer;
 
     updateMetrics();
     updateRobotUi();

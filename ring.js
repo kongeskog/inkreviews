@@ -42,6 +42,7 @@
       footLeft: "InkReviews Store · ReviewOS R 2.0.0 · Original ring artwork by @wander (Post #26) · MIT-licensed code",
       footStore: "Back to InkReviews Store",
       footLevel: "Spirit Level",
+      footDisclaimer: "<strong>Disclaimer:</strong> A parody. InkReviews Store and ReviewOS R 2.0.0 do not exist. Not affiliated with Mudita Sp. z o.o., Google, any government, any crowdfunding platform, or anyone in the forum thread. Nothing on this page sends or stores your photos or data anywhere—everything runs 100% locally in your browser.",
       toastDownload: "Downloaded 1024×1024 PNG! Once set as your profile pic, it cannot be uninstalled.",
       toastRemove: "Blocked in Settings: the Turtle Spirit Level ring cannot be uninstalled! (Working as intended.)",
       toastRefresh: "E-Ink Force Refresh complete. Ghosting cleared.",
@@ -84,6 +85,7 @@
       footLeft: "InkReviews Store · ReviewOS R 2.0.0 · Oryginalna ramka @wander (Post #26) · Kod na licencji MIT",
       footStore: "Wróć do InkReviews Store",
       footLevel: "Poziomica",
+      footDisclaimer: "<strong>Zastrzeżenie:</strong> To jest parodia. InkReviews Store i ReviewOS R 2.0.0 nie istnieją. Strona nie jest powiązana z Mudita Sp. z o.o., Google, żadnym rządem, platformą crowdfundingową ani osobami z wątku na forum. Żadne zdjęcia ani dane nie są nigdzie wysyłane — wszystko działa w 100% lokalnie w Twojej przeglądarce.",
       toastDownload: "Pobrano PNG 1024×1024! Po ustawieniu na forum nie da się go odinstalować.",
       toastRemove: "Odmowa w Ustawieniach: ramki Żółwiej Poziomicy nie można odinstalować! (Zgodnie ze specyfikacją.)",
       toastRefresh: "Pełne odświeżenie E-Ink zakończone. Duchy ekranu usunięte.",
@@ -397,6 +399,7 @@
     $("foot-left").textContent = t.footLeft;
     $("foot-store").textContent = t.footStore;
     $("foot-level").textContent = t.footLevel;
+    $("foot-disclaimer").innerHTML = t.footDisclaimer;
     $("ghost-status").textContent = state.lang === "pl" ? `DUCHY E-INK: ${state.ghosting}%` : `GHOSTING: ${state.ghosting}%`;
     renderCanvas();
   }
