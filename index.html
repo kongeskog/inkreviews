@@ -235,11 +235,11 @@
           <!-- Interactive Rigid-Body Turtle Shell Balancing Mode -->
           <div class="turtle-arena" id="turtle-arena" hidden>
             <div class="turtle-arena-head">
-              <div>
+              <div class="ts-head-top">
                 <span class="ts-pill" id="ts-state-pill">STICK · μ=0.11</span>
-                <span id="ts-telemetry">θ: 0.0° · ω: 0.0°/s · v_slip: 0.0 cm/s · Shell φ: 0.0°</span>
+                <span class="ts-hold" id="ts-hold-stat">Hands-free 0.0°: 0.00s (Best: 0.00s) · Drops: 0</span>
               </div>
-              <div id="ts-hold-stat">Hands-free 0.0°: 0.00s (Best: 0.00s) · Drops: 0</div>
+              <div class="ts-telemetry" id="ts-telemetry">θ: +0.0° · ω: +0°/s · v_slip: +0.0 cm/s · Shell φ: +0.0°</div>
             </div>
             <canvas id="turtle-physics-canvas" class="turtle-canvas" width="680" height="320" aria-label="Interactive physics simulation of balancing a spirit level on a curved turtle shell"></canvas>
             <div class="turtle-arena-foot">

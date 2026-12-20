@@ -2189,8 +2189,12 @@
         pill.textContent = t.tsStateStick(muTxt);
       }
 
+      const fmtNum = (val, dec, width) => {
+        const s = `${val >= 0 ? "+" : ""}${val.toFixed(dec)}`;
+        return s.padStart(width, " ");
+      };
       $("ts-telemetry").textContent =
-        `θ: ${deg >= 0 ? "+" : ""}${deg.toFixed(1)}° · ω: ${omDeg >= 0 ? "+" : ""}${omDeg.toFixed(0)}°/s · v_slip: ${slipCm.toFixed(1)} cm/s · Shell φ: ${phiDeg >= 0 ? "+" : ""}${phiDeg.toFixed(1)}°`;
+        `θ:${fmtNum(deg, 1, 6)}° · ω:${fmtNum(omDeg, 0, 5)}°/s · v_slip:${fmtNum(slipCm, 1, 7)} cm/s · Shell φ:${fmtNum(phiDeg, 1, 5)}°`;
       $("ts-hold-stat").textContent = t.tsHold(
         sim.holdTime.toFixed(2),
         sim.bestHold.toFixed(2),
