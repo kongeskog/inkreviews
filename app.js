@@ -2209,12 +2209,12 @@
         const tw = ctx.measureText(sim.speechText).width + 18;
         const bx = Math.min(W - tw - 12, Math.max(12, pivPx.x + 115));
         const by = 46;
-        ctx.fillStyle = dark ? "#1c1c1c" : "#ffffff";
-        ctx.strokeStyle = ink;
+        ctx.fillStyle = sim.vaporwave ? "#19093b" : (dark ? "#1c1c1c" : "#ffffff");
+        ctx.strokeStyle = sim.vaporwave ? "#05f7ff" : ink;
         ctx.lineWidth = 2;
         ctx.fillRect(bx, by, tw, 26);
         ctx.strokeRect(bx, by, tw, 26);
-        ctx.fillStyle = ink;
+        ctx.fillStyle = sim.vaporwave ? "#fff258" : ink;
         ctx.fillText(sim.speechText, bx + 9, by + 17);
         ctx.restore();
       }
