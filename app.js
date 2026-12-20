@@ -86,7 +86,12 @@
       {
         time: "8:08",
         title: "Chapter 16: Reading Compliance Warning — Tsk Tsk Tsk (Post #33)",
-        text: "Mandatory reading compliance notice. At post thirty three, the thread was formally scolded: you really should read it. Replying without reading the article first was officially classified as inexcusable intellectual dishonesty. Tsk. Tsk. Tsk. Robot hereby confirms zero words have been read in response to this warning. End of transmission. Beep boop."
+        text: "Mandatory reading compliance notice. At post thirty three, the thread was formally scolded: you really should read it. Replying without reading the article first was officially classified as inexcusable intellectual dishonesty. Tsk. Tsk. Tsk. Robot hereby confirms zero words have been read in response to this warning. End of chapter sixteen. Beep."
+      },
+      {
+        time: "8:42",
+        title: "Chapter 17: Order of the Cursory Glance & The Ministry of Calm (Posts #35–37)",
+        text: "Diplomatic dispatch. At post thirty five, user c-boogie achieved simultaneous one hundred percent calm and total non-calm by reading none of it and giving only cursory glances to content farthest from the source material. At post thirty six, user G-P-1 vowed to install Level for holiday D-I-Y. At post thirty seven, user wander launched the official Ministry of Calm, Department of the Turtle Spirit Level, awarding c-boogie the Order of the Cursory Glance, First Class, with an unread calm permit waiting at the counter. The nation is level. Or it will be. End of transmission. Beep boop."
       }
     ],
     pl: [
@@ -168,7 +173,12 @@
       {
         time: "8:08",
         title: "Rozdział 16: Obowiązkowe Czytanie — Tsk Tsk Tsk (Post #33)",
-        text: "Komunikat dyscyplinarny. W poście trzydziestym trzecim wątek otrzymał oficjalną naganę: naprawdę powinniście to przeczytać. Odpowiadanie bez przeczytania artykułu zostało sklasyfikowane jako niewybaczalna nieuczciwość intelektualna. Tsk. Tsk. Tsk. Robot potwierdza, że w odpowiedzi na to ostrzeżenie przeczytano dokładnie zero słów. Koniec transmisji. Pip bip."
+        text: "Komunikat dyscyplinarny. W poście trzydziestym trzecim wątek otrzymał oficjalną naganę: naprawdę powinniście to przeczytać. Odpowiadanie bez przeczytania artykułu zostało sklasyfikowane jako niewybaczalna nieuczciwość intelektualna. Tsk. Tsk. Tsk. Robot potwierdza, że w odpowiedzi na to ostrzeżenie przeczytano dokładnie zero słów. Koniec rozdziału szesnastego. Pip."
+      },
+      {
+        time: "8:42",
+        title: "Rozdział 17: Order Pobieznego Spojrzenia i Ministerstwo Spokoju (Posty #35–37)",
+        text: "Komunikat dyplomatyczny. W poście trzydziestym piątym użytkownik c-boogie przyznał, że nie przeczytał niczego i rzucał jedynie pobieżne spojrzenia na treści najbardziej oddalone od źródła. W poście trzydziestym szóstym G-P-1 zapowiedział instalację Poziomicy na świąteczne majsterkowanie. W poście trzydziestym siódmym użytkownik wander uruchomił oficjalne Ministerstwo Spokoju, Departament Żółwiej Poziomicy, przyznając c-boogie Order Pobieżnego Spojrzenia pierwszej klasy oraz nieprzeczytane pozwolenie na spokój przy okienku. Koniec transmisji. Pip bip."
       }
     ]
   };
@@ -227,7 +237,7 @@
       heroTurtleBtn: "+1 Turtle",
       heroCertBtn: "Demand CTI Reassessment",
       audioHeading: "Listen to InkReviews Store (Robotic Audio Edition)",
-      audioMeta: "Maximum-monotone robot TTS · 16 chapters · Level mentions: 19 (vs. 0 in Depth 1)",
+      audioMeta: "Maximum-monotone robot TTS · 17 chapters · Level mentions: 21 (vs. 0 in Depth 1)",
       audioPlay: "Play Robotic Readout",
       audioPause: "Pause Robot",
       audioResume: "Resume Robot",
@@ -372,7 +382,7 @@
       heroTurtleBtn: "+1 Żółw",
       heroCertBtn: "Żądaj ponownej oceny CTI",
       audioHeading: "Posłuchaj InkReviews Store (Robotyczna wersja audio)",
-      audioMeta: "Maksymalnie monotonny syntezator robota · 16 rozdziałów · Wzmianki o Poziomicy: 19 (vs 0 w Głębokości 1)",
+      audioMeta: "Maksymalnie monotonny syntezator robota · 17 rozdziałów · Wzmianki o Poziomicy: 21 (vs 0 w Głębokości 1)",
       audioPlay: "Uruchom robotyczny odczyt",
       audioPause: "Wstrzymaj robota",
       audioResume: "Wznów robota",
@@ -576,6 +586,20 @@
       desc: "W Poście #33 autorka przypomina o zastrzeżeniu „na ten moment” i wystawia wątkowi oficjalną naganę „Tsk tsk tsk” za odpowiadanie bez przeczytania artykułu — co bezpośrednio koliduje z gwarancją 0 przeczytanych słów w ReviewOS R 2.0.0.",
       tags: ["Tsk Tsk Tsk ☝️", "Quiz z nieczytania", "Konflikt z Błędem #17", "Post #33"]
     },
+    "cboogie-post-35": {
+      name: "Order Pobieżnego Spojrzenia (Post #35 & #36)",
+      subtitle: "@c-boogie nie przeczytał niczego · @GP1 instaluje Poziomicę na święta",
+      gradeLabel: "I Klasa",
+      desc: "@c-boogie jest jednocześnie w 100% spokojny i jak najdalej od spokoju — nie przeczytał niczego i rzucał tylko pobieżne spojrzenia na treści najbardziej oddalone od źródła. W Poście #36 @GP1 zapowiada instalację Poziomicy na świąteczne majsterkowanie!",
+      tags: ["Order I Klasy 🏅", "0% Przeczytane", "Świąteczne DIY (#36)", "Post #35"]
+    },
+    "wander-ministry-37": {
+      name: "Ministerstwo Spokoju — Agencja Partnerska (Post #37)",
+      subtitle: "wanderthe.dev/ministry · Departament Żółwiej Poziomicy",
+      gradeLabel: "Oficjalne",
+      desc: "„Naród jest w poziomie. Albo wkrótce będzie.” — @wander otwiera rządowy portal Ministerstwa Spokoju z krajowym indeksem poziomu, nieprzeczytanymi pozwoleniami na spokój przy okienku oraz hymnem państwowym.",
+      tags: ["wanderthe.dev/ministry", "Pozwolenie na spokój", "Agencja partnerska", "Post #37"]
+    },
     "level-rgb": {
       name: "Poziomica: Edycja Kolor i Wibracja",
       subtitle: "Nielegalne RGB + wibracja przy 0,0°",
@@ -594,8 +618,8 @@
       name: "Robotyczna Edycja Audio",
       subtitle: "Monotonny lektor robota + syntezator Pip-Bip",
       gradeLabel: "Spokój",
-      desc: "Szesnaście rozdziałów z maksymalnie płaskim, beznamiętnym robotycznym odczytem po angielsku i polsku, z sygnałem rozdziału i trybem czystego Pip-Bip.",
-      tags: ["Prawdziwy TTS robota", "16 rozdziałów", "PL i EN", "Działa offline"]
+      desc: "Siedemnaście rozdziałów z maksymalnie płaskim, beznamiętnym robotycznym odczytem po angielsku i polsku, z sygnałem rozdziału i trybem czystego Pip-Bip.",
+      tags: ["Prawdziwy TTS robota", "17 rozdziałów", "PL i EN", "Działa offline"]
     },
     "google-g-icon": {
       name: "Synchronizacja kalendarza (Sama ikona „G”)",
@@ -989,8 +1013,55 @@
       ]
     },
     {
-      id: "level-rgb",
+      id: "cboogie-post-35",
       depth: 17,
+      glyph: "🏅",
+      name: "Order of the Cursory Glance (Posts #35–36)",
+      subtitle: "@c-boogie Read None of It · @GP1 Installs Level for Holiday DIY",
+      category: "Meta-Reviews",
+      grade: "A",
+      gradeLabel: "1st Class",
+      words: 72,
+      turtles: true,
+      offline: true,
+      installed: false,
+      system: false,
+      price: "€0",
+      url: "https://forum.mudita.com/t/mudita-big-tech-but-make-it-calm-an-independent-investigation/16884/35",
+      interactive: "post35",
+      desc: "@c-boogie achieves simultaneous 100% calm and zero calm by reading none of it and giving only cursory glances to content farthest from the source material. In Post #36, @GP1 commits to installing Level for holiday DIY!",
+      tags: ["Order 1st Class 🏅", "Read None of It", "Holiday DIY Level (#36)", "Post #35"],
+      ratings: [
+        { user: "@c-boogie", stars: 5, text: "I read none of it, making sure to give only cursory glances to content most removed from the source material. (Post #35)" },
+        { user: "@GP1", stars: 5, text: "Well, now I definitely have to install Level. A good thing I have some DIY coming up this holiday season! (Post #36)" }
+      ]
+    },
+    {
+      id: "wander-ministry-37",
+      depth: 18,
+      glyph: "🏛️",
+      name: "Ministry of Calm — Partner Agency (Post #37)",
+      subtitle: "wanderthe.dev/ministry · Dept. of the Turtle Spirit Level",
+      category: "Spirit Levels",
+      grade: "A",
+      gradeLabel: "Official",
+      words: 36,
+      turtles: true,
+      offline: false,
+      installed: false,
+      system: false,
+      price: "€0",
+      url: "https://wanderthe.dev/ministry/",
+      interactive: "post37",
+      desc: "“The nation is level. Or it will be.” — @wander launches the official Ministry of Calm sister portal complete with a national level index, stamped calm permits waiting unread at the counter, public tenders, and national anthem.",
+      tags: ["wanderthe.dev/ministry", "Unread Calm Permit", "Partner Agency", "Post #37"],
+      ratings: [
+        { user: "@wander", stars: 5, text: "Your calm permit is waiting at the counter. It has not been read either. (Post #37)" }
+      ]
+    },
+    {
+      id: "level-rgb",
+      depth: 19,
       glyph: "0°",
       name: "Level: Color Buzz Edition",
       subtitle: "Illegal RGB + Haptic Buzz at 0.0°",
@@ -1013,7 +1084,7 @@
     },
     {
       id: "inkreviews-system",
-      depth: 18,
+      depth: 20,
       glyph: "IR",
       name: "InkReviews Store (System Store)",
       subtitle: "Cannot Be Uninstalled Through Settings",
@@ -1037,7 +1108,7 @@
     },
     {
       id: "robotic-audiobook",
-      depth: 19,
+      depth: 21,
       glyph: "🤖",
       name: "Robotic Audio Edition",
       subtitle: "Ultra-Flat Monotone TTS + Beep-Boop Synth",
@@ -1051,15 +1122,15 @@
       system: false,
       price: "€0",
       interactive: "audio",
-      desc: "Sixteen deadpan chapters read aloud by an aggressively robotic monotone synthesizer (English & Polish) with retro transmission beeps and a Pure Beep-Boop mode.",
-      tags: ["Real Robotic TTS", "16 Chapters", "EN & PL", "Offline Ready"],
+      desc: "Seventeen deadpan chapters read aloud by an aggressively robotic monotone synthesizer (English & Polish) with retro transmission beeps and a Pure Beep-Boop mode.",
+      tags: ["Real Robotic TTS", "17 Chapters", "EN & PL", "Offline Ready"],
       ratings: [
         { user: "@monotone_fan", stars: 5, text: "Sounds like a 1994 fax machine reading a Polish EU grant tender. 10/10." }
       ]
     },
     {
       id: "google-g-icon",
-      depth: 20,
+      depth: 22,
       glyph: "G",
       name: "Calendar Sync (Just the ‘G’ Icon)",
       subtitle: "Off by Default · Commit MOK-8729 Ready",
@@ -1097,13 +1168,13 @@
     adbDisabled: false,
     usbConnected: false,
     ghosting: 0,
-    wordsGenerated: 25498,
+    wordsGenerated: 25606,
     wordsRead: 0,
     levelPledges: 1,
     turtles: 3,
     tskCount: 3,
     certScore: 99.86,
-    nextDepth: 17,
+    nextDepth: 19,
     snowOn: false,
     avatarRingApplied: false,
     ringRollCall: ["@wander (Post #26)", "@kongeskog 🫡 (Post #27)"],
@@ -3131,6 +3202,8 @@
     if (raw.interactive === "post31") return openPost31Modal(raw);
     if (raw.interactive === "post32") return openPost32Modal(raw);
     if (raw.interactive === "post33") return openPost33Modal(raw);
+    if (raw.interactive === "post35") return openPost35Modal(raw);
+    if (raw.interactive === "post37") return openPost37Modal(raw);
 
     openModal(app.name, `
       <p class="app-meta">${pl ? "Głębokość" : "Depth"} ${raw.depth} · ${raw.words.toLocaleString()} ${pl ? "słów" : "words"} · ${pl ? "Ocena" : "Review Score"} ${raw.grade}</p>
@@ -4061,6 +4134,67 @@
         showToast(pl
           ? `☝️ Tsk tsk tsk! Wystawiono oficjalną naganę #${state.tskCount}. Naprawdę powinniście to przeczytać!`
           : `☝️ Tsk tsk tsk! Official citation #${state.tskCount} issued. You really should read it!`);
+      };
+    });
+  }
+
+  function openPost35Modal(app) {
+    const pl = state.lang === "pl";
+    openModal(pl ? "Posty #35–36 — Order Pobieżnego Spojrzenia (@c-boogie & @GP1)" : "Posts #35–36 — Order of the Cursory Glance (@c-boogie & @GP1)", `
+      <div class="grant-box">
+        <div><strong>🏅 ${pl ? "Odznaczony (@c-boogie, Post #35):" : "Honoree (@c-boogie, Post #35):"}</strong> ${pl ? "Order Pobieżnego Spojrzenia I Klasy za nieprzeczytanie niczego z niezwykłą starannością." : "Awarded the Order of the Cursory Glance, First Class, for reading none of it with remarkable care."}</div>
+        <div><strong>🔨 ${pl ? "Świąteczne majsterkowanie (@GP1, Post #36):" : "Holiday DIY Endorsement (@GP1, Post #36):"}</strong> ${pl ? "„No to teraz na pewno muszę zainstalować Poziomicę na świąteczne DIY!”" : "“Well, now I definitely have to install Level. A good thing I have some DIY coming up this holiday season!”"}</div>
+      </div>
+      <div class="grant-box" id="p35-glance-box" style="font-family:ui-monospace,monospace; font-size:0.84rem;">
+        ${pl ? "[GOTOWY] Kliknij poniżej, aby rzucić przepisowe 150-milisekundowe pobieżne spojrzenie (0 słów przeczytanych)." : "[READY] Click below to perform a regulation 150ms cursory glance (0 words read)."}
+      </div>
+      <div class="card-actions">
+        <button type="button" id="p35-glance-btn" class="primary">${pl ? "👀 Rzuć pobieżne spojrzenie (150ms)" : "👀 Perform 150ms Cursory Glance"}</button>
+        <a class="btn" href="https://wanderthe.dev/ministry/" rel="noreferrer" target="_blank">${pl ? "🏛️ Odbierz pozwolenie w Ministerstwie Spokoju" : "🏛️ Collect Permit at Ministry of Calm"}</a>
+        <a class="btn" href="${app.url}" rel="noreferrer" target="_blank">${pl ? "Otwórz Post #35 na forum" : "Open Post #35 on Forum"}</a>
+      </div>
+    `, () => {
+      $("p35-glance-btn").onclick = () => {
+        const box = $("p35-glance-box");
+        box.textContent = pl
+          ? "BŁYSK: [25 606 słów, dotacja PARP, Audi Q8, żółw, poziomica, vaporwave, tsk tsk]"
+          : "FLASH: [25,606 words, EU grant, Audi Q8, turtle, spirit level, vaporwave, tsk tsk]";
+        setTimeout(() => {
+          box.textContent = pl
+            ? "🏅 PRZYZNANO ORDER POBIEŻNEGO SPOJRZENIA I KLASY! Zbyt szybko, by cokolwiek przeczytać (słowa: 0)."
+            : "🏅 ORDER OF THE CURSORY GLANCE (1ST CLASS) AWARDED! Too fast to read anything (words read: 0).";
+          showToast(pl ? "🏅 Gratulacje! Jesteś w 100% spokojny i jak najdalej od spokoju." : "🏅 Congratulations! Simultaneously 100% calm and the furthest thing from calm.");
+        }, 160);
+      };
+    });
+  }
+
+  function openPost37Modal(app) {
+    const pl = state.lang === "pl";
+    const permitNo = `MOC-TSL-${String(16884 + state.turtles).padStart(5, "0")}`;
+    openModal(pl ? "Post #37 — Ministerstwo Spokoju (@wander)" : "Post #37 — Ministry of Calm: Partner Agency (@wander)", `
+      <div class="grant-box" style="border-color:#164d19; background:linear-gradient(135deg,#164d19,#1e6122); color:#ffd400;">
+        <div style="font-family:ui-monospace,monospace; font-weight:800; letter-spacing:0.06em;">🏛️ ${pl ? "MINISTERSTWO SPOKOJU · DEPARTAMENT ŻÓŁWIEJ POZIOMICY" : "MINISTRY OF CALM · DEPT. OF THE TURTLE SPIRIT LEVEL"}</div>
+        <div style="color:#ffffff; margin-top:0.35rem;">${pl ? "„Naród jest w poziomie. Albo wkrótce będzie.”" : "“The nation is level. Or it will be.”"}</div>
+        <div style="font-family:ui-monospace,monospace; font-size:0.8rem; margin-top:0.45rem; color:#ffe66d;">${pl ? "Twoje nieprzeczytane pozwolenie:" : "Your Unread Calm Permit:"} <strong id="p37-permit">${permitNo}</strong></div>
+      </div>
+      <p>${pl
+        ? "Oficjalny portal partnerski stworzony przez @wander w Poście #37: krajowy indeks poziomu, pozwolenia na spokój przy okienku, przetargi publiczne i hymn państwowy."
+        : "Official sister government portal launched by @wander in Post #37: national level index, stamped calm permits waiting unread at the counter, public tenders, and national anthem."}</p>
+      <div class="card-actions">
+        <a class="btn primary" href="${app.url}" rel="noreferrer" target="_blank">${pl ? "🏛️ Odwiedź wanderthe.dev/ministry/" : "🏛️ Visit wanderthe.dev/ministry/"}</a>
+        <button type="button" id="p37-permit-btn">${pl ? "📜 Odbierz nieprzeczytane pozwolenie (+1🐢)" : "📜 Pick Up Unread Permit (+1🐢)"}</button>
+        <a class="btn" href="https://forum.mudita.com/t/mudita-big-tech-but-make-it-calm-an-independent-investigation/16884/37" rel="noreferrer" target="_blank">${pl ? "Post #37 na forum" : "Post #37 on Forum"}</a>
+      </div>
+    `, () => {
+      $("p37-permit-btn").onclick = () => {
+        state.turtles += 1;
+        updateMetrics();
+        const nextNo = `MOC-TSL-${String(16884 + state.turtles).padStart(5, "0")}`;
+        $("p37-permit").textContent = nextNo;
+        showToast(pl
+          ? `📜 Pozwolenie ${nextNo} odebrane przy okienku (nadal nieprzeczytane)! 🐢`
+          : `📜 Calm Permit ${nextNo} collected at the counter (still unread)! 🐢`);
       };
     });
   }
