@@ -61,7 +61,12 @@
       {
         time: "5:44",
         title: "Chapter 11: Solidarity Avatar Ring — Cannot Be Uninstalled (Post #26)",
-        text: "Solidarity update. At post twenty six, user wander released a transparent turtle spirit level ring for profile pictures, advising community members to place their own photo underneath. User wander confirmed the ring cannot be uninstalled. InkReviews Store now includes a local Avatar Ring Studio so you can stand with the turtle spirit level in either compliant monochrome or illegal R-G-B. End of transmission. Beep boop."
+        text: "Solidarity update. At post twenty six, user wander released a transparent turtle spirit level ring for profile pictures, advising community members to place their own photo underneath. User wander confirmed the ring cannot be uninstalled. InkReviews Store now includes a local Avatar Ring Studio so you can stand with the turtle spirit level in either compliant monochrome or illegal R-G-B. End of chapter eleven. Beep."
+      },
+      {
+        time: "6:12",
+        title: "Chapter 12: Chalkboard Restraint (Post #28)",
+        text: "Restraint update. At post twenty eight, user gezimos posted zero typed words and a single chalkboard image reading: I should keep my mouth shut. I should keep my mouth shut. I should keep my mouth shut. Robot salutes maximum calm restraint. End of transmission. Beep boop."
       }
     ],
     pl: [
@@ -118,7 +123,12 @@
       {
         time: "5:44",
         title: "Rozdział 11: Ramka Solidarności — Nieusuwalna (Post #26)",
-        text: "Aktualizacja solidarnościowa. W poście dwudziestym szóstym użytkownik wander opublikował przezroczystą ramkę Żółwiej Poziomicy na zdjęcia profilowe i potwierdził, że nie da się jej odinstalować. InkReviews Store udostępnia teraz lokalne Studio Awatara, abyś mógł stanąć po stronie Żółwiej Poziomicy w zgodnym monochromie lub nielegalnym R-G-B. Koniec transmisji. Pip bip."
+        text: "Aktualizacja solidarnościowa. W poście dwudziestym szóstym użytkownik wander opublikował przezroczystą ramkę Żółwiej Poziomicy na zdjęcia profilowe i potwierdził, że nie da się jej odinstalować. InkReviews Store udostępnia teraz lokalne Studio Awatara, abyś mógł stanąć po stronie Żółwiej Poziomicy w zgodnym monochromie lub nielegalnym R-G-B. Koniec rozdziału jedenastego. Pip."
+      },
+      {
+        time: "6:12",
+        title: "Rozdział 12: Tablicowa Powściągliwość (Post #28)",
+        text: "Aktualizacja powściągliwości. W poście dwudziestym ósmym użytkownik gezimos nie napisał ani jednego słowa i wstawił sam obrazek tablicy z napisem: powinienem trzymać język za zębami. Powinienem trzymać język za zębami. Robot docenia wzorowy spokój. Koniec transmisji. Pip bip."
       }
     ]
   };
@@ -175,7 +185,7 @@
       heroTurtleBtn: "+1 Turtle",
       heroCertBtn: "Demand CTI Reassessment",
       audioHeading: "Listen to InkReviews Store (Robotic Audio Edition)",
-      audioMeta: "Maximum-monotone robot TTS · 11 chapters · Level mentions: 15 (vs. 0 in Depth 1)",
+      audioMeta: "Maximum-monotone robot TTS · 12 chapters · Level mentions: 15 (vs. 0 in Depth 1)",
       audioPlay: "Play Robotic Readout",
       audioPause: "Pause Robot",
       audioResume: "Resume Robot",
@@ -316,7 +326,7 @@
       heroTurtleBtn: "+1 Żółw",
       heroCertBtn: "Żądaj ponownej oceny CTI",
       audioHeading: "Posłuchaj InkReviews Store (Robotyczna wersja audio)",
-      audioMeta: "Maksymalnie monotonny syntezator robota · 11 rozdziałów · Wzmianki o Poziomicy: 15 (vs 0 w Głębokości 1)",
+      audioMeta: "Maksymalnie monotonny syntezator robota · 12 rozdziałów · Wzmianki o Poziomicy: 15 (vs 0 w Głębokości 1)",
       audioPlay: "Uruchom robotyczny odczyt",
       audioPause: "Wstrzymaj robota",
       audioResume: "Wznów robota",
@@ -476,6 +486,13 @@
       desc: "Dla każdego, kto stoi murem za Żółwią Poziomicą: @wander wrzucił w Poście #26 przezroczystą ramkę na zdjęcie profilowe. Stwórz własny awatar lokalnie w przeglądarce (E-Ink lub Nielegalne RGB) albo pobierz oryginał @wander z forum. Po założeniu nie da się odinstalować.",
       tags: ["Stoję z Żółwią Poziomicą", "Studio Awatara", "Nieusuwalny", "Post #26"]
     },
+    "gezimos-post-28": {
+      name: "Tablica za Karę (Post #28)",
+      subtitle: "@gezimos pisze linijki · „Powinienem trzymać język za zębami”",
+      gradeLabel: "Cisza",
+      desc: "W kultowym, całkowicie bezsłownym poście z samym obrazkiem (Post #28), @gezimos wpada do wątku 16884 wyłącznie po to, by pisać kredą na tablicy „I should keep my mouth shut” — ustanawiając wzorzec spokoju i powściągliwości.",
+      tags: ["0 wpisanych słów", "Interaktywna tablica", "Szczyt powściągliwości", "Post #28"]
+    },
     "level-rgb": {
       name: "Poziomica: Edycja Kolor i Wibracja",
       subtitle: "Nielegalne RGB + wibracja przy 0,0°",
@@ -494,8 +511,8 @@
       name: "Robotyczna Edycja Audio",
       subtitle: "Monotonny lektor robota + syntezator Pip-Bip",
       gradeLabel: "Spokój",
-      desc: "Jedenaście rozdziałów z maksymalnie płaskim, beznamiętnym robotycznym odczytem po angielsku i polsku, z sygnałem rozdziału i trybem czystego Pip-Bip.",
-      tags: ["Prawdziwy TTS robota", "11 rozdziałów", "PL i EN", "Działa offline"]
+      desc: "Dwanaście rozdziałów z maksymalnie płaskim, beznamiętnym robotycznym odczytem po angielsku i polsku, z sygnałem rozdziału i trybem czystego Pip-Bip.",
+      tags: ["Prawdziwy TTS robota", "12 rozdziałów", "PL i EN", "Działa offline"]
     },
     "google-g-icon": {
       name: "Synchronizacja kalendarza (Sama ikona „G”)",
@@ -747,8 +764,32 @@
       ]
     },
     {
-      id: "level-rgb",
+      id: "gezimos-post-28",
       depth: 11,
+      glyph: "✍️",
+      name: "Chalkboard Detention (Post #28)",
+      subtitle: "@gezimos Writes Lines · “I should keep my mouth shut”",
+      category: "Meta-Reviews",
+      grade: "A",
+      gradeLabel: "Silent",
+      words: 54,
+      turtles: false,
+      offline: true,
+      installed: false,
+      system: false,
+      price: "€0",
+      url: "https://forum.mudita.com/t/mudita-big-tech-but-make-it-calm-an-independent-investigation/16884/28",
+      interactive: "post28",
+      desc: "In an iconic zero-word image-only cameo (Post #28), @gezimos drops into Thread 16884 solely to write “I should keep my mouth shut” repeatedly on a chalkboard—setting the gold standard for calm restraint.",
+      tags: ["0 Words Typed", "Interactive Chalkboard", "Peak Calm Restraint", "Post #28"],
+      ratings: [
+        { user: "@gezimos", stars: 5, text: "I should keep my mouth shut. I should keep my mouth shut. I should keep my mouth shut. (Post #28)" },
+        { user: "@calm_teacher", stars: 5, text: "Zero typed words, maximum comedic impact. 100% E-Ink Chalkboard Certified." }
+      ]
+    },
+    {
+      id: "level-rgb",
+      depth: 12,
       glyph: "0°",
       name: "Level: Color Buzz Edition",
       subtitle: "Illegal RGB + Haptic Buzz at 0.0°",
@@ -771,7 +812,7 @@
     },
     {
       id: "inkreviews-system",
-      depth: 12,
+      depth: 13,
       glyph: "IR",
       name: "InkReviews Store (System Store)",
       subtitle: "Cannot Be Uninstalled Through Settings",
@@ -795,7 +836,7 @@
     },
     {
       id: "robotic-audiobook",
-      depth: 13,
+      depth: 14,
       glyph: "🤖",
       name: "Robotic Audio Edition",
       subtitle: "Ultra-Flat Monotone TTS + Beep-Boop Synth",
@@ -809,15 +850,15 @@
       system: false,
       price: "€0",
       interactive: "audio",
-      desc: "Eleven deadpan chapters read aloud by an aggressively robotic monotone synthesizer (English & Polish) with retro transmission beeps and a Pure Beep-Boop mode.",
-      tags: ["Real Robotic TTS", "11 Chapters", "EN & PL", "Offline Ready"],
+      desc: "Twelve deadpan chapters read aloud by an aggressively robotic monotone synthesizer (English & Polish) with retro transmission beeps and a Pure Beep-Boop mode.",
+      tags: ["Real Robotic TTS", "12 Chapters", "EN & PL", "Offline Ready"],
       ratings: [
         { user: "@monotone_fan", stars: 5, text: "Sounds like a 1994 fax machine reading a Polish EU grant tender. 10/10." }
       ]
     },
     {
       id: "google-g-icon",
-      depth: 14,
+      depth: 15,
       glyph: "G",
       name: "Calendar Sync (Just the ‘G’ Icon)",
       subtitle: "Off by Default · Commit MOK-8729 Ready",
@@ -854,12 +895,12 @@
     adbDisabled: false,
     usbConnected: false,
     ghosting: 0,
-    wordsGenerated: 25274,
+    wordsGenerated: 25328,
     wordsRead: 0,
     levelPledges: 1,
     turtles: 3,
     certScore: 99.86,
-    nextDepth: 11,
+    nextDepth: 12,
     snowOn: false,
     avatarRingApplied: false,
     ringRollCall: ["@wander (Post #26)", "@kongeskog 🫡 (Post #27)"],
@@ -2769,6 +2810,7 @@
     if (raw.interactive === "post24") return openPost24Modal(raw);
     if (raw.interactive === "post25") return openPost25Modal(raw);
     if (raw.interactive === "post26") return openPost26Modal(raw);
+    if (raw.interactive === "post28") return openPost28Modal(raw);
 
     openModal(app.name, `
       <p class="app-meta">${pl ? "Głębokość" : "Depth"} ${raw.depth} · ${raw.words.toLocaleString()} ${pl ? "słów" : "words"} · ${pl ? "Ocena" : "Review Score"} ${raw.grade}</p>
@@ -3391,6 +3433,70 @@
       };
 
       renderRingCanvas();
+    });
+  }
+
+  function openPost28Modal(app) {
+    const pl = state.lang === "pl";
+    const mantras = pl
+      ? [
+          "Powinienem trzymać język za zębami",
+          "I should keep my mouth shut",
+          "Nie opublikuję Głębokości 12 bez czytania",
+          "Nadal nie mam komputera stacjonarnego"
+        ]
+      : [
+          "I should keep my mouth shut",
+          "I will not publish Depth 12 without reading Depth 1",
+          "I will balance the Level at 0.0° on the turtle shell",
+          "I still have no desktop computer"
+        ];
+    let mantraIdx = 0;
+    let lines = [mantras[0], mantras[0], mantras[0]];
+
+    openModal(pl ? "Post #28 — Tablica za Karę (@gezimos)" : "Post #28 — Chalkboard Detention (@gezimos)", `
+      <p>${pl
+        ? "Zero wpisanych słów w poście — sam obrazek z tablicą. Pisz kolejne linijki kredą poniżej (słowa przeczytane przez ludzi nadal pozostają na 0):"
+        : "Zero typed words in the forum post—just pure chalkboard restraint. Write additional lines below (words read by humans remains safely at 0):"}</p>
+      <div id="p28-chalkboard" style="background:#183324; color:#f4f3ee; border:6px solid #7d5a34; padding:0.9rem 1rem; font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:0.92rem; line-height:1.55; min-height:11.5rem; max-height:15rem; overflow-y:auto; letter-spacing:0.02em;"></div>
+      <div class="app-meta" id="p28-line-count" style="margin:0.45rem 0 0.7rem;"></div>
+      <div class="card-actions">
+        <button type="button" id="p28-write-btn" class="primary">${pl ? "✍️ Napisz kolejną linijkę" : "✍️ Write Another Line"}</button>
+        <button type="button" id="p28-mantra-btn">${pl ? "🔁 Zmień sentencję" : "🔁 Switch Mantra"}</button>
+        <button type="button" id="p28-erase-btn">${pl ? "🧼 Wytrzyj tablicę (E-Ink Refresh)" : "🧼 Wipe Board (E-Ink Refresh)"}</button>
+        <a class="btn" href="${app.url}" rel="noreferrer" target="_blank">${pl ? "Otwórz Post #28 na forum" : "Open Post #28 on Forum"}</a>
+      </div>
+    `, () => {
+      const board = $("p28-chalkboard");
+      const counter = $("p28-line-count");
+      function renderBoard() {
+        board.innerHTML = lines.map((l) => `<div>${escapeHtml(l)}</div>`).join("");
+        board.scrollTop = board.scrollHeight;
+        counter.textContent = pl
+          ? `Linijek na tablicy: ${lines.length} · Słowa wpisane w Poście #28: 0`
+          : `Lines written on chalkboard: ${lines.length} · Words actually typed in Post #28: 0`;
+      }
+      $("p28-write-btn").onclick = () => {
+        const line = mantras[mantraIdx];
+        lines.push(line);
+        state.wordsGenerated += line.split(/\s+/).length;
+        updateMetrics();
+        playTone(620 + (lines.length % 5) * 45, 0.035, "triangle", 0.022, 0);
+        renderBoard();
+      };
+      $("p28-mantra-btn").onclick = () => {
+        mantraIdx = (mantraIdx + 1) % mantras.length;
+        lines.push(mantras[mantraIdx]);
+        state.wordsGenerated += mantras[mantraIdx].split(/\s+/).length;
+        updateMetrics();
+        renderBoard();
+      };
+      $("p28-erase-btn").onclick = () => {
+        lines = [mantras[mantraIdx]];
+        forceRefresh();
+        renderBoard();
+      };
+      renderBoard();
     });
   }
 
