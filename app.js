@@ -71,7 +71,12 @@
       {
         time: "6:40",
         title: "Chapter 13: Vaporwave Pro-Turtle Spirit Level (Post #29)",
-        text: "Aesthetic update. At post twenty nine, user buiosu struck through the words I asked G-P-T and unveiled a full 1984 neon vaporwave poster declaring: I stand with the turtle spirit level, one hundred percent calm, one hundred percent level, pro-turtle spirit level. No sweat. Both the standalone Level page and Avatar Ring Studio now include optional Vaporwave mode. End of transmission. Beep boop."
+        text: "Aesthetic update. At post twenty nine, user buiosu struck through the words I asked G-P-T and unveiled a full 1984 neon vaporwave poster declaring: I stand with the turtle spirit level, one hundred percent calm, one hundred percent level, pro-turtle spirit level. No sweat. Both the standalone Level page and Avatar Ring Studio now include optional Vaporwave mode. End of chapter thirteen. Beep."
+      },
+      {
+        time: "7:10",
+        title: "Chapter 14: Open-Source Funding Crisis & The Real Level Tortoise (Posts #30–31)",
+        text: "Breaking double update. At post thirty, user kongeskog ran completely out of zero-euro funding and open-sourced InkReviews Store under the M-I-T License on GitHub, welcoming community pull requests. Six minutes later, at post thirty one, user wander replied directly to smuch with an actual E-Ink Level app featuring a tortoise carrying the bubble vial in one hundred percent calm mode, turning forbidden green at zero point one degrees with a calm haptic buzz. End of transmission. Beep boop."
       }
     ],
     pl: [
@@ -138,7 +143,12 @@
       {
         time: "6:40",
         title: "Rozdział 13: Vaporwave Żółwia Poziomica (Post #29)",
-        text: "Aktualizacja estetyczna. W poście dwudziestym dziewiątym użytkownik buiosu przekreślił słowa zapytałem GPT i przedstawił neonowy plakat vaporwave: sto procent spokoju, sto procent poziomu, pro-żółwia poziomica. Bez wysiłku. Strona Poziomicy oraz Studio Awatara mają teraz opcjonalny tryb Vaporwave. Koniec transmisji. Pip bip."
+        text: "Aktualizacja estetyczna. W poście dwudziestym dziewiątym użytkownik buiosu przekreślił słowa zapytałem GPT i przedstawił neonowy plakat vaporwave: sto procent spokoju, sto procent poziomu, pro-żółwia poziomica. Bez wysiłku. Strona Poziomicy oraz Studio Awatara mają teraz opcjonalny tryb Vaporwave. Koniec rozdziału trzynastego. Pip."
+      },
+      {
+        time: "7:10",
+        title: "Rozdział 14: Open-Source po braku funduszy i Prawdziwy Żółw Poziomicy (Posty #30–31)",
+        text: "Pilna podwójna aktualizacja. W poście trzydziestym użytkownik kongeskog ogłosił wyczerpanie budżetu zero euro i udostępnił kod InkReviews Store na licencji MIT na GitHubie, zapraszając do pull requestów. Sześć minut później, w poście trzydziestym pierwszym, użytkownik wander odpowiedział smuchowi prawdziwą aplikacją E-Ink Level z żółwiem w trybie sto procent spokoju, która przy zero kropka jeden stopnia świeci zakazaną zielenią i wibruje. Koniec transmisji. Pip bip."
       }
     ]
   };
@@ -197,7 +207,7 @@
       heroTurtleBtn: "+1 Turtle",
       heroCertBtn: "Demand CTI Reassessment",
       audioHeading: "Listen to InkReviews Store (Robotic Audio Edition)",
-      audioMeta: "Maximum-monotone robot TTS · 13 chapters · Level mentions: 17 (vs. 0 in Depth 1)",
+      audioMeta: "Maximum-monotone robot TTS · 14 chapters · Level mentions: 19 (vs. 0 in Depth 1)",
       audioPlay: "Play Robotic Readout",
       audioPause: "Pause Robot",
       audioResume: "Resume Robot",
@@ -342,7 +352,7 @@
       heroTurtleBtn: "+1 Żółw",
       heroCertBtn: "Żądaj ponownej oceny CTI",
       audioHeading: "Posłuchaj InkReviews Store (Robotyczna wersja audio)",
-      audioMeta: "Maksymalnie monotonny syntezator robota · 13 rozdziałów · Wzmianki o Poziomicy: 17 (vs 0 w Głębokości 1)",
+      audioMeta: "Maksymalnie monotonny syntezator robota · 14 rozdziałów · Wzmianki o Poziomicy: 19 (vs 0 w Głębokości 1)",
       audioPlay: "Uruchom robotyczny odczyt",
       audioPause: "Wstrzymaj robota",
       audioResume: "Wznów robota",
@@ -518,6 +528,20 @@
       desc: "„Zapytałem GPT [przekreślone] Pomyślałem o wariancie vaporwave. Nie ma za co, żaden problem!” — @buiosu zamienia ruch Żółwiej Poziomicy w neonowy zachód słońca z 1984 roku, całkowicie niekompatybilny z E-Ink.",
       tags: ["100% Calm · 100% Level", "Tryb Vaporwave (/level)", "Ramka Vaporwave (/ring)", "Post #29"]
     },
+    "kongeskog-post-30": {
+      name: "Brak Funduszy: Open-Source (Post #30)",
+      subtitle: "@kongeskog udostępnia kod MIT · Pull requesty mile widziane",
+      gradeLabel: "Open Source",
+      desc: "Po wyczerpaniu wszystkich 0,00 € dotacji, @kongeskog uruchamia osobne strony /ring i /level, chwali się Polskim Żółwiem i otwiera kod InkReviews Store na GitHubie (licencja MIT).",
+      tags: ["Licencja MIT", "Budżet: 0,00 € (wyczerpany)", "GitHub PRs otwarte", "Post #30"]
+    },
+    "wander-post-31": {
+      name: "Prawdziwa Aplikacja: Level Tortoise (Post #31)",
+      subtitle: "@wander odpowiada @smuch (#14) · 0,1° Zielony *buzz*",
+      gradeLabel: "*buzz*",
+      desc: "„Chyba coś zrobiłem 🙃 *buzz*” — @wander odpowiada na prośbę @smuch z Posta #14 prawdziwą minimalistyczną aplikacją Level E-Ink z liniowym żółwiem pod bąbelkiem, który przy 0,1° rozświetla się na zakazaną zieleń.",
+      tags: ["100% Calm Mode", "0,1° Zakazana Zieleń", "Prawdziwy *buzz*", "Post #31"]
+    },
     "level-rgb": {
       name: "Poziomica: Edycja Kolor i Wibracja",
       subtitle: "Nielegalne RGB + wibracja przy 0,0°",
@@ -536,8 +560,8 @@
       name: "Robotyczna Edycja Audio",
       subtitle: "Monotonny lektor robota + syntezator Pip-Bip",
       gradeLabel: "Spokój",
-      desc: "Trzynaście rozdziałów z maksymalnie płaskim, beznamiętnym robotycznym odczytem po angielsku i polsku, z sygnałem rozdziału i trybem czystego Pip-Bip.",
-      tags: ["Prawdziwy TTS robota", "13 rozdziałów", "PL i EN", "Działa offline"]
+      desc: "Czternaście rozdziałów z maksymalnie płaskim, beznamiętnym robotycznym odczytem po angielsku i polsku, z sygnałem rozdziału i trybem czystego Pip-Bip.",
+      tags: ["Prawdziwy TTS robota", "14 rozdziałów", "PL i EN", "Działa offline"]
     },
     "google-g-icon": {
       name: "Synchronizacja kalendarza (Sama ikona „G”)",
@@ -837,8 +861,55 @@
       ]
     },
     {
-      id: "level-rgb",
+      id: "kongeskog-post-30",
       depth: 13,
+      glyph: "PR",
+      name: "Out of Funding: Open-Source Release (Post #30)",
+      subtitle: "@kongeskog Ships /ring & /level · MIT License on GitHub",
+      category: "System Essentials",
+      grade: "A",
+      gradeLabel: "Open Source",
+      words: 62,
+      turtles: true,
+      offline: true,
+      installed: false,
+      system: false,
+      price: "€0",
+      url: "https://forum.mudita.com/t/mudita-big-tech-but-make-it-calm-an-independent-investigation/16884/30",
+      interactive: "post30",
+      desc: "Having exhausted all €0.00 in funding, @kongeskog launches standalone /ring and /level pages, demos Polish Turtle calibration, and open-sources InkReviews Store under the MIT License accepting community pull requests.",
+      tags: ["MIT License", "Funding: €0.00 (Exhausted)", "Accepting GitHub PRs", "Post #30"],
+      ratings: [
+        { user: "@kongeskog", stars: 5, text: "Out of funding — open-sourcing inkreviews and accepting pull requests from community!" }
+      ]
+    },
+    {
+      id: "wander-post-31",
+      depth: 14,
+      glyph: "🟢",
+      name: "Real Level Tortoise App (Post #31)",
+      subtitle: "@wander Answers @smuch (#14) · 0.1° Forbidden Green *buzz*",
+      category: "Spirit Levels",
+      grade: "A",
+      gradeLabel: "*buzz*",
+      words: 12,
+      turtles: true,
+      offline: true,
+      installed: false,
+      system: false,
+      price: "€0",
+      url: "https://forum.mudita.com/t/mudita-big-tech-but-make-it-calm-an-independent-investigation/16884/31",
+      interactive: "post31",
+      desc: "“I might’ve done a thing 🙃 *buzz*” — @wander answers @smuch’s Post #14 request with a real minimalist E-Ink Level app featuring a line-art tortoise carrying the pill vial in 100% CALM MODE that turns forbidden green at 0.1°.",
+      tags: ["100% Calm Mode", "0.1° Forbidden Green", "Real *buzz*", "Post #31"],
+      ratings: [
+        { user: "@wander", stars: 5, text: "I might’ve done a thing 🙃 *buzz* (Post #31)" },
+        { user: "@smuch_vibes", stars: 5, text: "The prophecies of Post #14 have been fulfilled in 0.1° forest green." }
+      ]
+    },
+    {
+      id: "level-rgb",
+      depth: 15,
       glyph: "0°",
       name: "Level: Color Buzz Edition",
       subtitle: "Illegal RGB + Haptic Buzz at 0.0°",
@@ -861,7 +932,7 @@
     },
     {
       id: "inkreviews-system",
-      depth: 14,
+      depth: 16,
       glyph: "IR",
       name: "InkReviews Store (System Store)",
       subtitle: "Cannot Be Uninstalled Through Settings",
@@ -885,7 +956,7 @@
     },
     {
       id: "robotic-audiobook",
-      depth: 15,
+      depth: 17,
       glyph: "🤖",
       name: "Robotic Audio Edition",
       subtitle: "Ultra-Flat Monotone TTS + Beep-Boop Synth",
@@ -899,15 +970,15 @@
       system: false,
       price: "€0",
       interactive: "audio",
-      desc: "Thirteen deadpan chapters read aloud by an aggressively robotic monotone synthesizer (English & Polish) with retro transmission beeps and a Pure Beep-Boop mode.",
-      tags: ["Real Robotic TTS", "13 Chapters", "EN & PL", "Offline Ready"],
+      desc: "Fourteen deadpan chapters read aloud by an aggressively robotic monotone synthesizer (English & Polish) with retro transmission beeps and a Pure Beep-Boop mode.",
+      tags: ["Real Robotic TTS", "14 Chapters", "EN & PL", "Offline Ready"],
       ratings: [
         { user: "@monotone_fan", stars: 5, text: "Sounds like a 1994 fax machine reading a Polish EU grant tender. 10/10." }
       ]
     },
     {
       id: "google-g-icon",
-      depth: 16,
+      depth: 18,
       glyph: "G",
       name: "Calendar Sync (Just the ‘G’ Icon)",
       subtitle: "Off by Default · Commit MOK-8729 Ready",
@@ -944,12 +1015,12 @@
     adbDisabled: false,
     usbConnected: false,
     ghosting: 0,
-    wordsGenerated: 25358,
+    wordsGenerated: 25432,
     wordsRead: 0,
     levelPledges: 1,
     turtles: 3,
     certScore: 99.86,
-    nextDepth: 13,
+    nextDepth: 15,
     snowOn: false,
     avatarRingApplied: false,
     ringRollCall: ["@wander (Post #26)", "@kongeskog 🫡 (Post #27)"],
@@ -2942,6 +3013,8 @@
     if (raw.interactive === "post26") return openPost26Modal(raw);
     if (raw.interactive === "post28") return openPost28Modal(raw);
     if (raw.interactive === "post29") return openPost29Modal(raw);
+    if (raw.interactive === "post30") return openPost30Modal(raw);
+    if (raw.interactive === "post31") return openPost31Modal(raw);
 
     openModal(app.name, `
       <p class="app-meta">${pl ? "Głębokość" : "Depth"} ${raw.depth} · ${raw.words.toLocaleString()} ${pl ? "słów" : "words"} · ${pl ? "Ocena" : "Review Score"} ${raw.grade}</p>
@@ -3655,6 +3728,107 @@
         turtleSim.sim.vaporwave = true;
         turtleSim.setActive(true);
       };
+    });
+  }
+
+  function openPost30Modal(app) {
+    const pl = state.lang === "pl";
+    openModal(pl ? "Post #30 — Brak Funduszy: InkReviews Open-Source (@kongeskog)" : "Post #30 — Out of Funding: InkReviews Open-Source (@kongeskog)", `
+      <div class="grant-box">
+        <div><strong>💸 ${pl ? "Pozostały budżet:" : "Remaining Runway:"}</strong> <code>€0.00 / €0.00 (100% wyczerpane)</code></div>
+        <div><strong>📜 ${pl ? "Licencja:" : "License:"}</strong> <code>MIT License</code> · <a href="https://github.com/kongeskog/inkreviews" rel="noreferrer" target="_blank">github.com/kongeskog/inkreviews</a></div>
+        <div><strong>🚀 ${pl ? "Wydane funkcje:" : "Shipped Modules:"}</strong> Google G Sync · <a href="/ring">/ring</a> · <a href="/level">/level</a> · 🇵🇱 Polski Żółw</div>
+      </div>
+      <div class="card-actions">
+        <a class="btn primary" href="https://github.com/kongeskog/inkreviews" rel="noreferrer" target="_blank">${pl ? "Otwórz repozytorium GitHub (PRs otwarte!)" : "Open GitHub Repo (Accepting PRs!)"}</a>
+        <a class="btn" href="${app.url}" rel="noreferrer" target="_blank">${pl ? "Otwórz Post #30 na forum" : "Open Post #30 on Forum"}</a>
+        <button type="button" id="p30-mock-pr-btn">${pl ? "Otwórz PR: +1 Żółw (Zatwierdzono)" : "Open Mock PR: +1 Turtle (Auto-Merged)"}</button>
+      </div>
+    `, () => {
+      $("p30-mock-pr-btn").onclick = () => {
+        state.turtles += 1;
+        updateMetrics();
+        showToast(pl
+          ? `PR #${state.turtles} zmergowany do main bez czytania kodu! 🐢`
+          : `PR #${state.turtles} auto-merged to main without reading the diff! 🐢`);
+      };
+    });
+  }
+
+  function openPost31Modal(app) {
+    const pl = state.lang === "pl";
+    let angle = 5.3;
+    let calmTortoise = true;
+
+    function renderTortoisePhone() {
+      const isLevel = Math.abs(angle) <= 0.25;
+      const bubbleCx = 140 + (angle / 15) * 44;
+      const color = isLevel ? "#147a32" : "#111111";
+      $("p31-screen").innerHTML = `
+        <div style="border:2.5px solid #111; background:#fff; color:#111; max-width:17.5rem; margin:0 auto; padding:0.75rem 0.9rem 1rem; font-family:system-ui,sans-serif;">
+          <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1.5px solid #111; padding-bottom:0.4rem; margin-bottom:0.8rem; font-weight:700;">
+            <span>Level</span><span>⚙</span>
+          </div>
+          <svg viewBox="0 0 280 ${calmTortoise ? 175 : 70}" style="width:100%; display:block;">
+            <!-- Pill vial -->
+            <rect x="74" y="10" width="132" height="40" rx="20" fill="none" stroke="#111" stroke-width="4"/>
+            <line x1="126" y1="10" x2="126" y2="50" stroke="#111" stroke-width="3"/>
+            <line x1="154" y1="10" x2="154" y2="50" stroke="#111" stroke-width="3"/>
+            <circle cx="${Math.max(96, Math.min(184, bubbleCx))}" cy="30" r="16" fill="none" stroke="${color}" stroke-width="${isLevel ? 6 : 4}"/>
+            ${calmTortoise ? `
+              <!-- Original monochrome line-art tortoise tribute beneath the vial -->
+              <path d="M72 128 C74 62, 206 58, 224 124 L214 132 L76 132 Z" fill="none" stroke="#111" stroke-width="3"/>
+              <path d="M98 130 L106 82 L145 78 L184 84 L196 128 M106 82 L144 104 L184 84 M144 104 L144 130" fill="none" stroke="#111" stroke-width="2"/>
+              <!-- Head left -->
+              <path d="M76 106 C58 98, 42 86, 30 88 C20 90, 20 104, 34 108 C46 112, 60 118, 74 126" fill="none" stroke="#111" stroke-width="3"/>
+              <circle cx="34" cy="95" r="3" fill="#111"/>
+              <!-- Legs & tail -->
+              <path d="M78 128 L66 156 L86 158 L96 132 M104 132 L112 162 L130 160 L124 132 M176 132 L174 156 L192 154 L192 132 M202 130 L216 158 L234 154 L222 128 M224 122 L242 128 L226 130" fill="none" stroke="#111" stroke-width="2.6"/>
+            ` : ""}
+          </svg>
+          <div style="text-align:center; font-size:2.2rem; font-weight:700; margin-top:0.35rem; font-variant-numeric:tabular-nums;">${Math.abs(angle).toFixed(1)}°</div>
+          <div style="text-align:center; font-family:ui-monospace,monospace; font-size:0.75rem; margin-top:0.3rem; color:${isLevel ? "#147a32" : "#111"}; font-weight:${isLevel ? 800 : 600};">
+            ${isLevel ? "Level (*buzz*)" : (calmTortoise ? "TURTLE SPIRIT LEVEL<br>100% CALM MODE ACTIVATED" : "&nbsp;")}
+          </div>
+        </div>
+      `;
+    }
+
+    openModal(pl ? "Post #31 — Prawdziwy Level Tortoise (@wander)" : "Post #31 — Real Level Tortoise App (@wander)", `
+      <p>${pl
+        ? "Odpowiedź @wander na prośbę @smuch z Posta #14: <em>„I might’ve done a thing 🙃 *buzz*”</em>. Przesuń suwak na <strong>0,1°</strong>, aby poczuć zakazaną zieleń!"
+        : "@wander’s reply to @smuch’s Post #14 request: <em>“I might’ve done a thing 🙃 *buzz*”</em>. Slide to <strong>0.1°</strong> to trigger forbidden green!"}</p>
+      <div id="p31-screen"></div>
+      <label class="app-meta" style="display:block; margin:0.65rem 0;">${pl ? "Przechyl telefon:" : "Tilt phone:"}
+        <input type="range" id="p31-slider" class="level-slider" min="-15" max="15" step="0.1" value="5.3">
+      </label>
+      <div class="card-actions">
+        <button type="button" id="p31-zero-btn" class="primary">0.1° (*buzz*)</button>
+        <button type="button" id="p31-calm-btn">${pl ? "Tryb 100% Calm Tortoise: WŁ." : "100% Calm Tortoise: ON"}</button>
+        <a class="btn" href="${app.url}" rel="noreferrer" target="_blank">${pl ? "Zobacz GIF @wander (Post #31)" : "View @wander’s GIF (Post #31)"}</a>
+        <a class="btn" href="/level">${pl ? "Otwórz /level" : "Open /level"}</a>
+      </div>
+    `, () => {
+      $("p31-slider").oninput = (e) => {
+        angle = parseFloat(e.target.value);
+        renderTortoisePhone();
+        if (Math.abs(angle) <= 0.25) playTinyBuzz();
+      };
+      $("p31-zero-btn").onclick = () => {
+        angle = 0.1;
+        $("p31-slider").value = 0.1;
+        renderTortoisePhone();
+        playTinyBuzz();
+        showToast(pl ? "*buzz* 0,1° — Poziom osiągnięty w zakazanej zieleni!" : "*buzz* 0.1° — Level achieved in forbidden forest green!");
+      };
+      $("p31-calm-btn").onclick = () => {
+        calmTortoise = !calmTortoise;
+        $("p31-calm-btn").textContent = calmTortoise
+          ? (pl ? "Tryb 100% Calm Tortoise: WŁ." : "100% Calm Tortoise: ON")
+          : (pl ? "Tryb 100% Calm Tortoise: WYŁ." : "100% Calm Tortoise: OFF");
+        renderTortoisePhone();
+      };
+      renderTortoisePhone();
     });
   }
 
