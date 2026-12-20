@@ -46,17 +46,17 @@
       {
         time: "4:05",
         title: "Chapter 8: Turtle Inspecting a Spirit Level (Post #22)",
-        text: "Visual audit update. At post twenty two, user m-gayden submitted an artificial-intelligence-assisted artwork titled Turtle Inspecting a Spirit Level. The artist candidly disclosed not reading the thread or any associated documents, welcomed substantive criticism, and appreciated the intent. Both turtles and the Level have achieved full artistic convergence. End of chapter eight. Beep."
+        text: "Visual audit update. At post twenty two, a forum member submitted an artificial-intelligence-assisted artwork titled Turtle Inspecting a Spirit Level. The artist candidly disclosed not reading the thread or any associated documents, welcomed substantive criticism, and appreciated the intent. Both turtles and the Level have achieved full artistic convergence. End of chapter eight. Beep."
       },
       {
         time: "4:38",
         title: "Chapter 9: Polish Grant Bureaucracy & Merry Christmas (Post #24)",
-        text: "Holiday update. At post twenty four, user buiosu declared that the Mudita community has finally acquired an inside joke that will be remembered for decades. Summarizing project FENG dot zero one dot zero one as truncated, buiosu offered Central European insight into how funding applications are worded for reviewers, concluded it is a disagreement rather than a conspiracy, and wished everyone a Merry Christmas. Robot wishes you a calm holiday season. End of chapter nine. Beep."
+        text: "Holiday update. At post twenty four, a forum member declared that the Mudita community has finally acquired an inside joke that will be remembered for decades. Summarizing project FENG dot zero one dot zero one as truncated, the commenter offered Central European insight into how funding applications are worded for reviewers, concluded it is a disagreement rather than a conspiracy, and wished everyone a Merry Christmas. Robot wishes you a calm holiday season. End of chapter nine. Beep."
       },
       {
         time: "5:12",
         title: "Chapter 10: Still No Desktop Computer (Post #25)",
-        text: "Citation update. At post twenty five, user jen reported feeling rather special after being quoted in the review of the review investigation review artificial intelligence debating with itself and presenting itself as a reasonable discussion standpoint review two point zero. User jen further confirmed: I still have no desktop computer. USB-C A-D-B cable status: unplugged indefinitely. End of chapter ten. Beep."
+        text: "Citation update. At post twenty five, a quoted forum member reported feeling rather special after being quoted in the review of the review investigation review artificial intelligence debating with itself and presenting itself as a reasonable discussion standpoint review two point zero. They further confirmed: I still have no desktop computer. USB-C A-D-B cable status: unplugged indefinitely. End of chapter ten. Beep."
       },
       {
         time: "5:44",
@@ -66,12 +66,12 @@
       {
         time: "6:12",
         title: "Chapter 12: Chalkboard Restraint (Post #28)",
-        text: "Restraint update. At post twenty eight, user gezimos posted zero typed words and a single chalkboard image reading: I should keep my mouth shut. I should keep my mouth shut. I should keep my mouth shut. Robot salutes maximum calm restraint. End of chapter twelve. Beep."
+        text: "Restraint update. At post twenty eight, a forum member posted zero typed words and a single chalkboard image reading: I should keep my mouth shut. I should keep my mouth shut. I should keep my mouth shut. Robot salutes maximum calm restraint. End of chapter twelve. Beep."
       },
       {
         time: "6:40",
         title: "Chapter 13: Vaporwave Pro-Turtle Spirit Level (Post #29)",
-        text: "Aesthetic update. At post twenty nine, user buiosu struck through the words I asked G-P-T and unveiled a full 1984 neon vaporwave poster declaring: I stand with the turtle spirit level, one hundred percent calm, one hundred percent level, pro-turtle spirit level. No sweat. Both the standalone Level page and Avatar Ring Studio now include optional Vaporwave mode. End of chapter thirteen. Beep."
+        text: "Aesthetic update. At post twenty nine, a forum member struck through the words I asked G-P-T and unveiled a full 1984 neon vaporwave poster declaring: I stand with the turtle spirit level, one hundred percent calm, one hundred percent level, pro-turtle spirit level. No sweat. Both the standalone Level page and Avatar Ring Studio now include optional Vaporwave mode. End of chapter thirteen. Beep."
       },
       {
         time: "7:10",
@@ -81,7 +81,7 @@
       {
         time: "7:40",
         title: "Chapter 15: Just Push the Skip Button (Post #32)",
-        text: "Pragmatic breakthrough. Thirty one posts and twenty five thousand words into the debate, user jaisgossman asked: cannot you just push the skip button when prompted to sign into InkApps? Worked for me. InkReviews Store now features a working Post thirty two Skip Button right beside the Audi Q8 login wall. End of chapter fifteen. Beep."
+        text: "Pragmatic breakthrough. Thirty one posts and twenty five thousand words into the debate, a forum member asked: cannot you just push the skip button when prompted to sign into InkApps? Worked for me. InkReviews Store now features a working Post thirty two Skip Button right beside the Audi Q8 login wall. End of chapter fifteen. Beep."
       },
       {
         time: "8:08",
@@ -133,17 +133,17 @@
       {
         time: "4:05",
         title: "Rozdział 8: Żółw kontrolujący poziomicę (Post #22)",
-        text: "Aktualizacja wizualna. W poście dwudziestym drugim użytkownik m-gayden opublikował wygenerowany z pomocą AI obraz pod tytułem Żółw kontrolujący poziomicę. Autor otwarcie przyznał, że nie przeczytał całego wątku ani raportów, docenił jednak intencję i zaprosił do merytorycznej krytyki. Żółwie oraz Poziomica osiągnęły pełną syntezę artystyczną. Koniec rozdziału ósmego. Pip."
+        text: "Aktualizacja wizualna. W poście dwudziestym drugim użytkownik forum opublikował wygenerowany z pomocą AI obraz pod tytułem Żółw kontrolujący poziomicę. Autor otwarcie przyznał, że nie przeczytał całego wątku ani raportów, docenił jednak intencję i zaprosił do merytorycznej krytyki. Żółwie oraz Poziomica osiągnęły pełną syntezę artystyczną. Koniec rozdziału ósmego. Pip."
       },
       {
         time: "4:38",
         title: "Rozdział 9: Polska biurokracja grantowa i Wesołych Świąt (Post #24)",
-        text: "Aktualizacja świąteczna. W poście dwudziestym czwartym użytkownik buiosu ogłosił, że społeczność Mudity doczekała się wreszcie własnego żartu na dekady. Zwrócił uwagę na realia pisania polskich wniosków o dotacje unijne pod kątem recenzentów, podsumował sprawę jako różnicę zdań zamiast spisku i życzył wszystkim Wesołych Świąt. Robot również życzy spokojnych świąt. Koniec rozdziału dziewiątego. Pip."
+        text: "Aktualizacja świąteczna. W poście dwudziestym czwartym użytkownik forum ogłosił, że społeczność Mudity doczekała się wreszcie własnego żartu na dekady. Zwrócił uwagę na realia pisania polskich wniosków o dotacje unijne pod kątem recenzentów, podsumował sprawę jako różnicę zdań zamiast spisku i życzył wszystkim Wesołych Świąt. Robot również życzy spokojnych świąt. Koniec rozdziału dziewiątego. Pip."
       },
       {
         time: "5:12",
         title: "Rozdział 10: Nadal brak komputera stacjonarnego (Post #25)",
-        text: "Aktualizacja cytowań. W poście dwudziestym piątym użytkowniczka jen przyznała, że czuje się dość wyjątkowo jako osoba zacytowana w recenzji śledztwa recenzji, w której sztuczna inteligencja debatuje sama ze sobą jako rozsądne stanowisko w dyskusji dwa kropka zero. Potwierdziła również: nadal nie mam komputera stacjonarnego. Status kabla USB-C A-D-B: bezterminowo odłączony. Koniec rozdziału dziesiątego. Pip."
+        text: "Aktualizacja cytowań. W poście dwudziestym piątym zacytowana osoba z forum przyznała, że czuje się dość wyjątkowo w recenzji śledztwa recenzji, w której sztuczna inteligencja debatuje sama ze sobą jako rozsądne stanowisko w dyskusji dwa kropka zero. Potwierdziła również: nadal nie mam komputera stacjonarnego. Status kabla USB-C A-D-B: bezterminowo odłączony. Koniec rozdziału dziesiątego. Pip."
       },
       {
         time: "5:44",
@@ -153,12 +153,12 @@
       {
         time: "6:12",
         title: "Rozdział 12: Tablicowa Powściągliwość (Post #28)",
-        text: "Aktualizacja powściągliwości. W poście dwudziestym ósmym użytkownik gezimos nie napisał ani jednego słowa i wstawił sam obrazek tablicy z napisem: powinienem trzymać język za zębami. Powinienem trzymać język za zębami. Robot docenia wzorowy spokój. Koniec rozdziału dwunastego. Pip."
+        text: "Aktualizacja powściągliwości. W poście dwudziestym ósmym użytkownik forum nie napisał ani jednego słowa i wstawił sam obrazek tablicy z napisem: powinienem trzymać język za zębami. Powinienem trzymać język za zębami. Robot docenia wzorowy spokój. Koniec rozdziału dwunastego. Pip."
       },
       {
         time: "6:40",
         title: "Rozdział 13: Vaporwave Żółwia Poziomica (Post #29)",
-        text: "Aktualizacja estetyczna. W poście dwudziestym dziewiątym użytkownik buiosu przekreślił słowa zapytałem GPT i przedstawił neonowy plakat vaporwave: sto procent spokoju, sto procent poziomu, pro-żółwia poziomica. Bez wysiłku. Strona Poziomicy oraz Studio Awatara mają teraz opcjonalny tryb Vaporwave. Koniec rozdziału trzynastego. Pip."
+        text: "Aktualizacja estetyczna. W poście dwudziestym dziewiątym użytkownik forum przekreślił słowa zapytałem GPT i przedstawił neonowy plakat vaporwave: sto procent spokoju, sto procent poziomu, pro-żółwia poziomica. Bez wysiłku. Strona Poziomicy oraz Studio Awatara mają teraz opcjonalny tryb Vaporwave. Koniec rozdziału trzynastego. Pip."
       },
       {
         time: "7:10",
@@ -168,7 +168,7 @@
       {
         time: "7:40",
         title: "Rozdział 15: Wystarczy kliknąć Pomiń (Post #32)",
-        text: "Pragmatyczny przełom. Po trzydziestu jeden postach i dwudziestu pięciu tysiącach słów użytkownik jaisgossman zapytał: czy nie można po prostu kliknąć przycisku Pomiń przy logowaniu? U mnie zadziałało. InkReviews Store posiada teraz prawdziwy przycisk Pomiń z Posta trzydziestego drugiego. Koniec rozdziału piętnastego. Pip."
+        text: "Pragmatyczny przełom. Po trzydziestu jeden postach i dwudziestu pięciu tysiącach słów użytkownik forum zapytał: czy nie można po prostu kliknąć przycisku Pomiń przy logowaniu? U mnie zadziałało. InkReviews Store posiada teraz prawdziwy przycisk Pomiń z Posta trzydziestego drugiego. Koniec rozdziału piętnastego. Pip."
       },
       {
         time: "8:08",
@@ -499,11 +499,11 @@
       desc: "Finansowana społecznościowo przez @wander w Claude Artifact. Gwarantuje, że na ten moment nie ma sklepu. Aktualizacja: zebrano 1 żółwia — zgodnie z dokumentami trafia na Poziomicę.",
       tags: ["100% żółwie offline", "Zebrano: 1 żółw → Poziomica", "Cel: 0 €", "Autor nie czytał"]
     },
-    "ally-post-16": {
+    "post-16-rebuttal": {
       name: "Replika na Głębokość 2 (Post #16)",
       subtitle: "Dobra wiara, prywatne repo i kontekst UE",
       gradeLabel: "Przeczytano!",
-      desc: "Historyczna anomalia w wątku 16884: @Allygirl naprawdę przeczytała Głębokość 2. Wyjaśniła prywatne 3-tygodniowe repozytorium, doceniła kontekst zasad dotacji UE, podtrzymała pytanie o usuwanie InkApps — a w Poście #19 oceniła satyrę jako „Pretty funny actually”.",
+      desc: "Historyczna anomalia w wątku 16884: autorka naprawdę przeczytała Głębokość 2. Wyjaśniła prywatne 3-tygodniowe repozytorium, doceniła kontekst zasad dotacji UE, podtrzymała pytanie o usuwanie InkApps — a w Poście #19 oceniła satyrę jako „Pretty funny actually”.",
       tags: ["Faktycznie przeczytała (!)", "Prywatne repo (3 tyg.)", "Kontekst UE doceniony", "Post #19: „Pretty funny”"]
     },
     "wander-post-17": {
@@ -520,25 +520,25 @@
       desc: "Historyczny przełom dziennikarski: @smuch naprawdę wysłuchał całej 47-minutowej wersji audio mudita.review i ujawnił jej najpoważniejsze pominięcie — ani jednej wzmianki o aplikacji Poziomica.",
       tags: ["Wysłuchano 47:59 (!)", "Wzmianki o Poziomicy: 0", "Audyt audio", "Post #21"]
     },
-    "mgayden-post-22": {
+    "post-22-turtle": {
       name: "ŻółwKontrolującyPoziomicę (Post #22)",
-      subtitle: "Wizualny audyt AI od @mgayden · Wątek nieprzeczytany",
+      subtitle: "Wizualny audyt AI z Posta #22 · Wątek nieprzeczytany",
       gradeLabel: "Sztuka",
-      desc: "Szczytowa synteza wątku od @mgayden: otwarcie przyznaje, że nie przeczytał wątku ani dokumentów, docenił intencję, zaprosił do krytyki i stworzył wizualny audyt żółwia kontrolującego poziomicę.",
+      desc: "Szczytowa synteza wątku w Poście #22: autor otwarcie przyznaje, że nie przeczytał wątku ani dokumentów, docenił intencję, zaprosił do krytyki i stworzył wizualny audyt żółwia kontrolującego poziomicę.",
       tags: ["Fuzja Żółwia i Poziomicy", "Wątek nieprzeczytany", "Nota o AI w komplecie", "Post #22"]
     },
-    "buiosu-post-24": {
+    "post-24-bureaucracy": {
       name: "Analiza Polskiej Biurokracji (Post #24)",
-      subtitle: "@buiosu o wnioskach UE · Wesołych Świąt 🎄",
+      subtitle: "Post #24 o wnioskach UE · Wesołych Świąt 🎄",
       gradeLabel: "Świąteczne",
       desc: "Ogłasza wątek 16884 oficjalnym żartem społeczności Mudity na dekady, wyjaśnia realia pisania wniosków o dotacje unijne pod recenzentów („[truncated] FENG [truncated]”), podsumowuje sprawę jako różnicę zdań i życzy Wesołych Świąt.",
       tags: ["Oficjalny żart społeczności", "Polski kontekst UE", "Śnieg E-Ink ❄️", "Wesołych Świąt 🎄"]
     },
-    "jen-post-25": {
+    "post-25-nodesktop": {
       name: "Cytat VIP: Bez Komputera (Post #25)",
-      subtitle: "@jen czuje się wyjątkowo · Nadal bez komputera stacjonarnego",
+      subtitle: "Post #25 · Nadal bez komputera stacjonarnego",
       gradeLabel: "Cytat VIP",
-      desc: "Zacytowana z t/16572/83 w Głębokości 2, @jen wpada do wątku 16884, czując się dość wyjątkowo w „recenzji śledztwa recenzji AI debatującego ze sobą… 2.0” — i potwierdza, że nadal nie ma komputera stacjonarnego.",
+      desc: "Zacytowana z t/16572/83 w Głębokości 2 osoba wpada do wątku 16884 w Poście #25, czując się dość wyjątkowo w „recenzji śledztwa recenzji AI debatującego ze sobą… 2.0” — i potwierdza, że nadal nie ma komputera stacjonarnego.",
       tags: ["Nadal bez komputera", "Cytowana w Głębokości 2", "AI debatuje ze sobą 2.0", "Post #25"]
     },
     "wander-post-26": {
@@ -548,18 +548,18 @@
       desc: "Dla każdego, kto stoi murem za Żółwią Poziomicą: @wander wrzucił w Poście #26 przezroczystą ramkę na zdjęcie profilowe. Stwórz własny awatar lokalnie w przeglądarce (E-Ink lub Nielegalne RGB) albo pobierz oryginał @wander z forum. Po założeniu nie da się odinstalować.",
       tags: ["Stoję z Żółwią Poziomicą", "Studio Awatara", "Nieusuwalny", "Post #26"]
     },
-    "gezimos-post-28": {
+    "post-28-chalkboard": {
       name: "Tablica za Karę (Post #28)",
-      subtitle: "@gezimos pisze linijki · „Powinienem trzymać język za zębami”",
+      subtitle: "Post #28 · „Powinienem trzymać język za zębami”",
       gradeLabel: "Cisza",
-      desc: "W kultowym, całkowicie bezsłownym poście z samym obrazkiem (Post #28), @gezimos wpada do wątku 16884 wyłącznie po to, by pisać kredą na tablicy „I should keep my mouth shut” — ustanawiając wzorzec spokoju i powściągliwości.",
+      desc: "W kultowym, całkowicie bezsłownym poście z samym obrazkiem (Post #28), autor wpada do wątku 16884 wyłącznie po to, by pisać kredą na tablicy „I should keep my mouth shut” — ustanawiając wzorzec spokoju i powściągliwości.",
       tags: ["0 wpisanych słów", "Interaktywna tablica", "Szczyt powściągliwości", "Post #28"]
     },
-    "buiosu-post-29": {
+    "post-29-vaporwave": {
       name: "Vaporwave Żółwia Poziomica (Post #29)",
-      subtitle: "@buiosu · 100% CALM · 100% LEVEL · Pro-Turtle 🌴",
+      subtitle: "Post #29 · 100% CALM · 100% LEVEL · Pro-Turtle 🌴",
       gradeLabel: "Vaporwave",
-      desc: "„Zapytałem GPT [przekreślone] Pomyślałem o wariancie vaporwave. Nie ma za co, żaden problem!” — @buiosu zamienia ruch Żółwiej Poziomicy w neonowy zachód słońca z 1984 roku, całkowicie niekompatybilny z E-Ink.",
+      desc: "„Zapytałem GPT [przekreślone] Pomyślałem o wariancie vaporwave. Nie ma za co, żaden problem!” — Post #29 zamienia ruch Żółwiej Poziomicy w neonowy zachód słońca z 1984 roku, całkowicie niekompatybilny z E-Ink.",
       tags: ["100% Calm · 100% Level", "Tryb Vaporwave (/level)", "Ramka Vaporwave (/ring)", "Post #29"]
     },
     "kongeskog-post-30": {
@@ -576,14 +576,14 @@
       desc: "„Chyba coś zrobiłem 🙃 *buzz*” — @wander odpowiada na prośbę @smuch z Posta #14 prawdziwą minimalistyczną aplikacją Level E-Ink z liniowym żółwiem pod bąbelkiem, który przy 0,1° rozświetla się na zakazaną zieleń.",
       tags: ["100% Calm Mode", "0,1° Zakazana Zieleń", "Prawdziwy *buzz*", "Post #31"]
     },
-    "jaisgossman-post-32": {
+    "post-32-skip": {
       name: "Wystarczy kliknąć Pomiń (Post #32)",
-      subtitle: "@jaisgossman · „U mnie zadziałało!”",
+      subtitle: "Post #32 · „U mnie zadziałało!”",
       gradeLabel: "Pominięto!",
-      desc: "Po 31 postach i 25 000 słów o kontach, żółwiach i poziomicach @jaisgossman zadaje najprostsze pytanie w całym wątku: „Czy nie można po prostu kliknąć przycisku Pomiń przy logowaniu? U mnie zadziałało!”",
+      desc: "Po 31 postach i 25 000 słów o kontach, żółwiach i poziomicach Post #32 zadaje najprostsze pytanie w całym wątku: „Czy nie można po prostu kliknąć przycisku Pomiń przy logowaniu? U mnie zadziałało!”",
       tags: ["Przycisk Pomiń działa!", "Zero logowania Audi Q8", "Pragmatyzm 10/10", "Post #32"]
     },
-    "ally-post-33": {
+    "post-33-reading": {
       name: "Obowiązkowe Czytanie: Tsk Tsk Tsk (Post #33)",
       subtitle: "„Naprawdę powinniście to przeczytać. Tsk tsk tsk.” · Kontrola czytelnictwa",
       gradeLabel: "Tsk Tsk",
@@ -656,7 +656,7 @@
       ratings: [
         { user: "@kongeskog", stars: 4, text: "Didn’t read it, but I’m happy for you. Or sorry that happened." },
         { user: "@smuch", stars: 2, text: "Listened to the entire 47:59 review. It did not mention the Level app. (Post #21)" },
-        { user: "@alfred_fan", stars: 5, text: "Have you considered selling your phone? Have a nice day." }
+        { user: "@minimalist_adviser", stars: 5, text: "Have you considered selling your phone? Have a nice day." }
       ]
     },
     {
@@ -706,7 +706,7 @@
       ]
     },
     {
-      id: "ally-post-16",
+      id: "post-16-rebuttal",
       depth: 4,
       glyph: "#16",
       name: "Rebuttal to Depth 2 (Post #16)",
@@ -722,7 +722,7 @@
       price: "€0",
       url: "https://forum.mudita.com/t/mudita-big-tech-but-make-it-calm-an-independent-investigation/16884/16",
       interactive: "post16",
-      desc: "Historic thread anomaly: @Allygirl actually read Depth 2. Clarifies her 3-week private working repo, acknowledges the EU funding-regulation context, repeats her core InkApps removal question—and later rated the whole store “Pretty funny actually” (Post #19).",
+      desc: "Historic thread anomaly: the Depth 1 author actually read Depth 2. Clarifies her 3-week private working repo, acknowledges the EU funding-regulation context, repeats her core InkApps removal question—and later rated the whole store “Pretty funny actually” (Post #19).",
       tags: ["Actually Read Depth 2 (!)", "Private Repo Context", "EU Rules Noted", "Post #19: “Pretty funny”"],
       ratings: [
         { user: "Forum Quote (Post #19)", stars: 5, text: "“Pretty funny actually.” (Post #19)" },
@@ -774,16 +774,16 @@
       desc: "Breaking journalistic milestone: @smuch actually listened to the entire 47:59 audio edition of mudita.review and uncovered its gravest documentary omission—not a single mention of the Level app.",
       tags: ["47:59 Verified Listened (!)", "Level Mentions: 0", "Audio Audit", "Post #21"],
       ratings: [
-        { user: "@smuch", stars: 5, text: "Dear @allygirl I listened to your entire review and it did not mention the Level app." },
+        { user: "@smuch", stars: 5, text: "I listened to your entire review and it did not mention the Level app. (Post #21)" },
         { user: "@robot_narrator", stars: 5, text: "Beep. Chapter 7 has been added to mention the Level five extra times." }
       ]
     },
     {
-      id: "mgayden-post-22",
+      id: "post-22-turtle",
       depth: 7,
       glyph: "🐢",
       name: "TurtleInspectingaSpiritLevel (Post #22)",
-      subtitle: "AI-Assisted Visual Audit by @mgayden · Thread Unread",
+      subtitle: "AI-Assisted Visual Audit (Post #22) · Thread Unread",
       category: "Spirit Levels",
       grade: "A",
       gradeLabel: "Fine Art",
@@ -795,7 +795,7 @@
       price: "€0",
       url: "https://forum.mudita.com/t/mudita-big-tech-but-make-it-calm-an-independent-investigation/16884/22",
       interactive: "post22",
-      desc: "Peak thread synthesis by @mgayden: openly admits not reading the thread or associated reviews, appreciates the intent, welcomes substantive criticism, and delivers an AI-assisted visual audit of a turtle inspecting a spirit level.",
+      desc: "Peak thread synthesis in Post #22: openly admits not reading the thread or associated reviews, appreciates the intent, welcomes substantive criticism, and delivers an AI-assisted visual audit of a turtle inspecting a spirit level.",
       tags: ["Turtle + Level Fusion", "Thread Unread (Honest)", "AI Disclosure Included", "Post #22"],
       ratings: [
         { user: "Forum Excerpt (Post #22)", stars: 5, text: "“I have not read the thread in its entirety nor the associated reviews, but I did appreciate the intent.”" },
@@ -803,11 +803,11 @@
       ]
     },
     {
-      id: "buiosu-post-24",
+      id: "post-24-bureaucracy",
       depth: 8,
       glyph: "🎄",
       name: "Polish Bureaucracy Analysis (Post #24)",
-      subtitle: "@buiosu on EU Grant Wording · Merry Christmas",
+      subtitle: "Post #24 on EU Grant Wording · Merry Christmas",
       category: "Meta-Reviews",
       grade: "A",
       gradeLabel: "Festive",
@@ -826,11 +826,11 @@
       ]
     },
     {
-      id: "jen-post-25",
+      id: "post-25-nodesktop",
       depth: 9,
       glyph: "#25",
       name: "No-Desktop VIP Citation (Post #25)",
-      subtitle: "@jen Feels Rather Special · Still Has No Desktop Computer",
+      subtitle: "Post #25 · Still Has No Desktop Computer",
       category: "Meta-Reviews",
       grade: "A",
       gradeLabel: "VIP Cited",
@@ -842,7 +842,7 @@
       price: "€0",
       url: "https://forum.mudita.com/t/mudita-big-tech-but-make-it-calm-an-independent-investigation/16884/25",
       interactive: "post25",
-      desc: "Having been quoted from t/16572/83 in Depth 2, @jen arrives in Thread 16884 feeling rather special about starring in “the review of the review investigation review AI debating with itself… review 2.0”—and confirms she still has no desktop computer.",
+      desc: "Having been quoted from t/16572/83 in Depth 2, a forum member arrives in Thread 16884 feeling rather special about starring in “the review of the review investigation review AI debating with itself… review 2.0”—and confirms they still have no desktop computer.",
       tags: ["Still No Desktop Computer", "Quoted in Depth 2", "AI Debating Itself 2.0", "Post #25"],
       ratings: [
         { user: "Forum Excerpt (Post #25)", stars: 5, text: "“I feel rather special having been quoted in the review of the review investigation review AI debating with itself… review 2.0. I still have no desktop computer.”" },
@@ -875,11 +875,11 @@
       ]
     },
     {
-      id: "gezimos-post-28",
+      id: "post-28-chalkboard",
       depth: 11,
       glyph: "✍️",
       name: "Chalkboard Detention (Post #28)",
-      subtitle: "@gezimos Writes Lines · “I should keep my mouth shut”",
+      subtitle: "Post #28 · “I should keep my mouth shut”",
       category: "Meta-Reviews",
       grade: "A",
       gradeLabel: "Silent",
@@ -891,7 +891,7 @@
       price: "€0",
       url: "https://forum.mudita.com/t/mudita-big-tech-but-make-it-calm-an-independent-investigation/16884/28",
       interactive: "post28",
-      desc: "In an iconic zero-word image-only cameo (Post #28), @gezimos drops into Thread 16884 solely to write “I should keep my mouth shut” repeatedly on a chalkboard—setting the gold standard for calm restraint.",
+      desc: "In an iconic zero-word image-only cameo (Post #28), a forum member drops into Thread 16884 solely to write “I should keep my mouth shut” repeatedly on a chalkboard—setting the gold standard for calm restraint.",
       tags: ["0 Words Typed", "Interactive Chalkboard", "Peak Calm Restraint", "Post #28"],
       ratings: [
         { user: "@chalkboard_fan", stars: 5, text: "Zero typed words—just a chalkboard writing ‘I should keep my mouth shut.’ (Post #28)" },
@@ -899,11 +899,11 @@
       ]
     },
     {
-      id: "buiosu-post-29",
+      id: "post-29-vaporwave",
       depth: 12,
       glyph: "🌴",
       name: "Vaporwave Turtle Spirit Level (Post #29)",
-      subtitle: "@buiosu · 100% CALM · 100% LEVEL · Pro-Turtle",
+      subtitle: "Post #29 · 100% CALM · 100% LEVEL · Pro-Turtle",
       category: "Spirit Levels",
       grade: "D",
       gradeLabel: "Vaporwave",
@@ -915,7 +915,7 @@
       price: "€0",
       url: "https://forum.mudita.com/t/mudita-big-tech-but-make-it-calm-an-independent-investigation/16884/29",
       interactive: "post29",
-      desc: "“I thought of making vaporwave-themed variant. Your welcome! No sweat.” — @buiosu turns the Turtle Spirit Level movement into a 1984 neon Outrun sunset completely incompatible with monochrome E-Ink.",
+      desc: "“I thought of making vaporwave-themed variant. Your welcome! No sweat.” — Post #29 turns the Turtle Spirit Level movement into a 1984 neon Outrun sunset completely incompatible with monochrome E-Ink.",
       tags: ["100% Calm · 100% Level", "Vaporwave Sunset (/level)", "Vaporwave Ring (/ring)", "Post #29"],
       ratings: [
         { user: "Forum Excerpt (Post #29)", stars: 5, text: "“I thought of making vaporwave-themed variant. Your welcome! No sweat.” (Post #29)" },
@@ -970,11 +970,11 @@
       ]
     },
     {
-      id: "jaisgossman-post-32",
+      id: "post-32-skip",
       depth: 15,
       glyph: "⏭",
       name: "Just Push the Skip Button (Post #32)",
-      subtitle: "@jaisgossman · “Worked for me!”",
+      subtitle: "Post #32 · “Worked for me!”",
       category: "System Essentials",
       grade: "A",
       gradeLabel: "Skipped!",
@@ -986,14 +986,14 @@
       price: "€0",
       url: "https://forum.mudita.com/t/mudita-big-tech-but-make-it-calm-an-independent-investigation/16884/32",
       interactive: "post32",
-      desc: "Thirty-one posts and 25,000+ words into the account-wall, turtle, and spirit-level saga, @jaisgossman drops the most practical question in the thread: “Can’t you just push the skip button when prompted to sign into InkApps? Worked for me!”",
+      desc: "Thirty-one posts and 25,000+ words into the account-wall, turtle, and spirit-level saga, Post #32 drops the most practical question in the thread: “Can’t you just push the skip button when prompted to sign into InkApps? Worked for me!”",
       tags: ["Skip Button Works!", "Zero Audi Q8 Logins", "10/10 Pragmatism", "Post #32"],
       ratings: [
         { user: "Forum Excerpt (Post #32)", stars: 5, text: "“Can’t you just push the skip button when prompted to sign into InkApps? Worked for me!” (Post #32)" }
       ]
     },
     {
-      id: "ally-post-33",
+      id: "post-33-reading",
       depth: 16,
       glyph: "☝️",
       name: "Mandatory Reading Enforcement (Post #33)",
@@ -1009,7 +1009,7 @@
       price: "€0",
       url: "https://forum.mudita.com/t/mudita-big-tech-but-make-it-calm-an-independent-investigation/16884/33",
       interactive: "post33",
-      desc: "In Post #33, @Allygirl reminds the thread about her “at the moment” caveat and issues an official “Tsk tsk tsk” citation for replying without reading—directly violating ReviewOS R 2.0.0’s core 0-words-read guarantee.",
+      desc: "Post #33 reminds the thread about the “at the moment” caveat and issues an official “Tsk tsk tsk” citation for replying without reading—directly violating ReviewOS R 2.0.0’s core 0-words-read guarantee.",
       tags: ["Tsk Tsk Tsk ☝️", "Unread Reading Quiz", "Conflicts With Bug #17", "Post #33"],
       ratings: [
         { user: "@compliance_hall_monitor", stars: 1, text: "Replying without reading? Tsk tsk tsk! (Rating submitted without reading Post #33.)" },
@@ -2755,7 +2755,7 @@
         updateTelemetryUi();
         if (sim.vaporwave) sayQuip("100% CALM · 100% LEVEL 🌴", "100% CALM · 100% LEVEL 🌴", 3.0);
         showToast(sim.vaporwave
-          ? (state.lang === "pl" ? "🌴 Tryb Vaporwave 1984 (@buiosu Post #29) włączony!" : "🌴 Vaporwave 1984 mode (@buiosu Post #29) active!")
+          ? (state.lang === "pl" ? "🌴 Tryb Vaporwave 1984 (Post #29) włączony!" : "🌴 Vaporwave 1984 mode (Post #29) active!")
           : (state.lang === "pl" ? "Tryb Vaporwave wyłączony." : "Vaporwave sunset off."));
       },
       updateUi: updateTelemetryUi,
@@ -3113,7 +3113,7 @@
       <div class="card-actions">
         <button type="button" id="confirm-signin-btn" class="primary">${pl ? "Zaloguj i kontynuuj" : "Sign In &amp; Continue"}</button>
         <button type="button" id="skip-signin-btn">${pl ? "Pomiń (tylko przeglądanie z nudów)" : "Skip (Browse Out of Boredom Only)"}</button>
-        <button type="button" id="skip-p32-btn">${pl ? "⏭ Po prostu kliknij Pomiń (@jaisgossman #32)" : "⏭ Just Push Skip (@jaisgossman #32)"}</button>
+        <button type="button" id="skip-p32-btn">${pl ? "⏭ Po prostu kliknij Pomiń (Post #32)" : "⏭ Just Push Skip (Post #32)"}</button>
       </div>
     `, () => {
       $("confirm-signin-btn").onclick = () => {
@@ -3135,8 +3135,8 @@
         updateMetrics();
         closeModal();
         showToast(pl
-          ? "⏭ U mnie zadziałało! (@jaisgossman Post #32) — Pominąłeś logowanie bez wynajmowania Audi Q8."
-          : "⏭ Worked for me! (@jaisgossman Post #32) — Skipped Review Account without renting an Audi Q8.");
+          ? "⏭ U mnie zadziałało! (Post #32) — Pominąłeś logowanie bez wynajmowania Audi Q8."
+          : "⏭ Worked for me! (Post #32) — Skipped Review Account without renting an Audi Q8.");
         if (pendingInstallId) installApp(pendingInstallId);
       };
     });
@@ -3231,7 +3231,7 @@
   function openPost16Modal(app) {
     const pl = state.lang === "pl";
     openModal(pl ? "Post #16 — Anomalia: Ktoś naprawdę to przeczytał!" : "Post #16 — Anomaly: Someone Actually Read Depth 2!", `
-      <p><strong>${pl ? "Podsumowanie odpowiedzi @Allygirl (Post #16 & #19):" : "Summary of @Allygirl’s Reply (Post #16 & #19):"}</strong></p>
+      <p><strong>${pl ? "Podsumowanie odpowiedzi autorki (Post #16 & #19):" : "Summary of the Depth 1 Author’s Reply (Post #16 & #19):"}</strong></p>
       <div class="grant-box">
         <div>• ${pl ? "Zwróciła uwagę, że krytykowanie raportu bez jego przeczytania jest dość niezwykłe (słusznie!)." : "Pointed out that publishing a critique without reading the original is somewhat extraordinary (fair!)."}</div>
         <div>• ${pl ? "Wyjaśniła, że prywatne repozytorium robocze powstało ok. 3 tygodnie przed publikacją (publiczne repo było wersją do publikacji)." : "Clarified her private working repository predated publication by ~3 weeks (the public repo was the publication staging build)."}</div>
@@ -3361,10 +3361,10 @@
         <text x="222" y="88" text-anchor="middle" fill="currentColor" font-family="ui-monospace,monospace" font-size="10">${state.levelAngle.toFixed(1)}° ${isZero ? "— RGB BUZZ!" : "— INSPECTING..."}</text>
       </svg>
     `;
-    openModal(pl ? "Post #22 — ŻółwKontrolującyPoziomicę (@mgayden)" : "Post #22 — TurtleInspectingaSpiritLevel (@mgayden)", `
+    openModal(pl ? "Post #22 — ŻółwKontrolującyPoziomicę" : "Post #22 — TurtleInspectingaSpiritLevel", `
       ${svgTribute}
       <div class="grant-box" style="margin-top:0.85rem;">
-        <div><strong>🎨 ${pl ? "Autor:" : "Artist:"}</strong> @mgayden (<a href="${app.url}" rel="noreferrer" target="_blank">Post #22</a>)</div>
+        <div><strong>🎨 ${pl ? "Źródło:" : "Source:"}</strong> ${pl ? "Użytkownik forum" : "Forum member"} (<a href="${app.url}" rel="noreferrer" target="_blank">Post #22</a>)</div>
         <div><strong>📖 ${pl ? "Przeczytano wątek/raporty:" : "Read thread/reviews:"}</strong> ${pl ? "Nie (ale intencja doceniona)" : "No (intent appreciated)"}</div>
         <div><strong>🤖 ${pl ? "Nota o AI:" : "AI Disclosure:"}</strong> ${pl ? "Przygotowano z szeroką pomocą sztucznej inteligencji" : "Prepared with extensive assistance from artificial intelligence"}</div>
       </div>
@@ -3418,9 +3418,9 @@
 
   function openPost24Modal(app) {
     const pl = state.lang === "pl";
-    openModal(pl ? "Post #24 — Polska Biurokracja i Wesołych Świąt (@buiosu)" : "Post #24 — Polish Bureaucracy & Merry Christmas (@buiosu)", `
+    openModal(pl ? "Post #24 — Polska Biurokracja i Wesołych Świąt" : "Post #24 — Polish Bureaucracy & Merry Christmas", `
       <div class="grant-box">
-        <div><strong>🏛️ ${pl ? "Podsumowanie ChatGPT wg @buiosu:" : "@buiosu’s ChatGPT Summary:"}</strong> <code>“[truncated] FENG.01.01-IP.02-0685/23 [truncated]”</code></div>
+        <div><strong>🏛️ ${pl ? "Podsumowanie ChatGPT (Post #24):" : "Post #24 ChatGPT Summary:"}</strong> <code>“[truncated] FENG.01.01-IP.02-0685/23 [truncated]”</code></div>
         <div><strong>📸 ${pl ? "2 zrzuty z ChatGPT (FAQ Kickstartera):" : "2 ChatGPT Screenshots (Kickstarter FAQ):"}</strong> ${pl ? "Pytanie: „czy Mudita obiecała, że nigdy nie będzie sklepu z aplikacjami?” → Werdykt: <em>nie złamała dosłownej obietnicy, ale zmieniła istotną cechę produktu po zakupie.</em>" : "Asked: “did Mudita ever claim there will never be an appstore?” → Verdict: <em>didn’t break a literal promise, but changed a meaningful product characteristic after purchase.</em>"}</div>
         <div><strong>🇵🇱 ${pl ? "Kontekst środkowoeuropejski:" : "Central European Context:"}</strong> ${pl ? "Wnioski o dotacje unijne pisze się tak, by brzmiały dobrze dla komisji oceniającej." : "EU funding applications are phrased to sound right to grant reviewers."}</div>
         <div><strong>🎄 ${pl ? "Werdykt:" : "Verdict:"}</strong> ${pl ? "Społeczność Mudity ma wreszcie własny żart na dekady. To różnica zdań, nie spisek. Wesołych Świąt!" : "Mudita community finally has an inside joke for decades. A disagreement rather than a conspiracy. Merry Christmas!"}</div>
@@ -3455,21 +3455,21 @@
     const pl = state.lang === "pl";
     let debateRound = 0;
     const rounds = pl ? [
-      ["AI-1 (Kontraudyt 2.0):", "W dobrej wierze prezentuję rozsądne stanowisko oparte na cytacie @jen z t/16572/83, iż nie każdy posiada komputer stacjonarny."],
+      ["AI-1 (Kontraudyt 2.0):", "W dobrej wierze prezentuję rozsądne stanowisko oparte na cytacie z t/16572/83, iż nie każdy posiada komputer stacjonarny."],
       ["AI-2 (Śledztwo 1.0):", "Przyjmuję ten rozsądny kontekst do wiadomości, choć osobiście nie przeczytałem Twojego raportu. Czy rozważyłeś problem ikony „G” oraz żółwi?"],
       ["AI-1 (Kontraudyt 2.0):", "Zgadzam się, że oba nasze stanowiska brzmią niezwykle wyważenie. Zamykam dyskusję jako „działa zgodnie ze specyfikacją”."],
-      ["AI-1 & AI-2 (Wspólny komunikat):", "W jednym jesteśmy w 100% zgodni: @jen nadal nie ma komputera stacjonarnego."]
+      ["AI-1 & AI-2 (Wspólny komunikat):", "W jednym jesteśmy w 100% zgodni: nadal brak komputera stacjonarnego (Post #25)."]
     ] : [
-      ["AI-1 (Counter-Audit 2.0):", "In good faith, I present a reasonable discussion standpoint citing @jen (t/16572/83) that not every owner owns a desktop computer."],
+      ["AI-1 (Counter-Audit 2.0):", "In good faith, I present a reasonable discussion standpoint citing t/16572/83 that not every owner owns a desktop computer."],
       ["AI-2 (Investigation 1.0):", "I acknowledge that reasonable standpoint while openly admitting I did not read your report. Have you considered the ‘G’ icon and turtles?"],
       ["AI-1 (Counter-Audit 2.0):", "Both of our automated standpoints appear extraordinarily reasonable. Closing this review of the review as working as intended."],
-      ["AI-1 & AI-2 (Joint Consensus):", "On one undisputed point of fact: @jen still has no desktop computer."]
+      ["AI-1 & AI-2 (Joint Consensus):", "On one undisputed point of fact: still no desktop computer (Post #25)."]
     ];
 
-    openModal(pl ? "Post #25 — Cytat VIP: Brak Komputera (@jen)" : "Post #25 — No-Desktop VIP Citation (@jen)", `
+    openModal(pl ? "Post #25 — Cytat VIP: Brak Komputera" : "Post #25 — No-Desktop VIP Citation", `
       <div class="grant-box">
-        <div><strong>⭐ ${pl ? "Zacytowana VIP:" : "Quoted VIP:"}</strong> @jen (<a href="https://forum.mudita.com/t/16572/83" rel="noreferrer" target="_blank">t/16572/83</a> → <a href="https://mudita-review-review.vercel.app/" rel="noreferrer" target="_blank">Depth 2</a> → <a href="${app.url}" rel="noreferrer" target="_blank">Post #25</a>)</div>
-        <div><strong>🏷️ ${pl ? "Oficjalny tytuł wg @jen:" : "Official Title Coined by @jen:"}</strong> <em>“the review of the review investigation review AI debating with itself and presenting itself as a reasonable discussion standpoint review 2.0”</em></div>
+        <div><strong>⭐ ${pl ? "Zacytowany wpis:" : "Quoted Thread Entry:"}</strong> <a href="https://forum.mudita.com/t/16572/83" rel="noreferrer" target="_blank">t/16572/83</a> → <a href="https://mudita-review-review.vercel.app/" rel="noreferrer" target="_blank">Depth 2</a> → <a href="${app.url}" rel="noreferrer" target="_blank">Post #25</a></div>
+        <div><strong>🏷️ ${pl ? "Oficjalny tytuł z Posta #25:" : "Official Title Coined in Post #25:"}</strong> <em>“the review of the review investigation review AI debating with itself and presenting itself as a reasonable discussion standpoint review 2.0”</em></div>
         <div><strong>🖥️ ${pl ? "Stan komputerów stacjonarnych:" : "Desktop Computer Inventory:"}</strong> <code id="p25-desktop-status">${pl ? "0 WYKRYTO (NADAL BRAK)" : "0 DETECTED (STILL NONE)"}</code></div>
       </div>
       <div class="grant-box" id="p25-live-box" style="margin-top:0.65rem; font-family:ui-monospace,monospace; font-size:0.86rem;">
@@ -3489,7 +3489,7 @@
           ? "<div>$ scan-hardware --type desktop-computer</div><div>Sprawdzanie biurka... Brak obudowy ATX. Sprawdzanie kabla USB-C... Brak hosta ADB.</div><div><strong>WYNIK:</strong> Nadal 0 komputerów stacjonarnych. InkReviews Store zostaje wygodnie na urządzeniu!</div>"
           : "<div>$ scan-hardware --type desktop-computer</div><div>Scanning desk... No ATX tower. Checking USB-C... No ADB host.</div><div><strong>RESULT:</strong> Still 0 desktop computers detected. InkReviews Store remains conveniently on-device!</div>";
         deskStat.textContent = pl ? "0 WYKRYTO · ZWERYFIKOWANO" : "0 DETECTED · VERIFIED STILL NONE";
-        showToast(pl ? "Skan zakończony: nadal brak komputera stacjonarnego (@jen)." : "Hardware scan complete: still no desktop computer (@jen).");
+        showToast(pl ? "Skan zakończony: nadal brak komputera stacjonarnego (Post #25)." : "Hardware scan complete: still no desktop computer (Post #25).");
       };
       $("p25-ai-debate-btn").onclick = () => {
         const [speaker, line] = rounds[debateRound % rounds.length];
@@ -3854,7 +3854,7 @@
     let mantraIdx = 0;
     let lines = [mantras[0], mantras[0], mantras[0]];
 
-    openModal(pl ? "Post #28 — Tablica za Karę (@gezimos)" : "Post #28 — Chalkboard Detention (@gezimos)", `
+    openModal(pl ? "Post #28 — Tablica za Karę" : "Post #28 — Chalkboard Detention", `
       <p>${pl
         ? "Zero wpisanych słów w poście — sam obrazek z tablicą. Pisz kolejne linijki kredą poniżej (słowa przeczytane przez ludzi nadal pozostają na 0):"
         : "Zero typed words in the forum post—just pure chalkboard restraint. Write additional lines below (words read by humans remains safely at 0):"}</p>
@@ -3902,19 +3902,19 @@
 
   function openPost29Modal(app) {
     const pl = state.lang === "pl";
-    openModal(pl ? "Post #29 — Vaporwave Żółwia Poziomica (@buiosu)" : "Post #29 — Vaporwave Turtle Spirit Level (@buiosu)", `
+    openModal(pl ? "Post #29 — Vaporwave Żółwia Poziomica" : "Post #29 — Vaporwave Turtle Spirit Level", `
       <div class="grant-box" style="background:linear-gradient(135deg,#19093b,#7b1fa2 60%,#ff1e8e); color:#fff258; border-color:#05f7ff;">
         <div style="font-weight:800; letter-spacing:0.05em;">★ I STAND WITH THE TURTLE SPIRIT LEVEL ★</div>
         <div style="color:#05f7ff; font-family:ui-monospace,monospace; margin-top:0.25rem;">100% CALM · 100% LEVEL · PRO-TURTLE SPIRIT LEVEL</div>
         <div style="color:#ffffff; margin-top:0.45rem; font-size:0.84rem;">${pl
-          ? "<s>Zapytałem GPT</s> Pomyślałem o wariancie vaporwave. Nie ma za co, żaden problem! — @buiosu (Post #29)"
-          : "<s>I asked GPT</s> I thought of making vaporwave-themed variant. Your welcome! No sweat. — @buiosu (Post #29)"}</div>
+          ? "<s>Zapytałem GPT</s> Pomyślałem o wariancie vaporwave. Nie ma za co, żaden problem! — Post #29"
+          : "<s>I asked GPT</s> I thought of making vaporwave-themed variant. Your welcome! No sweat. — Post #29"}</div>
       </div>
       <div class="card-actions">
         <a class="btn primary" href="/level?vapor=1">${pl ? "🌴 Uruchom Poziomicę Vaporwave (/level)" : "🌴 Launch Vaporwave Level (/level)"}</a>
         <a class="btn" href="/ring?style=vaporwave">${pl ? "◎ Ramka Vaporwave (/ring)" : "◎ Try Vaporwave Ring (/ring)"}</a>
         <button type="button" id="p29-inline-vapor-btn">${pl ? "Włącz Vaporwave tutaj w sklepie" : "Enable Vaporwave Here in Store"}</button>
-        <a class="btn" href="${app.url}" rel="noreferrer" target="_blank">${pl ? "Zobacz oryginał @buiosu (Post #29)" : "View Original Post #29 (@buiosu)"}</a>
+        <a class="btn" href="${app.url}" rel="noreferrer" target="_blank">${pl ? "Zobacz oryginał na forum (Post #29)" : "View Original Post #29 on Forum"}</a>
       </div>
     `, () => {
       $("p29-inline-vapor-btn").onclick = () => {
@@ -4029,9 +4029,9 @@
 
   function openPost32Modal(app) {
     const pl = state.lang === "pl";
-    openModal(pl ? "Post #32 — Wystarczy kliknąć Pomiń (@jaisgossman)" : "Post #32 — Just Push the Skip Button (@jaisgossman)", `
+    openModal(pl ? "Post #32 — Wystarczy kliknąć Pomiń" : "Post #32 — Just Push the Skip Button", `
       <div class="grant-box">
-        <div><strong>💬 @jaisgossman (<a href="${app.url}" rel="noreferrer" target="_blank">Post #32</a>):</strong> ${pl ? "„Czy nie można po prostu kliknąć przycisku Pomiń przy logowaniu do InkApps? U mnie zadziałało!”" : "“Can’t you just push the skip button when prompted to sign into InkApps? Worked for me!”"}</div>
+        <div><strong>💬 ${pl ? "Cytat z forum" : "Forum Excerpt"} (<a href="${app.url}" rel="noreferrer" target="_blank">Post #32</a>):</strong> ${pl ? "„Czy nie można po prostu kliknąć przycisku Pomiń przy logowaniu do InkApps? U mnie zadziałało!”" : "“Can’t you just push the skip button when prompted to sign into InkApps? Worked for me!”"}</div>
         <div><strong>🚗 ${pl ? "Status konta Audi Q8:" : "Audi Q8 Login Wall Status:"}</strong> <code id="p32-status">${state.skippedLoginP32 ? (pl ? "POMINIĘTO (ZADZIAŁAŁO!)" : "SKIPPED (WORKED FOR ME!)") : (pl ? "AKTYWNY (KLIKNIJ PONIŻEJ)" : "ACTIVE (PUSH SKIP BELOW)")}</code></div>
       </div>
       <div class="card-actions">
@@ -4072,7 +4072,7 @@
         <button type="button" id="p33-q-a" style="justify-content:flex-start; text-align:left;">A) ${pl ? "Tak (strzelam, bo oczywiście nie czytałem)" : "Yes (I didn’t read it, I just guessed)"}</button>
         <button type="button" id="p33-q-b" style="justify-content:flex-start; text-align:left;">B) ${pl ? "Zapytałem ChatGPT zamiast czytać (Tsk tsk tsk!)" : "I asked ChatGPT instead of reading (Tsk tsk tsk!)"}</button>
         <button type="button" id="p33-q-c" style="justify-content:flex-start; text-align:left;">C) ${pl ? "Czy w artykule jest chociaż jedna wzmianka o Poziomicy? (Zero!)" : "Does the article mention the Level app even once? (Zero!)"}</button>
-        <button type="button" id="p33-q-d" style="justify-content:flex-start; text-align:left;">D) ${pl ? "Nadal nie mam komputera stacjonarnego (@jen)" : "I still have no desktop computer (@jen)"}</button>
+        <button type="button" id="p33-q-d" style="justify-content:flex-start; text-align:left;">D) ${pl ? "Nadal nie mam komputera stacjonarnego (Post #25)" : "I still have no desktop computer (Post #25)"}</button>
       </div>
       <div class="grant-box" id="p33-quiz-result" style="font-family:ui-monospace,monospace; font-size:0.84rem;">
         ${pl ? "[OCZEKIWANIE NA ODPOWIEDŹ] Wybierz opcję powyżej — licznik przeczytanych słów pozostanie bezpiecznie na 0." : "[AWAITING ANSWER] Pick an option above — ‘Words actually read by humans’ will remain safely at 0."}
@@ -4117,7 +4117,7 @@
       };
       $("p33-q-d").onclick = () => {
         bumpTsk(false);
-        meterEl.textContent = pl ? "STATUS VIP: NADAL BEZ KOMPUTERA (@jen)" : "VIP STATUS: STILL NO DESKTOP (@jen)";
+        meterEl.textContent = pl ? "STATUS VIP: NADAL BEZ KOMPUTERA (POST #25)" : "VIP STATUS: STILL NO DESKTOP (POST #25)";
         resultEl.textContent = pl
           ? "WERDYKT: Potwierdzono 0 komputerów stacjonarnych i 0 przeczytanych słów. Zwolniono z kabla USB-C!"
           : "VERDICT: Verified 0 desktop computers and 0 words read. Permanently exempt from USB-C ADB!";
@@ -4288,7 +4288,7 @@
         <div class="card-actions" style="margin-bottom:0.5rem;">
           <button type="button" id="usb-btn" class="${state.usbConnected ? "" : "primary"}">${state.usbConnected ? (pl ? "Kabel USB-C podłączony ✓" : "USB-C Connected ✓") : (pl ? "1. Podłącz kabel USB-C" : "1. Plug In USB-C Cable")}</button>
           <button type="button" id="paste-adb-btn">${pl ? "2. Wpisz komendę wyłączającą" : "2. Autofill Disable Command"}</button>
-          <button type="button" id="no-desktop-btn">${pl ? "3. Nadal nie mam komputera (@jen)" : "3. I Still Have No Desktop (@jen)"}</button>
+          <button type="button" id="no-desktop-btn">${pl ? "3. Nadal nie mam komputera (Post #25)" : "3. I Still Have No Desktop (Post #25)"}</button>
         </div>
         <div class="terminal">
           <div class="terminal-log" id="adb-log">${state.usbConnected ? "$ adb devices\nKOMPAKT-TURTLE-01\tdevice\nReady. Try 'help', 'turtle', or disable command." : (pl ? "Oczekiwanie na podłączenie kabla USB-C..." : "Waiting for USB-C cable connection...")}</div>
@@ -4350,12 +4350,12 @@
 
       $("no-desktop-btn").onclick = () => {
         logEl.textContent += pl
-          ? "\n$ check-desktop --owner @jen\nBŁĄD: Nadal brak komputera stacjonarnego (potwierdzone w t/16572/83 oraz Post #25).\nZalecenie: Korzystaj z InkReviews Store bezpośrednio na urządzeniu!"
-          : "\n$ check-desktop --owner @jen\nERROR: Still no desktop computer detected (confirmed in t/16572/83 and Post #25).\nRecommendation: Enjoy InkReviews Store directly on-device!";
+          ? "\n$ check-desktop --ref post-25\nBŁĄD: Nadal brak komputera stacjonarnego (potwierdzone w t/16572/83 oraz Post #25).\nZalecenie: Korzystaj z InkReviews Store bezpośrednio na urządzeniu!"
+          : "\n$ check-desktop --ref post-25\nERROR: Still no desktop computer detected (confirmed in t/16572/83 and Post #25).\nRecommendation: Enjoy InkReviews Store directly on-device!";
         logEl.scrollTop = logEl.scrollHeight;
         showToast(pl
-          ? "Brak komputera stacjonarnego (@jen) — pomijamy ADB, zostajemy w sklepie!"
-          : "No desktop computer detected (@jen) — skipping ADB, staying on-device!");
+          ? "Brak komputera stacjonarnego (Post #25) — pomijamy ADB, zostajemy w sklepie!"
+          : "No desktop computer detected (Post #25) — skipping ADB, staying on-device!");
       };
 
       function execAdb() {
@@ -4452,7 +4452,7 @@
           : "Unread review published! ☝️ Tsk tsk tsk! Posting without reading? Still 0 words read.");
       };
       $("report-mismatch-btn").onclick = () => {
-        showToast(pl ? "Zgłoszenie przyjęte! Nasz 20-osobowy zespół i Chief Snack Officer Misiek zajmą się sprawą." : "Mismatch reported! Our 20-person team + Chief Snack Officer Misiek will review it.");
+        showToast(pl ? "Zgłoszenie przyjęte! Nasz fikcyjny zespół i Główny Inspektor Żółwi zajmą się sprawą." : "Mismatch reported! Our fictional review board and Chief Turtle Officer will review it.");
       };
     });
   }
@@ -4770,7 +4770,7 @@
   $("ts-vapor-btn").onclick = () => turtleSim.toggleVapor();
   turtleSim.bindEvents();
   $("inline-turtle-inspect-btn").onclick = () => {
-    const p22 = state.apps.find((a) => a.id === "mgayden-post-22");
+    const p22 = state.apps.find((a) => a.id === "post-22-turtle");
     if (p22) openPost22Modal(p22);
   };
   $("inline-ring-btn").onclick = () => {

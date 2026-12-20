@@ -17,7 +17,7 @@
       forceRefresh: "Force Refresh",
       badge: "GRADE D · RGB HAZARD",
       heading: "Turtle Spirit Level (Color Buzz Edition)",
-      sub: "Requested by @smuch (#14) & @mgayden (#22) · Hit 0.0° to buzz in forbidden RGB color",
+      sub: "Requested by @smuch (#14) & Turtle Audit (#22) · Hit 0.0° to buzz in forbidden RGB color",
       snapZero: "0.0° (RGB Buzz)",
       snapTilt: "-12.5°",
       gyroOn: "Gyro: ON",
@@ -54,8 +54,8 @@
         <li><strong>Living Reptile Perturbations:</strong> In <em>Curious</em> mode, the turtle breathes, blinks, tracks the bubble, and occasionally peeks or shifts a foot right as you approach <code>0.0°</code>.</li>
       `,
       linkP14: "Post #14 (@smuch — Color Buzz)",
-      linkP22: "Post #22 (@mgayden — Turtle Audit)",
-      linkP29: "Post #29 (@buiosu — Vaporwave 🌴)",
+      linkP22: "Post #22 (Turtle Audit 🐢)",
+      linkP29: "Post #29 (Vaporwave 🌴)",
       linkRingCta: "◎ Open Avatar Ring Studio (/ring)",
       linkStoreCta: "← Back to InkReviews Store",
       footLeft: "InkReviews Store · ReviewOS R 2.0.0 · 240 Hz Turtle Shell Rigid-Body Physics · MIT-licensed",
@@ -77,7 +77,7 @@
       forceRefresh: "Wymuś odświeżenie",
       badge: "OCENA D · RYZYKO RGB",
       heading: "Żółwia Poziomica (Edycja Kolor i Wibracja)",
-      sub: "Na życzenie @smuch (#14) i @mgayden (#22) · Traf 0,0°, aby zawibrować w nielegalnym kolorze RGB",
+      sub: "Na życzenie @smuch (#14) i Audytu Żółwia (#22) · Traf 0,0°, aby zawibrować w nielegalnym kolorze RGB",
       snapZero: "0,0° (Wibracja RGB)",
       snapTilt: "-12,5°",
       gyroOn: "Żyroskop: WŁ.",
@@ -114,8 +114,8 @@
         <li><strong>Żywy żółw:</strong> W trybie <em>Ciekawskim</em> żółw oddycha, mruga, śledzi wzrokiem bąbelek i czasem zerka akurat wtedy, gdy zbliżasz się do <code>0,0°</code>.</li>
       `,
       linkP14: "Post #14 (@smuch — Wibracja RGB)",
-      linkP22: "Post #22 (@mgayden — Audyt Żółwia)",
-      linkP29: "Post #29 (@buiosu — Vaporwave 🌴)",
+      linkP22: "Post #22 (Audyt Żółwia 🐢)",
+      linkP29: "Post #29 (Vaporwave 🌴)",
       linkRingCta: "◎ Otwórz Studio Awatara (/ring)",
       linkStoreCta: "← Wróć do InkReviews Store",
       footLeft: "InkReviews Store · ReviewOS R 2.0.0 · Fizyka skorupy żółwia 240 Hz · Licencja MIT",
@@ -709,7 +709,7 @@
       const rgbActive = isZero && state.levelAllowRgb;
 
       if (sim.vaporwave) {
-        // 1984 Synthwave / Outrun sunset sky (Post #29 @buiosu tribute)
+        // 1984 Synthwave / Outrun sunset sky (Post #29 tribute)
         const sky = ctx.createLinearGradient(0, 0, 0, GROUND_Y);
         sky.addColorStop(0, "#0e0628");
         sky.addColorStop(0.55, "#2b0c59");
@@ -1306,7 +1306,7 @@
         updateTelemetryUi();
         if (sim.vaporwave) sayQuip("100% CALM · 100% LEVEL 🌴", "100% CALM · 100% LEVEL 🌴", 3.0);
         showToast(sim.vaporwave
-          ? (state.lang === "pl" ? "🌴 Tryb Vaporwave 1984 (@buiosu Post #29) włączony! Zero litości dla E-Ink." : "🌴 Vaporwave 1984 mode (@buiosu Post #29) active! Zero mercy for E-Ink.")
+          ? (state.lang === "pl" ? "🌴 Tryb Vaporwave 1984 (Post #29) włączony! Zero litości dla E-Ink." : "🌴 Vaporwave 1984 mode (Post #29) active! Zero mercy for E-Ink.")
           : (state.lang === "pl" ? "Tryb Vaporwave wyłączony." : "Vaporwave sunset off."));
       },
       updateUi: updateTelemetryUi,
