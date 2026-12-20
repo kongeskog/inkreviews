@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="InkReviews Store (ReviewOS R 2.0.0) — The curated, non-uninstallable collection of AI-generated reviews of reviews that nobody has read. Includes robotic audio edition, built-in Level: Color Buzz Edition widget, Polish translation toggle, fake ADB terminal, and Offline+ turtles.">
+  <title>InkReviews Store — More Reviews, Same Calm | ReviewOS R 2.0.0</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+</head>
+<body>
+<div class="eink-canvas">
+  <div class="shell">
+
+    <!-- Hardware / OS Top Bar -->
+    <div class="os-strip" role="region" aria-label="Device status bar">
+      <div class="os-strip-group">
+        <span id="os-signal">4G · ZERO GMS</span>
+        <span id="os-battery">BAT 94% (6 DAYS LEFT)</span>
+        <span id="ghost-status">GHOSTING: 0%</span>
+      </div>
+      <div class="os-strip-group">
+        <button type="button" id="os-google-g-btn" class="google-g-btn" title="Optional Calendar Sync (off by default; click to inspect or apply commit MOK-8729)">
+          <svg class="google-g-svg" id="os-google-g-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
+            <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/>
+            <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z"/>
+            <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.86-3c-1.07.72-2.44 1.15-3.42 1.15-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+          </svg>
+          <span id="os-google-g-label">Calendar Sync: OFF</span>
+        </button>
+        <label class="offline-switch" title="Physical Offline+ switch">
+          <input type="checkbox" id="offline-toggle">
+          <span id="offline-label">OFFLINE+ OFF</span>
+        </label>
+        <button type="button" id="force-refresh-btn" title="Simulate E-Ink full screen refresh">Force Refresh</button>
+      </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="topbar">
+      <div class="brand-wrap">
+        <a class="brand" href="/">InkReviews Store</a>
+        <span class="version-pill">ReviewOS R 2.0.0</span>
+        <span class="version-pill" id="cert-pill" role="button" tabindex="0" title="Inspect Calm Review Certification">PLATINUM 99.86</span>
+      </div>
+      <div class="top-actions">
+        <button type="button" id="lang-btn" title="Translate entire site between English and Polish">PL · Polski</button>
+        <button type="button" id="launcher-btn">Launcher: Kalm</button>
+        <button type="button" id="theme-btn">Dark Mode</button>
+        <button type="button" id="uninstall-store-btn">Uninstall InkReviews Store</button>
+        <button type="button" id="account-btn" class="primary">Sign In</button>
+      </div>
+    </header>
+
+    <!-- Physical Offline+ Banner -->
+    <section class="offline-banner" id="offline-banner" aria-live="polite">
+      <div class="offline-banner-row">
+        <strong id="offline-banner-title">OFFLINE+ ACTIVE — GSM, Wi-Fi, and Reading Comprehension Physically Disconnected.</strong>
+        <span id="offline-banner-sub">(Your turtles remain local.)</span>
+      </div>
+      <div class="offline-opts">
+        <label><input type="checkbox" id="offline-turtles" checked> <span id="lbl-off-turtles">Keep Turtles available in Offline+</span></label>
+        <label><input type="checkbox" id="offline-rgb"> <span id="lbl-off-rgb">Keep Illegal RGB Level available in Offline+</span></label>
+        <label><input type="checkbox" id="offline-chess" checked> <span id="lbl-off-chess">Keep Non-Uninstallable Chess available in Offline+</span></label>
+      </div>
+    </section>
+
+    <!-- Pure 1.6 Mode Screen (Shown after running ADB disable!) -->
+    <section class="pure-screen" id="pure-screen" aria-live="polite">
+      <div class="pure-clock" id="pure-clock">14:44</div>
+      <div class="app-meta" id="pure-meta">ReviewOS R 1.6 (ADB Stripped) · No Review Store · Pure Friction</div>
+      <ul class="pure-list">
+        <li><span id="pure-phone">Phone</span><span class="app-meta" id="pure-phone-sub">Calls only</span></li>
+        <li><span id="pure-msg">Messages</span><span class="app-meta" id="pure-msg-sub">SMS (no links)</span></li>
+        <li><span id="pure-music">Music Player</span><span class="app-meta" id="pure-music-sub">Alphabetical only</span></li>
+        <li><span id="pure-chess">Chess</span><span class="app-meta" id="pure-chess-sub">Still cannot uninstall</span></li>
+        <li><span id="pure-turtle">Turtle</span><span class="app-meta" id="pure-turtle-sub">Offline · Certified Calm</span></li>
+      </ul>
+      <p class="app-desc" id="pure-desc"><code>com.satire.inkreviews</code> is disabled via USB-C. You are finally safe from browsing reviews out of boredom—until the next OTA update brings it right back.</p>
+      <div class="card-actions" style="margin-top:1rem;">
+        <button type="button" id="adb-reenable-btn">Run <code>adb enable</code></button>
+        <button type="button" id="ota-21-btn" class="primary">Install ReviewOS R 2.1 Update (Restores InkReviews Store)</button>
+      </div>
+    </section>
+
+    <!-- Main Store Workspace -->
+    <main class="store-workspace" id="store-workspace">
+
+      <!-- Hidden InkReviews Banner -->
+      <div class="hidden-banner" id="hidden-banner">
+        <div>
+          <strong id="hidden-title">InkReviews Store is currently hidden from your app drawer.</strong>
+          <div class="app-meta" id="hidden-sub">Just like hiding it in Settings, it takes one bored tap right here to unhide it.</div>
+        </div>
+        <button type="button" id="unhide-store-btn" class="primary">Tap Here Because You’re Bored (Unhide)</button>
+      </div>
+
+      <div id="store-inner">
+        <!-- Obnoxious 4-Color Google Calendar Sync Banner (Purged by MOK-8729) -->
+        <aside class="obnoxious-g-banner" id="obnoxious-g-banner" aria-label="Optional Google Calendar sync banner">
+          <div class="obnoxious-g-left">
+            <svg class="obnoxious-g-spin" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
+              <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/>
+              <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z"/>
+              <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.86-3c-1.07.72-2.44 1.15-3.42 1.15-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+            </svg>
+            <div>
+              <div class="obnoxious-g-title" id="obx-g-title">OPTIONAL GOOGLE CALENDAR SYNC IS OFF BY DEFAULT!</div>
+              <div class="obnoxious-g-sub" id="obx-g-sub">Zero GMS, completely optional, never connects unless you click—just displaying this enormous 4-color Google G icon on your calm E-Ink screen.</div>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button type="button" id="obx-g-signin-btn" class="btn-google-blue">Sign in with Google</button>
+            <button type="button" id="obx-g-purge-btn">Apply Commit MOK-8729 (Make It Stop)</button>
+          </div>
+        </aside>
+
+        <!-- Hero -->
+        <section class="hero">
+          <svg class="hero-g-watermark" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
+            <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/>
+            <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z"/>
+            <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.86-3c-1.07.72-2.44 1.15-3.42 1.15-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+          </svg>
+          <p class="hero-kicker" id="hero-kicker">Earlier today: “at the moment, there is no review store.” · Ten minutes later:</p>
+          <h1 id="hero-title">Meet InkReviews Store. More reviews, same calm.</h1>
+          <p class="hero-sub" id="hero-sub">A thoughtfully curated collection of AI-assisted reviews of reviews that nobody in the thread actually read—preinstalled directly in your browser tab so you never have to plug into a desktop computer to ignore a 7,000-word dossier again.</p>
+          <div class="hero-cta-row">
+            <button type="button" id="hero-audio-btn" class="primary">Listen: Robotic Audio Edition</button>
+            <button type="button" id="open-level-hero">Snap Level to 0.0° (RGB Buzz)</button>
+            <button type="button" id="open-grant-btn">Inspect EU Grant (FENG.99.99)</button>
+            <button type="button" id="add-turtle-btn">+1 Turtle</button>
+            <button type="button" id="open-cert-btn">Demand CTI Reassessment</button>
+          </div>
+        </section>
+
+        <!-- Robotic Audio Edition (Real Robotic TTS + Beep Synth) -->
+        <section class="robot-audio" id="robot-audio-section" aria-labelledby="robot-audio-heading">
+          <div class="robot-audio-head">
+            <h2 id="robot-audio-heading">Listen to InkReviews Store (Robotic Audio Edition)</h2>
+            <span class="app-meta" id="robot-audio-meta">Maximum-monotone robot TTS · 11 chapters · Level mentions: 15 (vs. 0 in Depth 1)</span>
+          </div>
+          <div class="robot-controls">
+            <button type="button" id="robot-play-btn" class="primary">Play Robotic Readout</button>
+            <button type="button" id="robot-stop-btn">Stop</button>
+            <button type="button" id="robot-next-btn">Next Chapter</button>
+            <select id="robot-voice-mode" class="filter-select" aria-label="Robotic voice preset">
+              <option value="flat" id="opt-v-flat">Voice: Deadpan Robot (Pitch 0.25)</option>
+              <option value="drone" id="opt-v-drone">Voice: Sub-Bass Bureaucracy (Pitch 0.1)</option>
+              <option value="fast" id="opt-v-fast">Voice: 1995 Modem Speed-Reader</option>
+              <option value="beep" id="opt-v-beep">Voice: Pure Beep-Boop Synth (No Words)</option>
+            </select>
+            <select id="robot-speed" class="filter-select" aria-label="Playback speed">
+              <option value="0.75">0.75x</option>
+              <option value="0.95" selected>1.0x</option>
+              <option value="1.3">1.35x</option>
+              <option value="1.75">1.8x</option>
+            </select>
+          </div>
+          <div class="audio-bar"><div class="audio-fill" id="robot-progress"></div></div>
+          <div class="robot-transcript" id="robot-transcript" aria-live="polite">[ROBOT STANDBY] Press “Play Robotic Readout” for an intensely flat, joyless audio tour of InkReviews Store.</div>
+          <div class="card-actions" style="justify-content:space-between; align-items:center;">
+            <span class="app-meta" id="robot-status">IDLE · Chapter 1 / 11</span>
+            <div class="card-actions">
+              <button type="button" id="dl-mp3-btn">Download MP3 (0.0 MB)</button>
+              <button type="button" id="dl-m4b-btn">Chaptered M4B (Unlistened)</button>
+            </div>
+          </div>
+          <details class="robot-chapters" open>
+            <summary id="robot-chapters-summary">Audio chapters (click any chapter to begin robotic transmission)</summary>
+            <ol class="robot-chapter-list" id="robot-chapter-list"></ol>
+          </details>
+        </section>
+
+        <!-- Live Telemetry Strip -->
+        <section class="metrics" aria-label="Live store telemetry">
+          <div class="metric">
+            <div class="metric-val" id="m-words">25,274</div>
+            <div class="metric-lbl" id="lbl-m-words">Total words generated</div>
+          </div>
+          <div class="metric">
+            <div class="metric-val" id="m-read">0</div>
+            <div class="metric-lbl" id="lbl-m-read">Words actually read by humans</div>
+          </div>
+          <div class="metric">
+            <div class="metric-val" id="m-installed">3 / 14</div>
+            <div class="metric-lbl" id="lbl-m-installed">Installed on this device</div>
+          </div>
+          <div class="metric">
+            <div class="metric-val" id="m-level-fund">€0 + 1🐢</div>
+            <div class="metric-lbl" id="lbl-m-fund">Crowdfunded (100% to Level)</div>
+          </div>
+          <div class="metric">
+            <div class="metric-val" id="m-turtles">1</div>
+            <div class="metric-lbl" id="lbl-m-turtles">Turtles acknowledged</div>
+          </div>
+        </section>
+
+        <!-- Built-in Interactive Spirit Level Widget -->
+        <section class="level-widget" id="inline-level-widget" aria-labelledby="inline-level-heading">
+          <div class="level-widget-head">
+            <div class="level-widget-title">
+              <h2 id="inline-level-heading">Built-in Level Widget (Color Buzz Edition)</h2>
+              <span class="version-pill" id="inline-level-badge">GRADE D · RGB HAZARD</span>
+            </div>
+            <span class="app-meta" id="inline-level-sub">Requested by @smuch · Hit 0.0° to buzz in forbidden RGB color</span>
+          </div>
+          <div class="level-widget-body">
+            <div class="level-deg" id="inline-level-deg">-14.0°</div>
+            <div>
+              <div class="level-vial" aria-hidden="true">
+                <div class="level-center-marks"></div>
+                <div class="level-bubble" id="inline-level-bubble"></div>
+              </div>
+              <input type="range" id="inline-level-slider" class="level-slider" min="-45" max="45" step="0.1" value="-14" aria-label="Tilt angle in degrees">
+            </div>
+          </div>
+          <div class="level-widget-foot">
+            <div class="level-alert" id="inline-level-alert">MONOCHROME E-INK COMPLIANT · OFF LEVEL BY 14.0°</div>
+            <div class="card-actions">
+              <button type="button" id="inline-snap-zero" class="primary">0.0° (RGB Buzz)</button>
+              <button type="button" id="inline-snap-tilt">-12.5°</button>
+              <button type="button" id="inline-gyro-btn">Use Gyro</button>
+              <button type="button" id="inline-rgb-toggle">Illegal RGB: ON</button>
+              <button type="button" id="inline-turtle-mode-btn" title="Balance the spirit level on a live curved turtle shell with rigid-body physics">🐢 Test on Turtle Shell</button>
+              <button type="button" id="inline-turtle-inspect-btn" title="View Post #22 TurtleInspectingaSpiritLevel tribute">🐢 Turtle Audit (#22)</button>
+              <button type="button" id="inline-ring-btn" title="Open Post #26 Turtle Spirit Level Avatar Ring Studio">◎ Avatar Ring (#26)</button>
+            </div>
+          </div>
+
+          <!-- Interactive Rigid-Body Turtle Shell Balancing Mode -->
+          <div class="turtle-arena" id="turtle-arena" hidden>
+            <div class="turtle-arena-head">
+              <div>
+                <span class="ts-pill" id="ts-state-pill">STICK · μ=0.11</span>
+                <span id="ts-telemetry">θ: 0.0° · ω: 0.0°/s · v_slip: 0.0 cm/s · Shell φ: 0.0°</span>
+              </div>
+              <div id="ts-hold-stat">Hands-free 0.0°: 0.00s (Best: 0.00s) · Drops: 0</div>
+            </div>
+            <canvas id="turtle-physics-canvas" class="turtle-canvas" width="680" height="320" aria-label="Interactive physics simulation of balancing a spirit level on a curved turtle shell"></canvas>
+            <div class="turtle-arena-foot">
+              <span class="app-meta" id="ts-hint">Drag the level on the turtle shell to steady it, then release—or use ◀ / ▶ arrow keys for tiny nudges.</span>
+              <div class="card-actions">
+                <button type="button" id="ts-nudge-left">◀ Nudge Left</button>
+                <button type="button" id="ts-nudge-right">▶ Nudge Right</button>
+                <button type="button" id="ts-reset-btn" class="primary">🔄 Place Back on Shell</button>
+                <button type="button" id="ts-surface-btn">💧 Wet Pond Shell (μ=0.11)</button>
+                <button type="button" id="ts-mood-btn">🐢 Turtle: Curious</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Filter & Search Controls -->
+        <section class="controls" aria-label="Filter InkReviews catalog">
+          <div class="controls-row">
+            <input type="search" id="search-input" class="search-input" placeholder="Search unread reviews, turtles, spirit levels, EU grants...">
+            <select id="category-select" class="filter-select" aria-label="Filter by category">
+              <option value="all" id="opt-cat-all">All categories</option>
+              <option value="Meta-Reviews" id="opt-cat-meta">Meta-Reviews</option>
+              <option value="Spirit Levels" id="opt-cat-level">Spirit Levels</option>
+              <option value="System Essentials" id="opt-cat-sys">System Essentials</option>
+              <option value="Audio Edition" id="opt-cat-audio">Audio Edition</option>
+            </select>
+            <select id="sort-select" class="filter-select" aria-label="Sort catalog">
+              <option value="depth" id="opt-sort-depth">Sort: Recursion Depth</option>
+              <option value="score" id="opt-sort-score">Sort: Review Score (A–D)</option>
+              <option value="alpha" id="opt-sort-alpha">Sort: Alphabetical (like Music Player)</option>
+            </select>
+          </div>
+          <div class="controls-row">
+            <div class="score-pills" role="group" aria-label="Filter by Review Score">
+              <button type="button" class="score-filter active-tab" data-grade="all" id="pill-all">All Scores</button>
+              <button type="button" class="score-filter" data-grade="A" id="pill-A">A · Calm</button>
+              <button type="button" class="score-filter" data-grade="B" id="pill-B">B · Mostly Unread</button>
+              <button type="button" class="score-filter" data-grade="C" id="pill-C">C · Mindful</button>
+              <button type="button" class="score-filter" data-grade="D" id="pill-D">D · Illegal RGB</button>
+            </div>
+            <label class="check-filter"><input type="checkbox" id="turtle-only"> <span id="lbl-turtle-only">Turtles only</span></label>
+            <label class="check-filter"><input type="checkbox" id="free-only" checked> <span id="lbl-free-only">100% Free (€0) only</span></label>
+          </div>
+        </section>
+
+        <!-- Dynamic Catalog -->
+        <section class="catalog" id="catalog" aria-live="polite"></section>
+
+        <!-- Recursive Depth Crowdfunder -->
+        <section class="generator-box" aria-labelledby="gen-heading">
+          <h2 id="gen-heading">Crowdsource the Next Recursion Layer</h2>
+          <p id="gen-desc">Why stop at Depth 3? Click below to register a new domain 34 hours before reading anything, generate another solemn 6,800-word counter-audit, raise €0.00 for the Level, and publish it directly into InkReviews Store.</p>
+          <div class="card-actions">
+            <button type="button" id="generate-depth-btn" class="primary">Launch Depth 11 Review (+6,800 Unread Words)</button>
+            <button type="button" id="back-level-btn">Pledge €0.00 + 1 Turtle to the Level</button>
+            <button type="button" id="bug-17-btn">Bug #17: Tried to Read, Nothing Happened</button>
+          </div>
+        </section>
+
+        <!-- Bottom Info Grid -->
+        <section class="info-grid">
+          <div class="info-panel">
+            <h3 id="panel1-h">Review Score (A to D)</h3>
+            <p id="panel1-p">Every review discloses whether anyone read it, how many cropped PDFs it ships, whether it mentions turtles, and whether it contains forbidden color pixels. A lower grade isn’t a ban—it just warns you before you ignore it.</p>
+            <button type="button" id="open-score-guide-btn">Inspect Grading Rubric</button>
+          </div>
+          <div class="info-panel">
+            <h3 id="panel2-h">Polish EU Grant Disclosure</h3>
+            <p id="panel2-p">Project <code>FENG.99.99-TURTLE-0001/26</code>: Semi-automated generation of unread meta-reviews. Toggle between our cropped Exhibit 3 excerpt and the uncropped original text.</p>
+            <button type="button" id="open-grant-btn-2">Compare Cropped vs. Uncropped</button>
+          </div>
+          <div class="info-panel">
+            <h3 id="panel3-h">Origin Story (Topic 16884)</h3>
+            <p id="panel3-p">Born in real time on the Mudita Community Forum after a 6,810-word investigation spawned a 5,400-word counter-audit, a crowdfunded Claude Artifact about turtles, and a demand for a color-buzzing spirit level.</p>
+            <a class="btn" id="panel3-btn" href="https://forum.mudita.com/t/mudita-big-tech-but-make-it-calm-an-independent-investigation/16884" rel="noreferrer" target="_blank">Open Forum Thread 16884</a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="colophon">
+      <span id="foot-left">InkReviews Store · ReviewOS R 2.0.0 · Independent forum satire (not affiliated with Mudita Sp. z o.o. or any turtles)</span>
+      <span>
+        <a href="https://mudita.review/" rel="noreferrer" target="_blank" id="foot-d1">Depth 1</a> ·
+        <a href="https://mudita-review-review.vercel.app/" rel="noreferrer" target="_blank" id="foot-d2">Depth 2</a> ·
+        <a href="https://claude.ai/artifact/2SeNaFCr1nJ5yeBYtCTDwc" rel="noreferrer" target="_blank" id="foot-d3">Depth 3</a>
+      </span>
+      <span class="colophon-full" id="foot-js">Contains JavaScript (we apologize—required for the illegal RGB spirit level, silent audiobook player, and fake USB-C ADB terminal). Zero analytics, zero cookies, zero human readers.</span>
+    </footer>
+  </div>
+</div>
+
+<!-- Reusable Modal Container -->
+<div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal">
+    <div class="modal-head">
+      <h2 id="modal-title">Modal</h2>
+      <button type="button" id="modal-close-btn" aria-label="Close modal">Close [Esc]</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+
+<!-- Floating Bouncing Obnoxious Google G FAB (Purged by MOK-8729) -->
+<button type="button" class="obnoxious-g-fab" id="obnoxious-g-fab" title="Optional Calendar Sync — Click to apply commit MOK-8729">
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
+    <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/>
+    <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z"/>
+    <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.86-3c-1.07.72-2.44 1.15-3.42 1.15-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+  </svg>
+  <span id="obx-g-fab-lbl">Sync Google Calendar?</span>
+  <span class="g-notif-dot" aria-hidden="true">1</span>
+</button>
+
+<!-- Optional E-Ink Monochrome Holiday Snow Overlay (Post #24) -->
+<div class="eink-snow" id="eink-snow" aria-hidden="true"></div>
+
+<!-- Toast -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="/app.js"></script>
+</body>
+</html>
