@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Turtle Spirit Level (Color Buzz Edition) — Try to balance a flat aluminum torpedo spirit level at 0.0° on a living curved turtle shell with real 240 Hz rigid-body physics, wet/dry Coulomb friction, illegal RGB buzz, and optional Polish Turtle mode.">
+  <meta property="og:title" content="Turtle Spirit Level (Color Buzz Edition) — InkReviews Store">
+  <meta property="og:description" content="Try to balance a flat aluminum spirit level at 0.0° on a living curved turtle shell with real 240 Hz rigid-body physics, wet/dry keratin friction, and illegal RGB buzz.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://inkreviews.vercel.app/level">
+  <meta property="og:image" content="https://inkreviews.vercel.app/assets/turtle-spirit-level-ring.webp">
+  <title>Turtle Spirit Level — InkReviews Store | ReviewOS R 2.0.0</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <style>
+    .nav-active {
+      background: var(--ink) !important;
+      color: var(--paper) !important;
+    }
+    .level-notes {
+      margin-top: 1rem;
+      border: 2px solid var(--line);
+      background: var(--paper);
+      padding: 1rem 1.1rem;
+      font-size: 0.88rem;
+    }
+    .level-notes h3 {
+      margin: 0 0 0.45rem;
+      font-size: 0.98rem;
+    }
+    .level-notes ul {
+      margin: 0.35rem 0 0.75rem;
+      padding-left: 1.2rem;
+    }
+    .level-notes li {
+      margin-bottom: 0.3rem;
+    }
+  </style>
+</head>
+<body>
+<div class="eink-canvas">
+  <div class="shell">
+
+    <!-- Hardware / OS Top Bar -->
+    <div class="os-strip" role="region" aria-label="Device status bar">
+      <div class="os-strip-group">
+        <span id="os-signal">4G · ZERO GMS</span>
+        <span id="os-battery">BAT 94% (6 DAYS LEFT)</span>
+        <span id="ghost-status">GHOSTING: 0%</span>
+      </div>
+      <div class="os-strip-group">
+        <button type="button" id="force-refresh-btn" title="Simulate E-Ink full screen refresh">Force Refresh</button>
+      </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="topbar">
+      <div class="brand-wrap">
+        <a class="brand" href="/">InkReviews Store</a>
+        <span class="version-pill">ReviewOS R 2.0.0</span>
+        <span class="version-pill" id="level-page-pill">GRADE D · RGB HAZARD</span>
+      </div>
+      <div class="top-actions">
+        <a class="btn" id="nav-store-link" href="/">← Store</a>
+        <a class="btn nav-active" id="nav-level-link" href="/level" aria-current="page">🐢 Spirit Level</a>
+        <a class="btn" id="nav-ring-link" href="/ring">◎ Avatar Ring</a>
+        <button type="button" id="lang-btn" title="Translate page between English and Polish">PL · Polski</button>
+        <button type="button" id="theme-btn">Dark Mode</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Standalone Spirit Level + Rigid-Body Turtle Shell Arena (Active Immediately) -->
+      <section class="level-widget" id="inline-level-widget" aria-labelledby="inline-level-heading" style="margin-top:1.1rem;">
+        <div class="level-widget-head">
+          <div class="level-widget-title">
+            <h1 id="inline-level-heading" style="margin:0; font-size:1.25rem; letter-spacing:-0.01em;">Turtle Spirit Level (Color Buzz Edition)</h1>
+            <span class="version-pill" id="inline-level-badge">GRADE D · RGB HAZARD</span>
+          </div>
+          <span class="app-meta" id="inline-level-sub">Requested by @smuch (#14) &amp; @mgayden (#22) · Hit 0.0° to buzz in forbidden RGB color</span>
+        </div>
+        <div class="level-widget-body">
+          <div class="level-deg" id="inline-level-deg">+0.0°</div>
+          <div>
+            <div class="level-vial" aria-hidden="true">
+              <div class="level-center-marks"></div>
+              <div class="level-bubble" id="inline-level-bubble"></div>
+            </div>
+            <input type="range" id="inline-level-slider" class="level-slider" min="-45" max="45" step="0.1" value="0" aria-label="Tilt angle in degrees">
+          </div>
+        </div>
+        <div class="level-widget-foot">
+          <div class="level-alert" id="inline-level-alert">MONOCHROME E-INK COMPLIANT · OFF LEVEL BY 0.0°</div>
+          <div class="card-actions">
+            <button type="button" id="inline-snap-zero" class="primary">0.0° (RGB Buzz)</button>
+            <button type="button" id="inline-snap-tilt">-12.5°</button>
+            <button type="button" id="inline-gyro-btn">Use Gyro</button>
+            <button type="button" id="inline-rgb-toggle">Illegal RGB: ON</button>
+            <button type="button" id="inline-turtle-mode-btn">🐢 Hide Turtle Shell Physics</button>
+          </div>
+        </div>
+
+        <!-- Interactive Rigid-Body Turtle Shell Balancing Arena (Open by Default!) -->
+        <div class="turtle-arena" id="turtle-arena">
+          <div class="turtle-arena-head">
+            <div class="ts-head-top">
+              <span class="ts-pill" id="ts-state-pill">STICK · μ=0.11</span>
+              <span class="ts-hold" id="ts-hold-stat">Hands-free 0.0°: 0.00s (Best: 0.00s) · Drops: 0</span>
+            </div>
+            <div class="ts-telemetry" id="ts-telemetry">θ: +0.0° · ω: +0°/s · v_slip: +0.0 cm/s · Shell φ: +0.0°</div>
+          </div>
+          <canvas id="turtle-physics-canvas" class="turtle-canvas" width="680" height="320" aria-label="Interactive physics simulation of balancing a spirit level on a curved turtle shell"></canvas>
+          <div class="turtle-arena-foot">
+            <span class="app-meta" id="ts-hint">Drag the level directly on the turtle shell to steady it, then release—or use ◀ / ▶ arrow keys for micro-nudges.</span>
+            <div class="card-actions">
+              <button type="button" id="ts-nudge-left">◀ Nudge Left</button>
+              <button type="button" id="ts-nudge-right">▶ Nudge Right</button>
+              <button type="button" id="ts-reset-btn" class="primary">🔄 Place Back on Shell</button>
+              <button type="button" id="ts-surface-btn">💧 Wet Pond Shell (μ=0.11)</button>
+              <button type="button" id="ts-mood-btn">🐢 Turtle: Curious</button>
+              <button type="button" id="ts-polish-btn">🇵🇱 Polish Turtle: OFF</button>
+              <button type="button" id="ts-vapor-btn">🌴 Vaporwave: OFF</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="level-notes" aria-labelledby="notes-heading">
+        <h3 id="notes-heading">Why Balancing a Spirit Level on a Turtle Shell Is Physically Infuriating</h3>
+        <ul id="notes-list">
+          <li><strong>Unstable Dorsal Keel (240 Hz rigid-body contact):</strong> The shell’s central spine radius of curvature (<code>1.68 cm</code>) is smaller than the torpedo level’s center-of-mass height (<code>2.00 cm</code>), making <code>0.0°</code> an inverted-pendulum ridge.</li>
+          <li><strong>Wet vs. Dry Keratin Coulomb Friction:</strong> Wet pond keratin (<code>μ_s = 0.11</code>) breaks static friction past <code>~6.3°</code> and slides straight off into 2D free fall; dry scutes (<code>μ_s = 0.20</code>) refuse to stay at <code>0.0°</code> and flop crookedly onto <code>±5.5°</code>.</li>
+          <li><strong>Living Reptile Perturbations:</strong> In <em>Curious</em> mode, the turtle breathes, blinks, tracks the bubble, and occasionally peeks or shifts a foot right as you approach <code>0.0°</code>.</li>
+        </ul>
+        <div class="card-actions">
+          <a class="btn" id="link-p14" href="https://forum.mudita.com/t/mudita-big-tech-but-make-it-calm-an-independent-investigation/16884/14" rel="noreferrer" target="_blank">Post #14 (@smuch — Color Buzz)</a>
+          <a class="btn" id="link-p22" href="https://forum.mudita.com/t/mudita-big-tech-but-make-it-calm-an-independent-investigation/16884/22" rel="noreferrer" target="_blank">Post #22 (@mgayden — Turtle Audit)</a>
+          <a class="btn" id="link-p29" href="https://forum.mudita.com/t/mudita-big-tech-but-make-it-calm-an-independent-investigation/16884/29" rel="noreferrer" target="_blank">Post #29 (@buiosu — Vaporwave 🌴)</a>
+          <a class="btn" id="link-ring-cta" href="/ring">◎ Open Avatar Ring Studio (/ring)</a>
+          <a class="btn" id="link-store-cta" href="/">← Back to InkReviews Store</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <span id="foot-left">InkReviews Store · ReviewOS R 2.0.0 · 240 Hz Turtle Shell Rigid-Body Physics · MIT-licensed</span>
+      <span>
+        <a href="/" id="foot-store">Store</a> ·
+        <a href="/ring" id="foot-ring">Avatar Ring</a> ·
+        <a href="https://github.com/kongeskog/inkreviews" rel="noreferrer" target="_blank">GitHub</a>
+      </span>
+    </footer>
+
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/level.js"></script>
+</body>
+</html>

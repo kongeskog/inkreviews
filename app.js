@@ -66,7 +66,12 @@
       {
         time: "6:12",
         title: "Chapter 12: Chalkboard Restraint (Post #28)",
-        text: "Restraint update. At post twenty eight, user gezimos posted zero typed words and a single chalkboard image reading: I should keep my mouth shut. I should keep my mouth shut. I should keep my mouth shut. Robot salutes maximum calm restraint. End of transmission. Beep boop."
+        text: "Restraint update. At post twenty eight, user gezimos posted zero typed words and a single chalkboard image reading: I should keep my mouth shut. I should keep my mouth shut. I should keep my mouth shut. Robot salutes maximum calm restraint. End of chapter twelve. Beep."
+      },
+      {
+        time: "6:40",
+        title: "Chapter 13: Vaporwave Pro-Turtle Spirit Level (Post #29)",
+        text: "Aesthetic update. At post twenty nine, user buiosu struck through the words I asked G-P-T and unveiled a full 1984 neon vaporwave poster declaring: I stand with the turtle spirit level, one hundred percent calm, one hundred percent level, pro-turtle spirit level. No sweat. Both the standalone Level page and Avatar Ring Studio now include optional Vaporwave mode. End of transmission. Beep boop."
       }
     ],
     pl: [
@@ -128,7 +133,12 @@
       {
         time: "6:12",
         title: "Rozdział 12: Tablicowa Powściągliwość (Post #28)",
-        text: "Aktualizacja powściągliwości. W poście dwudziestym ósmym użytkownik gezimos nie napisał ani jednego słowa i wstawił sam obrazek tablicy z napisem: powinienem trzymać język za zębami. Powinienem trzymać język za zębami. Robot docenia wzorowy spokój. Koniec transmisji. Pip bip."
+        text: "Aktualizacja powściągliwości. W poście dwudziestym ósmym użytkownik gezimos nie napisał ani jednego słowa i wstawił sam obrazek tablicy z napisem: powinienem trzymać język za zębami. Powinienem trzymać język za zębami. Robot docenia wzorowy spokój. Koniec rozdziału dwunastego. Pip."
+      },
+      {
+        time: "6:40",
+        title: "Rozdział 13: Vaporwave Żółwia Poziomica (Post #29)",
+        text: "Aktualizacja estetyczna. W poście dwudziestym dziewiątym użytkownik buiosu przekreślił słowa zapytałem GPT i przedstawił neonowy plakat vaporwave: sto procent spokoju, sto procent poziomu, pro-żółwia poziomica. Bez wysiłku. Strona Poziomicy oraz Studio Awatara mają teraz opcjonalny tryb Vaporwave. Koniec transmisji. Pip bip."
       }
     ]
   };
@@ -136,6 +146,7 @@
   const i18n = {
     en: {
       pageTitle: "InkReviews Store — More Reviews, Same Calm | ReviewOS R 2.0.0",
+      navLevel: "🐢 Spirit Level",
       navRing: "◎ Avatar Ring",
       langBtn: "PL · Polski",
       bat: "BAT 94% (6 DAYS LEFT)",
@@ -186,7 +197,7 @@
       heroTurtleBtn: "+1 Turtle",
       heroCertBtn: "Demand CTI Reassessment",
       audioHeading: "Listen to InkReviews Store (Robotic Audio Edition)",
-      audioMeta: "Maximum-monotone robot TTS · 12 chapters · Level mentions: 15 (vs. 0 in Depth 1)",
+      audioMeta: "Maximum-monotone robot TTS · 13 chapters · Level mentions: 17 (vs. 0 in Depth 1)",
       audioPlay: "Play Robotic Readout",
       audioPause: "Pause Robot",
       audioResume: "Resume Robot",
@@ -231,6 +242,8 @@
       tsNapping: "😴 Turtle: Napping",
       tsPolishOn: "🇵🇱 Polish Turtle: ON",
       tsPolishOff: "🇵🇱 Polish Turtle: OFF",
+      tsVaporOn: "🌴 Vaporwave: ON (#29)",
+      tsVaporOff: "🌴 Vaporwave: OFF",
       tsHold: (cur, best, drops) => `Hands-free 0.0°: ${cur}s (Best: ${best}s) · Drops: ${drops}`,
       tsStateStick: (mu) => `STICK · μ=${mu}`,
       tsStateSlip: (mu) => `SLIPPING! · μ=${mu}`,
@@ -278,6 +291,7 @@
     },
     pl: {
       pageTitle: "InkReviews Store — Więcej recenzji, ten sam spokój | ReviewOS R 2.0.0",
+      navLevel: "🐢 Poziomica",
       navRing: "◎ Ramka Awatara",
       langBtn: "EN · English",
       bat: "BAT 94% (6 DNI PRACY)",
@@ -328,7 +342,7 @@
       heroTurtleBtn: "+1 Żółw",
       heroCertBtn: "Żądaj ponownej oceny CTI",
       audioHeading: "Posłuchaj InkReviews Store (Robotyczna wersja audio)",
-      audioMeta: "Maksymalnie monotonny syntezator robota · 12 rozdziałów · Wzmianki o Poziomicy: 15 (vs 0 w Głębokości 1)",
+      audioMeta: "Maksymalnie monotonny syntezator robota · 13 rozdziałów · Wzmianki o Poziomicy: 17 (vs 0 w Głębokości 1)",
       audioPlay: "Uruchom robotyczny odczyt",
       audioPause: "Wstrzymaj robota",
       audioResume: "Wznów robota",
@@ -373,6 +387,8 @@
       tsNapping: "😴 Żółw: Drzemie",
       tsPolishOn: "🇵🇱 Polski Żółw: WŁ.",
       tsPolishOff: "🇵🇱 Polski Żółw: WYŁ.",
+      tsVaporOn: "🌴 Vaporwave: WŁ. (#29)",
+      tsVaporOff: "🌴 Vaporwave: WYŁ.",
       tsHold: (cur, best, drops) => `Bez rąk na 0,0°: ${cur}s (Rekord: ${best}s) · Upadki: ${drops}`,
       tsStateStick: (mu) => `TRZYMA · μ=${mu}`,
       tsStateSlip: (mu) => `ŚLIZGA SIĘ! · μ=${mu}`,
@@ -495,6 +511,13 @@
       desc: "W kultowym, całkowicie bezsłownym poście z samym obrazkiem (Post #28), @gezimos wpada do wątku 16884 wyłącznie po to, by pisać kredą na tablicy „I should keep my mouth shut” — ustanawiając wzorzec spokoju i powściągliwości.",
       tags: ["0 wpisanych słów", "Interaktywna tablica", "Szczyt powściągliwości", "Post #28"]
     },
+    "buiosu-post-29": {
+      name: "Vaporwave Żółwia Poziomica (Post #29)",
+      subtitle: "@buiosu · 100% CALM · 100% LEVEL · Pro-Turtle 🌴",
+      gradeLabel: "Vaporwave",
+      desc: "„Zapytałem GPT [przekreślone] Pomyślałem o wariancie vaporwave. Nie ma za co, żaden problem!” — @buiosu zamienia ruch Żółwiej Poziomicy w neonowy zachód słońca z 1984 roku, całkowicie niekompatybilny z E-Ink.",
+      tags: ["100% Calm · 100% Level", "Tryb Vaporwave (/level)", "Ramka Vaporwave (/ring)", "Post #29"]
+    },
     "level-rgb": {
       name: "Poziomica: Edycja Kolor i Wibracja",
       subtitle: "Nielegalne RGB + wibracja przy 0,0°",
@@ -513,8 +536,8 @@
       name: "Robotyczna Edycja Audio",
       subtitle: "Monotonny lektor robota + syntezator Pip-Bip",
       gradeLabel: "Spokój",
-      desc: "Dwanaście rozdziałów z maksymalnie płaskim, beznamiętnym robotycznym odczytem po angielsku i polsku, z sygnałem rozdziału i trybem czystego Pip-Bip.",
-      tags: ["Prawdziwy TTS robota", "12 rozdziałów", "PL i EN", "Działa offline"]
+      desc: "Trzynaście rozdziałów z maksymalnie płaskim, beznamiętnym robotycznym odczytem po angielsku i polsku, z sygnałem rozdziału i trybem czystego Pip-Bip.",
+      tags: ["Prawdziwy TTS robota", "13 rozdziałów", "PL i EN", "Działa offline"]
     },
     "google-g-icon": {
       name: "Synchronizacja kalendarza (Sama ikona „G”)",
@@ -790,8 +813,32 @@
       ]
     },
     {
-      id: "level-rgb",
+      id: "buiosu-post-29",
       depth: 12,
+      glyph: "🌴",
+      name: "Vaporwave Turtle Spirit Level (Post #29)",
+      subtitle: "@buiosu · 100% CALM · 100% LEVEL · Pro-Turtle",
+      category: "Spirit Levels",
+      grade: "D",
+      gradeLabel: "Vaporwave",
+      words: 30,
+      turtles: true,
+      offline: true,
+      installed: false,
+      system: false,
+      price: "€0",
+      url: "https://forum.mudita.com/t/mudita-big-tech-but-make-it-calm-an-independent-investigation/16884/29",
+      interactive: "post29",
+      desc: "“I thought of making vaporwave-themed variant. Your welcome! No sweat.” — @buiosu turns the Turtle Spirit Level movement into a 1984 neon Outrun sunset completely incompatible with monochrome E-Ink.",
+      tags: ["100% Calm · 100% Level", "Vaporwave Sunset (/level)", "Vaporwave Ring (/ring)", "Post #29"],
+      ratings: [
+        { user: "@buiosu", stars: 5, text: "I thought of making vaporwave-themed variant. Your welcome! No sweat. (Post #29)" },
+        { user: "@eink_controller", stars: 1, text: "Detected neon cyan palm trees and magenta horizon grids. Calling Calm Tech Institute immediately." }
+      ]
+    },
+    {
+      id: "level-rgb",
+      depth: 13,
       glyph: "0°",
       name: "Level: Color Buzz Edition",
       subtitle: "Illegal RGB + Haptic Buzz at 0.0°",
@@ -814,7 +861,7 @@
     },
     {
       id: "inkreviews-system",
-      depth: 13,
+      depth: 14,
       glyph: "IR",
       name: "InkReviews Store (System Store)",
       subtitle: "Cannot Be Uninstalled Through Settings",
@@ -838,7 +885,7 @@
     },
     {
       id: "robotic-audiobook",
-      depth: 14,
+      depth: 15,
       glyph: "🤖",
       name: "Robotic Audio Edition",
       subtitle: "Ultra-Flat Monotone TTS + Beep-Boop Synth",
@@ -852,15 +899,15 @@
       system: false,
       price: "€0",
       interactive: "audio",
-      desc: "Twelve deadpan chapters read aloud by an aggressively robotic monotone synthesizer (English & Polish) with retro transmission beeps and a Pure Beep-Boop mode.",
-      tags: ["Real Robotic TTS", "12 Chapters", "EN & PL", "Offline Ready"],
+      desc: "Thirteen deadpan chapters read aloud by an aggressively robotic monotone synthesizer (English & Polish) with retro transmission beeps and a Pure Beep-Boop mode.",
+      tags: ["Real Robotic TTS", "13 Chapters", "EN & PL", "Offline Ready"],
       ratings: [
         { user: "@monotone_fan", stars: 5, text: "Sounds like a 1994 fax machine reading a Polish EU grant tender. 10/10." }
       ]
     },
     {
       id: "google-g-icon",
-      depth: 15,
+      depth: 16,
       glyph: "G",
       name: "Calendar Sync (Just the ‘G’ Icon)",
       subtitle: "Off by Default · Commit MOK-8729 Ready",
@@ -897,12 +944,12 @@
     adbDisabled: false,
     usbConnected: false,
     ghosting: 0,
-    wordsGenerated: 25328,
+    wordsGenerated: 25358,
     wordsRead: 0,
     levelPledges: 1,
     turtles: 3,
     certScore: 99.86,
-    nextDepth: 12,
+    nextDepth: 13,
     snowOn: false,
     avatarRingApplied: false,
     ringRollCall: ["@wander (Post #26)", "@kongeskog 🫡 (Post #27)"],
@@ -1391,6 +1438,7 @@
       wetShell: true,
       curiousTurtle: true,
       polishTurtle: false,
+      vaporwave: false,
       mode: "contact", // "contact" | "fallen"
       // Bar state on shell
       theta: 0.018,    // slight initial tilt (~1.0°) so it immediately starts teetering
@@ -1806,7 +1854,74 @@
       const rgbActive = isZero && state.levelAllowRgb && !(state.offline && !state.offlineRgb);
 
       // Background
-      if (rgbActive) {
+      if (sim.vaporwave) {
+        const sky = ctx.createLinearGradient(0, 0, 0, GROUND_Y);
+        sky.addColorStop(0, "#0e0628");
+        sky.addColorStop(0.55, "#2b0c59");
+        sky.addColorStop(1, "#7b126b");
+        ctx.fillStyle = sky;
+        ctx.fillRect(0, 0, W, GROUND_Y);
+        const sunGrad = ctx.createLinearGradient(0, 32, 0, 212);
+        sunGrad.addColorStop(0, "#fff258");
+        sunGrad.addColorStop(0.55, "#ff7a3c");
+        sunGrad.addColorStop(1, "#ff1e8e");
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(340, 148, 92, 0, Math.PI * 2);
+        ctx.clip();
+        ctx.fillStyle = sunGrad;
+        ctx.fillRect(240, 50, 200, 200);
+        ctx.fillStyle = "#2b0c59";
+        for (let sy = 152; sy < 245; sy += 13) {
+          ctx.fillRect(240, sy, 200, (sy - 144) * 0.08 + 2.5);
+        }
+        ctx.restore();
+        ctx.save();
+        ctx.strokeStyle = "#05f7ff";
+        ctx.lineWidth = 1.6;
+        const mtn = [[0, 238], [72, 178], [142, 224], [210, 192], [268, 238], [412, 238], [478, 186], [552, 228], [620, 174], [680, 238]];
+        ctx.beginPath();
+        mtn.forEach(([mx, my], idx) => (idx === 0 ? ctx.moveTo(mx, my) : ctx.lineTo(mx, my)));
+        ctx.stroke();
+        [[76, 1], [604, -1]].forEach(([px, dir]) => {
+          ctx.strokeStyle = "#0c041e";
+          ctx.lineWidth = 7;
+          ctx.beginPath();
+          ctx.moveTo(px, GROUND_Y);
+          ctx.quadraticCurveTo(px - dir * 10, 180, px + dir * 8, 94);
+          ctx.stroke();
+          ctx.strokeStyle = "#05f7ff";
+          ctx.lineWidth = 2.2;
+          for (let f = -2; f <= 2; f++) {
+            const ang = f * 0.45 - Math.PI / 2;
+            ctx.beginPath();
+            ctx.moveTo(px + dir * 8, 94);
+            ctx.quadraticCurveTo(px + dir * 8 + Math.cos(ang) * 32, 86 + Math.sin(ang) * 20, px + dir * 8 + Math.cos(ang) * 52, 114 + f * 6);
+            ctx.stroke();
+          }
+        });
+        ctx.fillStyle = "#160736";
+        ctx.fillRect(0, GROUND_Y, W, Hc - GROUND_Y);
+        ctx.strokeStyle = "#ff2ad4";
+        ctx.lineWidth = 1.4;
+        for (let gx = -6; gx <= 6; gx++) {
+          ctx.beginPath();
+          ctx.moveTo(340 + gx * 36, GROUND_Y);
+          ctx.lineTo(340 + gx * 115, Hc);
+          ctx.stroke();
+        }
+        for (let gy = GROUND_Y + 8; gy < Hc; gy += 11) {
+          ctx.beginPath();
+          ctx.moveTo(0, gy); ctx.lineTo(W, gy);
+          ctx.stroke();
+        }
+        ctx.strokeStyle = "#05f7ff";
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        ctx.moveTo(0, GROUND_Y); ctx.lineTo(W, GROUND_Y);
+        ctx.stroke();
+        ctx.restore();
+      } else if (rgbActive) {
         const grad = ctx.createLinearGradient(0, 0, W, Hc);
         grad.addColorStop(0, "rgba(255,42,109,0.22)");
         grad.addColorStop(0.5, "rgba(0,255,102,0.25)");
@@ -1820,33 +1935,35 @@
         ctx.fillRect(0, 0, W, Hc);
       }
 
-      const ink = dark ? "#eceae2" : "#111111";
-      const muted = dark ? "#8c897f" : "#66645d";
-      const tint = dark ? "#22211d" : "#e5e3da";
+      const ink = (dark || sim.vaporwave) ? "#eceae2" : "#111111";
+      const muted = sim.vaporwave ? "#05f7ff" : (dark ? "#8c897f" : "#66645d");
+      const tint = sim.vaporwave ? "#160736" : (dark ? "#22211d" : "#e5e3da");
 
-      // Subtle pond waterfall hatching in background (homage to Post #22)
-      ctx.save();
-      ctx.strokeStyle = dark ? "rgba(236,234,226,0.12)" : "rgba(17,17,17,0.1)";
-      ctx.lineWidth = 1.5;
-      for (let i = 0; i < 6; i++) {
-        const xw = 530 + i * 16;
-        const off = (sim.time * 48 + i * 21) % 34;
+      if (!sim.vaporwave) {
+        // Subtle pond waterfall hatching in background (homage to Post #22)
+        ctx.save();
+        ctx.strokeStyle = dark ? "rgba(236,234,226,0.12)" : "rgba(17,17,17,0.1)";
+        ctx.lineWidth = 1.5;
+        for (let i = 0; i < 6; i++) {
+          const xw = 530 + i * 16;
+          const off = (sim.time * 48 + i * 21) % 34;
+          ctx.beginPath();
+          ctx.moveTo(xw, 10 + off);
+          ctx.lineTo(xw, 110 + off);
+          ctx.stroke();
+        }
+        ctx.restore();
+
+        // Stone pond ledge floor
+        ctx.fillStyle = tint;
+        ctx.fillRect(0, GROUND_Y, W, Hc - GROUND_Y);
+        ctx.strokeStyle = ink;
+        ctx.lineWidth = 2.5;
         ctx.beginPath();
-        ctx.moveTo(xw, 10 + off);
-        ctx.lineTo(xw, 110 + off);
+        ctx.moveTo(0, GROUND_Y);
+        ctx.lineTo(W, GROUND_Y);
         ctx.stroke();
       }
-      ctx.restore();
-
-      // Stone pond ledge floor
-      ctx.fillStyle = tint;
-      ctx.fillRect(0, GROUND_Y, W, Hc - GROUND_Y);
-      ctx.strokeStyle = ink;
-      ctx.lineWidth = 2.5;
-      ctx.beginPath();
-      ctx.moveTo(0, GROUND_Y);
-      ctx.lineTo(W, GROUND_Y);
-      ctx.stroke();
 
       // Polish pond props when Polish Turtle (Żółw Staszek) is ON: waving 🇵🇱 flag & tiny steaming pieróg!
       if (sim.polishTurtle) {
@@ -2246,6 +2363,7 @@
       $("ts-surface-btn").textContent = sim.wetShell ? t.tsWet : t.tsDry;
       $("ts-mood-btn").textContent = sim.curiousTurtle ? t.tsCurious : t.tsNapping;
       $("ts-polish-btn").textContent = sim.polishTurtle ? t.tsPolishOn : t.tsPolishOff;
+      $("ts-vapor-btn").textContent = sim.vaporwave ? t.tsVaporOn : t.tsVaporOff;
       $("inline-turtle-mode-btn").textContent = sim.active ? t.lvlTurtleModeOn : t.lvlTurtleModeOff;
     }
 
@@ -2387,6 +2505,14 @@
           ? (state.lang === "pl" ? "🇵🇱 Polski Żółw Staszek aktywny! Szalik, flaga i pieróg gotowe." : "🇵🇱 Polish Turtle Staszek active! Scarf, waving flag, and pieróg deployed.")
           : (state.lang === "pl" ? "Polski tryb żółwia wyłączony." : "Polish turtle accessories tucked away."));
       },
+      toggleVapor: () => {
+        sim.vaporwave = !sim.vaporwave;
+        updateTelemetryUi();
+        if (sim.vaporwave) sayQuip("100% CALM · 100% LEVEL 🌴", "100% CALM · 100% LEVEL 🌴", 3.0);
+        showToast(sim.vaporwave
+          ? (state.lang === "pl" ? "🌴 Tryb Vaporwave 1984 (@buiosu Post #29) włączony!" : "🌴 Vaporwave 1984 mode (@buiosu Post #29) active!")
+          : (state.lang === "pl" ? "Tryb Vaporwave wyłączony." : "Vaporwave sunset off."));
+      },
       updateUi: updateTelemetryUi,
       bindEvents
     };
@@ -2397,6 +2523,7 @@
     const t = T();
     document.documentElement.lang = state.lang;
     document.title = t.pageTitle;
+    $("nav-level-link").textContent = t.navLevel;
     $("nav-ring-link").textContent = t.navRing;
     $("lang-btn").textContent = t.langBtn;
     $("os-battery").textContent = t.bat;
@@ -2814,6 +2941,7 @@
     if (raw.interactive === "post25") return openPost25Modal(raw);
     if (raw.interactive === "post26") return openPost26Modal(raw);
     if (raw.interactive === "post28") return openPost28Modal(raw);
+    if (raw.interactive === "post29") return openPost29Modal(raw);
 
     openModal(app.name, `
       <p class="app-meta">${pl ? "Głębokość" : "Depth"} ${raw.depth} · ${raw.words.toLocaleString()} ${pl ? "słów" : "words"} · ${pl ? "Ocena" : "Review Score"} ${raw.grade}</p>
@@ -3504,6 +3632,32 @@
     });
   }
 
+  function openPost29Modal(app) {
+    const pl = state.lang === "pl";
+    openModal(pl ? "Post #29 — Vaporwave Żółwia Poziomica (@buiosu)" : "Post #29 — Vaporwave Turtle Spirit Level (@buiosu)", `
+      <div class="grant-box" style="background:linear-gradient(135deg,#19093b,#7b1fa2 60%,#ff1e8e); color:#fff258; border-color:#05f7ff;">
+        <div style="font-weight:800; letter-spacing:0.05em;">★ I STAND WITH THE TURTLE SPIRIT LEVEL ★</div>
+        <div style="color:#05f7ff; font-family:ui-monospace,monospace; margin-top:0.25rem;">100% CALM · 100% LEVEL · PRO-TURTLE SPIRIT LEVEL</div>
+        <div style="color:#ffffff; margin-top:0.45rem; font-size:0.84rem;">${pl
+          ? "<s>Zapytałem GPT</s> Pomyślałem o wariancie vaporwave. Nie ma za co, żaden problem! — @buiosu (Post #29)"
+          : "<s>I asked GPT</s> I thought of making vaporwave-themed variant. Your welcome! No sweat. — @buiosu (Post #29)"}</div>
+      </div>
+      <div class="card-actions">
+        <a class="btn primary" href="/level?vapor=1">${pl ? "🌴 Uruchom Poziomicę Vaporwave (/level)" : "🌴 Launch Vaporwave Level (/level)"}</a>
+        <a class="btn" href="/ring?style=vaporwave">${pl ? "◎ Ramka Vaporwave (/ring)" : "◎ Try Vaporwave Ring (/ring)"}</a>
+        <button type="button" id="p29-inline-vapor-btn">${pl ? "Włącz Vaporwave tutaj w sklepie" : "Enable Vaporwave Here in Store"}</button>
+        <a class="btn" href="${app.url}" rel="noreferrer" target="_blank">${pl ? "Zobacz oryginał @buiosu (Post #29)" : "View Original Post #29 (@buiosu)"}</a>
+      </div>
+    `, () => {
+      $("p29-inline-vapor-btn").onclick = () => {
+        closeModal();
+        $("inline-level-widget").scrollIntoView({ behavior: "smooth", block: "center" });
+        turtleSim.sim.vaporwave = true;
+        turtleSim.setActive(true);
+      };
+    });
+  }
+
   function openMokModal(app) {
     const pl = state.lang === "pl";
     let monoG = false;
@@ -4062,6 +4216,7 @@
   $("ts-surface-btn").onclick = () => turtleSim.toggleSurface();
   $("ts-mood-btn").onclick = () => turtleSim.toggleMood();
   $("ts-polish-btn").onclick = () => turtleSim.togglePolish();
+  $("ts-vapor-btn").onclick = () => turtleSim.toggleVapor();
   turtleSim.bindEvents();
   $("inline-turtle-inspect-btn").onclick = () => {
     const p22 = state.apps.find((a) => a.id === "mgayden-post-22");

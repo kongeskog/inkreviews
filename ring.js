@@ -8,6 +8,7 @@
     en: {
       pageTitle: "Avatar Ring Studio — InkReviews Store | ReviewOS R 2.0.0",
       navStore: "← Store",
+      navLevel: "🐢 Spirit Level",
       navRing: "◎ Avatar Ring",
       langBtn: "PL · Polski",
       dark: "Dark Mode",
@@ -26,6 +27,7 @@
       downloadBtn: "Download PNG (1024×1024)",
       styleWander: "Style: @wander’s Original Ring",
       styleClassic: "Style: 100% Calm (Procedural)",
+      styleVapor: "Style: Vaporwave 1984 (#29 🌴)",
       styleEink: "Style: Calm E-Ink",
       styleRgb: "Style: Illegal RGB 0.0°",
       transOn: "Transparent Ring Only: ON",
@@ -36,8 +38,10 @@
       saluteBtn: "🫡 I’m Doing My Part! (+1 Roll Call)",
       linkP26: "Original Post #26 (@wander)",
       linkP27: "Post #27 (@kongeskog 🫡)",
+      linkP29: "Post #29 (@buiosu Vaporwave 🌴)",
       footLeft: "InkReviews Store · ReviewOS R 2.0.0 · Original ring artwork by @wander (Post #26) · MIT-licensed code",
       footStore: "Back to InkReviews Store",
+      footLevel: "Spirit Level",
       toastDownload: "Downloaded 1024×1024 PNG! Once set as your profile pic, it cannot be uninstalled.",
       toastRemove: "Blocked in Settings: the Turtle Spirit Level ring cannot be uninstalled! (Working as intended.)",
       toastRefresh: "E-Ink Force Refresh complete. Ghosting cleared.",
@@ -46,6 +50,7 @@
     pl: {
       pageTitle: "Studio Pierścienia Awatara — InkReviews Store | ReviewOS R 2.0.0",
       navStore: "← Sklep",
+      navLevel: "🐢 Poziomica",
       navRing: "◎ Ramka Awatara",
       langBtn: "EN · English",
       dark: "Tryb ciemny",
@@ -64,6 +69,7 @@
       downloadBtn: "Pobierz PNG (1024×1024)",
       styleWander: "Styl: Oryginalna ramka @wander",
       styleClassic: "Styl: 100% Calm (Proceduralna)",
+      styleVapor: "Styl: Vaporwave 1984 (#29 🌴)",
       styleEink: "Styl: Spokojny E-Ink",
       styleRgb: "Styl: Nielegalne RGB 0,0°",
       transOn: "Tylko przezroczysta ramka: WŁ.",
@@ -74,8 +80,10 @@
       saluteBtn: "🫡 Robię swoje! (+1 na listę)",
       linkP26: "Oryginał Post #26 (@wander)",
       linkP27: "Post #27 (@kongeskog 🫡)",
+      linkP29: "Post #29 (@buiosu Vaporwave 🌴)",
       footLeft: "InkReviews Store · ReviewOS R 2.0.0 · Oryginalna ramka @wander (Post #26) · Kod na licencji MIT",
       footStore: "Wróć do InkReviews Store",
+      footLevel: "Poziomica",
       toastDownload: "Pobrano PNG 1024×1024! Po ustawieniu na forum nie da się go odinstalować.",
       toastRemove: "Odmowa w Ustawieniach: ramki Żółwiej Poziomicy nie można odinstalować! (Zgodnie ze specyfikacją.)",
       toastRefresh: "Pełne odświeżenie E-Ink zakończone. Duchy ekranu usunięte.",
@@ -87,7 +95,7 @@
     lang: "en",
     dark: false,
     ghosting: 0,
-    ringStyle: "wander", // "wander" | "classic" | "eink" | "rgb"
+    ringStyle: new URLSearchParams(window.location.search).get("style") === "vaporwave" ? "vaporwave" : "wander", // "wander" | "vaporwave" | "classic" | "eink" | "rgb"
     transparentOnly: false,
     userImg: null,
     zoom: 1.0,
@@ -133,6 +141,7 @@
     const t = T();
     if (state.ringStyle === "wander") return t.styleWander;
     if (state.ringStyle === "classic") return t.styleClassic;
+    if (state.ringStyle === "vaporwave") return t.styleVapor;
     if (state.ringStyle === "rgb") return t.styleRgb;
     return t.styleEink;
   }
@@ -217,6 +226,7 @@
     const outerR = 248;
     const isRgb = state.ringStyle === "rgb";
     const isClassic = state.ringStyle === "classic";
+    const isVapor = state.ringStyle === "vaporwave";
     const pl = state.lang === "pl";
 
     if (!state.transparentOnly) {
@@ -236,6 +246,13 @@
       grad.addColorStop(0.75, "#05d9e8");
       grad.addColorStop(1, "#7b2cbf");
       ctx.fillStyle = grad;
+    } else if (isVapor) {
+      const grad = ctx.createLinearGradient(0, 0, 0, 512);
+      grad.addColorStop(0, "#19093b");
+      grad.addColorStop(0.45, "#7b1fa2");
+      grad.addColorStop(0.78, "#ff1e8e");
+      grad.addColorStop(1, "#ffae00");
+      ctx.fillStyle = grad;
     } else if (isClassic) {
       ctx.fillStyle = "#164d19";
     } else {
@@ -244,7 +261,7 @@
     ctx.fill();
 
     ctx.lineWidth = 7;
-    ctx.strokeStyle = isClassic ? "#ffd400" : "#111111";
+    ctx.strokeStyle = isVapor ? "#05f7ff" : (isClassic ? "#ffd400" : "#111111");
     ctx.beginPath();
     ctx.arc(cx, cy, outerR - 3.5, 0, Math.PI * 2);
     ctx.stroke();
@@ -252,7 +269,7 @@
     ctx.arc(cx, cy, innerR + 3.5, 0, Math.PI * 2);
     ctx.stroke();
 
-    ctx.strokeStyle = isClassic ? "rgba(255,212,0,0.5)" : "rgba(244,243,238,0.45)";
+    ctx.strokeStyle = isVapor ? "rgba(5,247,255,0.55)" : (isClassic ? "rgba(255,212,0,0.5)" : "rgba(244,243,238,0.45)");
     for (let deg = 0; deg < 360; deg += 15) {
       const rad = (deg * Math.PI) / 180;
       const tickIn = deg % 45 === 0 ? outerR - 18 : outerR - 11;
@@ -265,8 +282,8 @@
 
     // Mini level vial at 3 o'clock centered at 0.0°
     ctx.save();
-    ctx.fillStyle = isRgb ? "#00ff66" : (isClassic ? "#ffd400" : "#f4f3ee");
-    ctx.strokeStyle = "#111111";
+    ctx.fillStyle = isVapor ? "#05f7ff" : (isRgb ? "#00ff66" : (isClassic ? "#ffd400" : "#f4f3ee"));
+    ctx.strokeStyle = isVapor ? "#19093b" : "#111111";
     ctx.lineWidth = 3;
     ctx.beginPath();
     if (ctx.roundRect) ctx.roundRect(438, 244, 62, 24, 12);
@@ -277,37 +294,41 @@
     ctx.moveTo(463, 244); ctx.lineTo(463, 268);
     ctx.moveTo(475, 244); ctx.lineTo(475, 268);
     ctx.stroke();
-    ctx.fillStyle = isRgb ? "#ff2a6d" : "#7cb518";
+    ctx.fillStyle = isVapor ? "#ff1e8e" : (isRgb ? "#ff2a6d" : "#7cb518");
     ctx.beginPath();
     ctx.ellipse(469, 256, 7.5, 6, 0, 0, Math.PI * 2);
     ctx.fill();
     ctx.stroke();
     ctx.restore();
 
-    ctx.fillStyle = isRgb ? "#111111" : (isClassic ? "#ffd400" : "#f4f3ee");
-    const topMsg = pl ? "★ STOJĘ Z ŻÓŁWIĄ POZIOMICĄ ★" : "★ I STAND WITH TURTLE LEVEL ★";
-    const botMsg = pl ? "★ NIE DA SIĘ ODINSTALOWAĆ ★" : "★ CANNOT BE UNINSTALLED ★";
+    ctx.fillStyle = isVapor ? "#ffe64d" : (isRgb ? "#111111" : (isClassic ? "#ffd400" : "#f4f3ee"));
+    const topMsg = isVapor
+      ? "★ PRO-TURTLE SPIRIT LEVEL ★"
+      : (pl ? "★ STOJĘ Z ŻÓŁWIĄ POZIOMICĄ ★" : "★ I STAND WITH TURTLE LEVEL ★");
+    const botMsg = isVapor
+      ? "★ 100% CALM · 100% LEVEL ★"
+      : (pl ? "★ NIE DA SIĘ ODINSTALOWAĆ ★" : "★ CANNOT BE UNINSTALLED ★");
     drawArcText(topMsg, 213, -Math.PI * 0.85, -Math.PI * 0.15, false);
     drawArcText(botMsg, 213, Math.PI * 0.85, Math.PI * 0.15, true);
 
     ctx.save();
-    ctx.fillStyle = isClassic ? "#ffd400" : "#f4f3ee";
-    ctx.strokeStyle = "#111111";
+    ctx.fillStyle = isVapor ? "#19093b" : (isClassic ? "#ffd400" : "#f4f3ee");
+    ctx.strokeStyle = isVapor ? "#05f7ff" : "#111111";
     ctx.lineWidth = 3;
     ctx.beginPath();
     if (ctx.roundRect) ctx.roundRect(12, 228, 62, 56, 10);
     else ctx.rect(12, 228, 62, 56);
     ctx.fill();
     ctx.stroke();
-    ctx.fillStyle = isClassic ? "#164d19" : "#111111";
+    ctx.fillStyle = isVapor ? "#ff4fd8" : (isClassic ? "#164d19" : "#111111");
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
     ctx.font = "20px system-ui, sans-serif";
-    ctx.fillText("🐢", 43, 245);
+    ctx.fillText(isVapor ? "🌴" : "🐢", 43, 245);
     ctx.font = "800 12px ui-monospace, monospace";
     ctx.fillText("100%", 43, 263);
     ctx.font = "800 11px ui-monospace, monospace";
-    ctx.fillText("CALM", 43, 275);
+    ctx.fillText(isVapor ? "LVL" : "CALM", 43, 275);
     ctx.restore();
     ctx.restore();
     ctx.restore();
@@ -348,6 +369,7 @@
     document.documentElement.lang = state.lang;
     document.title = t.pageTitle;
     $("nav-store-link").textContent = t.navStore;
+    $("nav-level-link").textContent = t.navLevel;
     $("nav-ring-link").textContent = t.navRing;
     $("lang-btn").textContent = t.langBtn;
     $("theme-btn").textContent = state.dark ? t.light : t.dark;
@@ -371,8 +393,10 @@
     $("ring-salute-btn").textContent = t.saluteBtn;
     $("link-p26").textContent = t.linkP26;
     $("link-p27").textContent = t.linkP27;
+    $("link-p29").textContent = t.linkP29;
     $("foot-left").textContent = t.footLeft;
     $("foot-store").textContent = t.footStore;
+    $("foot-level").textContent = t.footLevel;
     $("ghost-status").textContent = state.lang === "pl" ? `DUCHY E-INK: ${state.ghosting}%` : `GHOSTING: ${state.ghosting}%`;
     renderCanvas();
   }
@@ -413,7 +437,8 @@
   };
 
   $("ring-style-btn").onclick = () => {
-    state.ringStyle = state.ringStyle === "wander" ? "classic" : state.ringStyle === "classic" ? "eink" : state.ringStyle === "eink" ? "rgb" : "wander";
+    const order = ["wander", "vaporwave", "classic", "eink", "rgb"];
+    state.ringStyle = order[(order.indexOf(state.ringStyle) + 1) % order.length];
     $("ring-style-btn").textContent = styleBtnLabel();
     addGhosting(2);
     renderCanvas();
