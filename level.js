@@ -7,6 +7,7 @@
   const i18n = {
     en: {
       pageTitle: "Turtle Spirit Level — InkReviews Store | ReviewOS R 2.0.0",
+      parodyPill: "UNOFFICIAL PARODY · NOT AFFILIATED WITH MUDITA OR GOOGLE",
       navStore: "← Store",
       navLevel: "🐢 Spirit Level",
       navRing: "◎ Avatar Ring",
@@ -26,7 +27,7 @@
       turtleModeOn: "🐢 Hide Turtle Shell Physics",
       turtleModeOff: "🐢 Test on Turtle Shell",
       alertOff: (a) => `MONOCHROME E-INK COMPLIANT · OFF LEVEL BY ${a}°`,
-      alertZeroRgb: "⚠️ 0.0° ACHIEVED — BUZZING IN ILLEGAL RGB COLOR — CALM TECH CERTIFICATION REVOKED ⚠️",
+      alertZeroRgb: "⚠️ 0.0° ACHIEVED — BUZZING IN ILLEGAL RGB COLOR — CALM REVIEW CERTIFICATION REVOKED ⚠️",
       alertZeroMono: "0.0° LEVEL · APPROVED MONOCHROME MODE (ZERO FUN, 100% CALM)",
       tsHint: "Drag the level directly on the turtle shell to steady it, then release—or use ◀ / ▶ arrow keys for micro-nudges.",
       tsNudgeL: "◀ Nudge Left",
@@ -66,6 +67,7 @@
     },
     pl: {
       pageTitle: "Żółwia Poziomica — InkReviews Store | ReviewOS R 2.0.0",
+      parodyPill: "NIEOFICJALNA PARODIA · BEZ POWIĄZAŃ Z MUDITA ANI GOOGLE",
       navStore: "← Sklep",
       navLevel: "🐢 Poziomica",
       navRing: "◎ Ramka Awatara",
@@ -85,7 +87,7 @@
       turtleModeOn: "🐢 Ukryj fizykę skorupy",
       turtleModeOff: "🐢 Testuj na skorupie żółwia",
       alertOff: (a) => `ZGODNE Z E-INK (MONOCHROM) · ODCHYLENIE ${a}°`,
-      alertZeroRgb: "⚠️ OSIĄGNIĘTO 0,0° — WIBRACJA W NIELEGALNYM KOLORZE RGB — CERTYFIKAT CALM TECH COFNIĘTY ⚠️",
+      alertZeroRgb: "⚠️ OSIĄGNIĘTO 0,0° — WIBRACJA W NIELEGALNYM KOLORZE RGB — CERTYFIKAT CALM REVIEW COFNIĘTY ⚠️",
       alertZeroMono: "POZIOM 0,0° · ZATWIERDZONY TRYB MONOCHROMATYCZNY (ZERO ZABAWY, 100% SPOKOJU)",
       tsHint: "Chwyć i przytrzymaj poziomicę na skorupie żółwia, by ją ustabilizować, a potem puść — albo użyj strzałek ◀ / ▶ do mikro-korekt.",
       tsNudgeL: "◀ Lekko w lewo",
@@ -627,8 +629,8 @@
               playTone(784, 0.14, "square", 0.04, 0.18);
               sayQuip("IMPOSSIBLE! 3.0s AT 0.0°!", "NIEMOŻLIWE! 3,0s NA 0,0°!", 3.5);
               showToast(state.lang === "pl"
-                ? "🏆 3,0 SEKUNDY NA 0,0° BEZ RĄK NA SKORUPIE ŻÓŁWIA! Certyfikat Calm Tech płonie!"
-                : "🏆 3.0 SECONDS HANDS-FREE AT 0.0° ON A TURTLE SHELL! Calm Tech Certification revoked in awe!");
+                ? "🏆 3,0 SEKUNDY NA 0,0° BEZ RĄK NA SKORUPIE ŻÓŁWIA! Certyfikat Calm Review płonie!"
+                : "🏆 3.0 SECONDS HANDS-FREE AT 0.0° ON A TURTLE SHELL! Calm Review Certification revoked in awe!");
               if (sim.curiousTurtle) sim.nextShiftAt = sim.time + 0.45;
             }
           } else {
@@ -1316,6 +1318,7 @@
     const t = T();
     document.documentElement.lang = state.lang;
     document.title = t.pageTitle;
+    $("parody-pill").textContent = t.parodyPill;
     $("nav-store-link").textContent = t.navStore;
     $("nav-level-link").textContent = t.navLevel;
     $("nav-ring-link").textContent = t.navRing;

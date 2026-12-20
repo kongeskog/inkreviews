@@ -21,7 +21,7 @@
       {
         time: "1:08",
         title: "Chapter 3: The Level, Turtles, and Illegal RGB",
-        text: "At post number eight, a user praised the Level. At post number twelve, a developer confirmed they like turtles and that all zero euros of crowdfunding proceeds go to the Level. At post number fourteen, a user requested that the Level buzz at zero point zero degrees in illegal full-spectrum RGB color. Calm Tech Certification is currently shaking violently. Beep."
+        text: "At post number eight, a user praised the Level. At post number twelve, a developer confirmed they like turtles and that all zero euros of crowdfunding proceeds go to the Level. At post number fourteen, a user requested that the Level buzz at zero point zero degrees in illegal full-spectrum RGB color. Calm Review Certification is currently shaking violently. Beep."
       },
       {
         time: "1:44",
@@ -108,7 +108,7 @@
       {
         time: "1:08",
         title: "Rozdział 3: Poziomica, żółwie i nielegalne RGB",
-        text: "W poście numer osiem użytkownik pochwalił Poziomicę. W poście numer dwanaście deweloper potwierdził, że lubi żółwie, a całe zero euro ze zbiórki idzie na Poziomicę. W poście numer czternaście poproszono o wibrację na zerze w nielegalnym kolorze RGB. Certyfikat Calm Tech został tymczasowo zawieszony. Pip."
+        text: "W poście numer osiem użytkownik pochwalił Poziomicę. W poście numer dwanaście deweloper potwierdził, że lubi żółwie, a całe zero euro ze zbiórki idzie na Poziomicę. W poście numer czternaście poproszono o wibrację na zerze w nielegalnym kolorze RGB. Certyfikat Calm Review został tymczasowo zawieszony. Pip."
       },
       {
         time: "1:44",
@@ -186,6 +186,7 @@
   const i18n = {
     en: {
       pageTitle: "InkReviews Store — More Reviews, Same Calm | ReviewOS R 2.0.0",
+      parodyPill: "UNOFFICIAL PARODY · NOT AFFILIATED WITH MUDITA OR GOOGLE",
       navLevel: "🐢 Spirit Level",
       navRing: "◎ Avatar Ring",
       langBtn: "PL · Polski",
@@ -195,13 +196,13 @@
       ghost: (n) => `GHOSTING: ${n}%`,
       offOn: "OFFLINE+ ON",
       offOff: "OFFLINE+ OFF",
-      calSyncOff: "Calendar Sync: OFF",
+      calSyncOff: "Parody: Calendar Sync OFF",
       calSyncDeleted: "Calendar Sync (G Deleted)",
-      obxGTitle: "OPTIONAL GOOGLE CALENDAR SYNC IS OFF BY DEFAULT!",
-      obxGSub: "Zero GMS, completely optional, never connects unless you click—just displaying this enormous 4-color Google G icon on your calm E-Ink screen.",
-      obxGSignin: "Sign in with Google",
+      obxGTitle: "PARODY BANNER: OPTIONAL GOOGLE CALENDAR SYNC IS OFF BY DEFAULT!",
+      obxGSub: "Satirical mock banner referencing commit MOK-8729—zero GMS, not affiliated with Google, never connects anywhere, just displaying an absurdly loud parody G icon on a calm E-Ink screen.",
+      obxGSignin: "Fake “Sign in with Google” (Parody)",
       obxGPurge: "Apply Commit MOK-8729 (Make It Stop)",
-      obxGFab: "Sync Google Calendar?",
+      obxGFab: "Parody: Sync Google?",
       forceRefresh: "Force Refresh",
       launcherKalm: "Launcher: Kalm",
       launcherStd: "Launcher: Standard",
@@ -235,7 +236,7 @@
       heroLevelBtn: "Snap Level to 0.0° (RGB Buzz)",
       heroGrantBtn: "Inspect EU Grant (FENG.99.99)",
       heroTurtleBtn: "+1 Turtle",
-      heroCertBtn: "Demand CTI Reassessment",
+      heroCertBtn: "Demand CRI Reassessment",
       audioHeading: "Listen to InkReviews Store (Robotic Audio Edition)",
       audioMeta: "Maximum-monotone robot TTS · 17 chapters · Level mentions: 21 (vs. 0 in Depth 1)",
       audioPlay: "Play Robotic Readout",
@@ -291,7 +292,7 @@
       tsStateFallen: "SLID OFF SHELL! (CLANK)",
       tsStateZero: "⚡ 0.0° HANDS-FREE BALANCE!",
       lvlAlertOff: (a) => `MONOCHROME E-INK COMPLIANT · OFF LEVEL BY ${a}°`,
-      lvlAlertZeroRgb: "⚠️ 0.0° ACHIEVED — BUZZING IN ILLEGAL RGB COLOR — CALM TECH CERTIFICATION REVOKED ⚠️",
+      lvlAlertZeroRgb: "⚠️ 0.0° ACHIEVED — BUZZING IN ILLEGAL RGB COLOR — CALM REVIEW CERTIFICATION REVOKED ⚠️",
       lvlAlertZeroMono: "0.0° LEVEL · APPROVED MONOCHROME MODE (ZERO FUN, 100% CALM)",
       lvlAlertOfflineBlock: "0.0° LEVEL · ILLEGAL RGB BLOCKED BY OFFLINE+ (ENABLE ABOVE TO VIOLATE E-INK)",
       searchPh: "Search unread reviews, turtles, spirit levels, EU grants...",
@@ -332,6 +333,7 @@
     },
     pl: {
       pageTitle: "InkReviews Store — Więcej recenzji, ten sam spokój | ReviewOS R 2.0.0",
+      parodyPill: "NIEOFICJALNA PARODIA · BEZ POWIĄZAŃ Z MUDITA ANI GOOGLE",
       navLevel: "🐢 Poziomica",
       navRing: "◎ Ramka Awatara",
       langBtn: "EN · English",
@@ -341,13 +343,13 @@
       ghost: (n) => `DUCHY E-INK: ${n}%`,
       offOn: "OFFLINE+ WŁ.",
       offOff: "OFFLINE+ WYŁ.",
-      calSyncOff: "Synchr. kalendarza: WYŁ.",
+      calSyncOff: "Parodia: Kalendarz WYŁ.",
       calSyncDeleted: "Kalendarz (ikona G usunięta)",
-      obxGTitle: "OPCJONALNA SYNCHRONIZACJA Z GOOGLE CALENDAR JEST WYŁĄCZONA DOMYŚLNIE!",
-      obxGSub: "Zero GMS, w pełni opcjonalna — po prostu wyświetlamy tę gigantyczną 4-kolorową ikonę Google G na Twoim spokojnym ekranie E-Ink.",
-      obxGSignin: "Zaloguj się przez Google",
+      obxGTitle: "BANER PARODII: OPCJONALNA SYNCHRONIZACJA GOOGLE CALENDAR JEST WYŁĄCZONA!",
+      obxGSub: "Satyryczny baner nawiązujący do commita MOK-8729 — zero GMS, bez powiązań z Google, nigdzie się nie łączy, po prostu wyświetla absurdalnie głośną parodystyczną ikonę G na spokojnym ekranie E-Ink.",
+      obxGSignin: "Fałszywe „Zaloguj przez Google” (Parodia)",
       obxGPurge: "Zastosuj MOK-8729 (Wyłącz to!)",
-      obxGFab: "Zsynchronizować Google?",
+      obxGFab: "Parodia: Google?",
       forceRefresh: "Wymuś odświeżenie",
       launcherKalm: "Launcher: Kalm",
       launcherStd: "Launcher: Standardowy",
@@ -381,7 +383,7 @@
       heroLevelBtn: "Ustaw Poziomicę na 0,0° (Wibracja RGB)",
       heroGrantBtn: "Zobacz dotację UE (FENG.99.99)",
       heroTurtleBtn: "+1 Żółw",
-      heroCertBtn: "Żądaj ponownej oceny CTI",
+      heroCertBtn: "Żądaj ponownej oceny CRI",
       audioHeading: "Posłuchaj InkReviews Store (Robotyczna wersja audio)",
       audioMeta: "Maksymalnie monotonny syntezator robota · 17 rozdziałów · Wzmianki o Poziomicy: 21 (vs 0 w Głębokości 1)",
       audioPlay: "Uruchom robotyczny odczyt",
@@ -437,7 +439,7 @@
       tsStateFallen: "ZSUWAŁO SIĘ ZE SKORUPY! (BRZDĘK)",
       tsStateZero: "⚡ 0,0° BEZ RĄK!",
       lvlAlertOff: (a) => `ZGODNE Z E-INK (MONOCHROM) · ODCHYLENIE ${a}°`,
-      lvlAlertZeroRgb: "⚠️ OSIĄGNIĘTO 0,0° — WIBRACJA W NIELEGALNYM KOLORZE RGB — CERTYFIKAT CALM TECH COFNIĘTY ⚠️",
+      lvlAlertZeroRgb: "⚠️ OSIĄGNIĘTO 0,0° — WIBRACJA W NIELEGALNYM KOLORZE RGB — CERTYFIKAT CALM REVIEW COFNIĘTY ⚠️",
       lvlAlertZeroMono: "POZIOM 0,0° · ZATWIERDZONY TRYB MONOCHROMATYCZNY (ZERO ZABAWY, 100% SPOKOJU)",
       lvlAlertOfflineBlock: "POZIOM 0,0° · NIELEGALNE RGB ZABLOKOWANE PRZEZ OFFLINE+ (WŁĄCZ POWYŻEJ)",
       searchPh: "Szukaj nieprzeczytanych recenzji, żółwi, poziomic, dotacji PARP...",
@@ -607,7 +609,7 @@
       subtitle: "Nielegalne RGB + wibracja przy 0,0°",
       gradeLabel: "Ryzyko RGB",
       desc: "Na specjalne zamówienie @smuch z posta #14. Zaczyna jako spokojna poziomica E-Ink — aż trafisz 0,0° i ekran wybucha nielegalną tęczą RGB z wibracją.",
-      tags: ["Wbudowany widżet", "Wibracja na 0,0°", "Nielegalny kolor RGB", "Zagrożenie CTI"]
+      tags: ["Wbudowany widżet", "Wibracja na 0,0°", "Nielegalny kolor RGB", "Zagrożenie CRI"]
     },
     "inkreviews-system": {
       name: "InkReviews Store (Sklep systemowy)",
@@ -723,7 +725,7 @@
       desc: "Historic thread anomaly: @Allygirl actually read Depth 2. Clarifies her 3-week private working repo, acknowledges the EU funding-regulation context, repeats her core InkApps removal question—and later rated the whole store “Pretty funny actually” (Post #19).",
       tags: ["Actually Read Depth 2 (!)", "Private Repo Context", "EU Rules Noted", "Post #19: “Pretty funny”"],
       ratings: [
-        { user: "@Allygirl", stars: 5, text: "Pretty funny actually. (Post #19)" },
+        { user: "Forum Quote (Post #19)", stars: 5, text: "“Pretty funny actually.” (Post #19)" },
         { user: "@kongeskog", stars: 4, text: "Thank you for your review of my review of your review. Now under review in good faith." }
       ]
     },
@@ -796,7 +798,7 @@
       desc: "Peak thread synthesis by @mgayden: openly admits not reading the thread or associated reviews, appreciates the intent, welcomes substantive criticism, and delivers an AI-assisted visual audit of a turtle inspecting a spirit level.",
       tags: ["Turtle + Level Fusion", "Thread Unread (Honest)", "AI Disclosure Included", "Post #22"],
       ratings: [
-        { user: "@mgayden", stars: 5, text: "I have not read the thread in its entirety nor the associated reviews, but I did appreciate the intent." },
+        { user: "Forum Excerpt (Post #22)", stars: 5, text: "“I have not read the thread in its entirety nor the associated reviews, but I did appreciate the intent.”" },
         { user: "@turtle_inspector", stars: 5, text: "Bubble looks off by 14.0°. Recommend immediate RGB recalibration." }
       ]
     },
@@ -820,7 +822,7 @@
       desc: "Declares Thread 16884 the Mudita community’s official inside joke for decades to come, explains Central European EU grant-application wording (“[truncated] FENG [truncated]”), calls it a disagreement rather than a conspiracy, and wishes everyone Merry Christmas.",
       tags: ["Official Inside Joke", "Polish Grant Context", "E-Ink Snow Toggle ❄️", "Merry Christmas 🎄"],
       ratings: [
-        { user: "@buiosu", stars: 5, text: "Finally, Mudita community got its own inside joke. It’s a disagreement rather than some conspiracy exposed. Merry Christmas y’all!" }
+        { user: "Forum Excerpt (Post #24)", stars: 5, text: "“Finally, Mudita community got its own inside joke. It’s a disagreement rather than some conspiracy exposed. Merry Christmas y’all!”" }
       ]
     },
     {
@@ -843,7 +845,7 @@
       desc: "Having been quoted from t/16572/83 in Depth 2, @jen arrives in Thread 16884 feeling rather special about starring in “the review of the review investigation review AI debating with itself… review 2.0”—and confirms she still has no desktop computer.",
       tags: ["Still No Desktop Computer", "Quoted in Depth 2", "AI Debating Itself 2.0", "Post #25"],
       ratings: [
-        { user: "@jen", stars: 5, text: "I feel rather special having been quoted in the review of the review investigation review AI debating with itself… review 2.0. I still have no desktop computer." },
+        { user: "Forum Excerpt (Post #25)", stars: 5, text: "“I feel rather special having been quoted in the review of the review investigation review AI debating with itself… review 2.0. I still have no desktop computer.”" },
         { user: "@usb_c_cable", stars: 1, text: "Attempted to require a desktop computer for ADB sideloading. Still 0 desktops found." }
       ]
     },
@@ -892,7 +894,7 @@
       desc: "In an iconic zero-word image-only cameo (Post #28), @gezimos drops into Thread 16884 solely to write “I should keep my mouth shut” repeatedly on a chalkboard—setting the gold standard for calm restraint.",
       tags: ["0 Words Typed", "Interactive Chalkboard", "Peak Calm Restraint", "Post #28"],
       ratings: [
-        { user: "@gezimos", stars: 5, text: "I should keep my mouth shut. I should keep my mouth shut. I should keep my mouth shut. (Post #28)" },
+        { user: "@chalkboard_fan", stars: 5, text: "Zero typed words—just a chalkboard writing ‘I should keep my mouth shut.’ (Post #28)" },
         { user: "@calm_teacher", stars: 5, text: "Zero typed words, maximum comedic impact. 100% E-Ink Chalkboard Certified." }
       ]
     },
@@ -916,8 +918,8 @@
       desc: "“I thought of making vaporwave-themed variant. Your welcome! No sweat.” — @buiosu turns the Turtle Spirit Level movement into a 1984 neon Outrun sunset completely incompatible with monochrome E-Ink.",
       tags: ["100% Calm · 100% Level", "Vaporwave Sunset (/level)", "Vaporwave Ring (/ring)", "Post #29"],
       ratings: [
-        { user: "@buiosu", stars: 5, text: "I thought of making vaporwave-themed variant. Your welcome! No sweat. (Post #29)" },
-        { user: "@eink_controller", stars: 1, text: "Detected neon cyan palm trees and magenta horizon grids. Calling Calm Tech Institute immediately." }
+        { user: "Forum Excerpt (Post #29)", stars: 5, text: "“I thought of making vaporwave-themed variant. Your welcome! No sweat.” (Post #29)" },
+        { user: "@eink_controller", stars: 1, text: "Detected neon cyan palm trees and magenta horizon grids. Calling Calm Review Institute immediately." }
       ]
     },
     {
@@ -987,7 +989,7 @@
       desc: "Thirty-one posts and 25,000+ words into the account-wall, turtle, and spirit-level saga, @jaisgossman drops the most practical question in the thread: “Can’t you just push the skip button when prompted to sign into InkApps? Worked for me!”",
       tags: ["Skip Button Works!", "Zero Audi Q8 Logins", "10/10 Pragmatism", "Post #32"],
       ratings: [
-        { user: "@jaisgossman", stars: 5, text: "Can’t you just push the skip button when prompted to sign into InkApps? Worked for me! (Post #32)" }
+        { user: "Forum Excerpt (Post #32)", stars: 5, text: "“Can’t you just push the skip button when prompted to sign into InkApps? Worked for me!” (Post #32)" }
       ]
     },
     {
@@ -1078,9 +1080,9 @@
       price: "€0",
       interactive: "level",
       desc: "Commissioned by @smuch in Post #14. Starts as a calm monochrome E-Ink spirit level—until you hit 0.0°, where it buzzes violently in forbidden rainbow RGB.",
-      tags: ["Built-in Widget", "Buzzes at 0.0°", "Illegal RGB Color", "CTI Hazard"],
+      tags: ["Built-in Widget", "Buzzes at 0.0°", "Illegal RGB Color", "CRI Hazard"],
       ratings: [
-        { user: "@smuch", stars: 5, text: "I find the Level is most useful at times. Especially buzzing in full color." },
+        { user: "@smuch", stars: 5, text: "“I find the Level is most useful at times.” (Post #8)" },
         { user: "@calm_inspector", stars: 1, text: "Saw green and magenta pixels. Immediately revoking Platinum status." }
       ]
     },
@@ -2001,8 +2003,8 @@
               playTone(784, 0.14, "square", 0.04, 0.18);
               sayQuip("IMPOSSIBLE! 3.0s AT 0.0°!", "NIEMOŻLIWE! 3,0s NA 0,0°!", 3.5);
               showToast(state.lang === "pl"
-                ? "🏆 3,0 SEKUNDY NA 0,0° BEZ RĄK NA SKORUPIE ŻÓŁWIA! Certyfikat Calm Tech płonie!"
-                : "🏆 3.0 SECONDS HANDS-FREE AT 0.0° ON A TURTLE SHELL! Calm Tech Certification revoked in awe!");
+                ? "🏆 3,0 SEKUNDY NA 0,0° BEZ RĄK NA SKORUPIE ŻÓŁWIA! Certyfikat Calm Review płonie!"
+                : "🏆 3.0 SECONDS HANDS-FREE AT 0.0° ON A TURTLE SHELL! Calm Review Certification revoked in awe!");
               // If Curious Turtle is enabled, celebrate for 0.4s then mischievously nudge it off!
               if (sim.curiousTurtle) {
                 sim.nextShiftAt = sim.time + 0.45;
@@ -2766,6 +2768,7 @@
     const t = T();
     document.documentElement.lang = state.lang;
     document.title = t.pageTitle;
+    $("parody-pill").textContent = t.parodyPill;
     $("nav-level-link").textContent = t.navLevel;
     $("nav-ring-link").textContent = t.navRing;
     $("lang-btn").textContent = t.langBtn;
@@ -4205,8 +4208,8 @@
   function openMokModal(app) {
     const pl = state.lang === "pl";
     let monoG = false;
-    openModal(pl ? "Synchronizacja kalendarza (Prawdziwa ikona Google „G”)" : "Calendar Sync (The Actual Google ‘G’ Icon)", `
-      <p>${pl ? "Aktualny stan:" : "Current state:"} <strong>${app.gIconDeleted
+    openModal(pl ? "Parodia: Synchronizacja kalendarza (Satyr. ikona „G”)" : "Parody Demo: Calendar Sync (Satirical ‘G’ Icon)", `
+      <p>${pl ? "Aktualny stan (demo parodii — bez powiązań z Google, nigdzie się nie loguje ani nie zbiera danych):" : "Current state (parody demo — not affiliated with Google, never collects credentials or connects anywhere):"} <strong>${app.gIconDeleted
         ? (pl ? "Ikona „G” usunięta commitem MOK-8729 (Ocena A!)" : "‘G’ icon deleted via commit MOK-8729 (Grade A!)")
         : (pl ? "Wyświetla prawdziwą 4-kolorową ikonę Google „G” na pasku statusu (wyłączone domyślnie, zero GMS)." : "Displaying the actual 4-color Google ‘G’ icon in your top bar (off by default, zero GMS).")}</strong></p>
       <div class="grant-box" id="mok-preview-box" style="text-align:center; padding:1.1rem;">
@@ -4414,7 +4417,7 @@
         <div><strong>${pl ? "Przeczytane przez autora:" : "Read by author:"}</strong> ${pl ? "Nie (0%)" : "No (0%)"}</div>
         <div><strong>${pl ? "Prowizja / opłaty:" : "Publishing fee / commission:"}</strong> 0% (${pl ? "nie ma pieniędzy; gdyby były, poszłyby na Poziomicę" : "there is no money; if there were, it would go to the Level"})</div>
       </div>
-      <h3>${pl ? "Opinie społeczności" : "Community Reviews"} (${raw.ratings.length})</h3>
+      <h3>${pl ? "Parodystyczne Opinie Sklepu (Satyryczne oceny — nie są prawdziwymi rekomendacjami)" : "Parody Store Reviews (Satirical Ratings — Not Real Endorsements)"} (${raw.ratings.length})</h3>
       <div id="reviews-list">${renderReviewsHtml()}</div>
       <h3 style="margin-top:1rem;">${pl ? "Dodaj nieprzeczytaną opinię" : "Post an Unread Review"}</h3>
       <select id="new-stars" class="form-field">

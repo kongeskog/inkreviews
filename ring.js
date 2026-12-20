@@ -7,6 +7,7 @@
   const i18n = {
     en: {
       pageTitle: "Avatar Ring Studio — InkReviews Store | ReviewOS R 2.0.0",
+      parodyPill: "UNOFFICIAL PARODY · NOT AFFILIATED WITH MUDITA OR GOOGLE",
       navStore: "← Store",
       navLevel: "🐢 Spirit Level",
       navRing: "◎ Avatar Ring",
@@ -50,6 +51,7 @@
     },
     pl: {
       pageTitle: "Studio Pierścienia Awatara — InkReviews Store | ReviewOS R 2.0.0",
+      parodyPill: "NIEOFICJALNA PARODIA · BEZ POWIĄZAŃ Z MUDITA ANI GOOGLE",
       navStore: "← Sklep",
       navLevel: "🐢 Poziomica",
       navRing: "◎ Ramka Awatara",
@@ -370,6 +372,7 @@
     const t = T();
     document.documentElement.lang = state.lang;
     document.title = t.pageTitle;
+    $("parody-pill").textContent = t.parodyPill;
     $("nav-store-link").textContent = t.navStore;
     $("nav-level-link").textContent = t.navLevel;
     $("nav-ring-link").textContent = t.navRing;
