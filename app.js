@@ -618,7 +618,7 @@
       name: "Traktat Spokoju i Recenzji — Podpisano (Post #44)",
       subtitle: "Seria Traktatowa Nr 1 · Kontrasygnowano 21 grudnia 2026 (na ten moment)",
       gradeLabel: "Podpisano",
-      desc: "Oficjalny 12-artykułowy traktat między Ministerstwem Spokoju (@wander) a InkReviews Store (@kongeskog). Wzajemne uznanie spokoju, wymiana jednego nieruszonego żółwia (Art. 6), zobowiązanie do życzliwości (Art. 8), wejście w życie 4 stycznia 2027 (Art. 10) — i zgodnie z Art. 11 nie da się go odinstalować.",
+      desc: "Oficjalny 12-artykułowy traktat między Ministerstwem Spokoju (@wander) a InkReviews Store (@kongeskog). Z dedykacją pomnika poziomicy Chelonia Primus IX na pamiątkę podpisania (Art. 4), wymianą jednego nieruszonego żółwia (Art. 6), zobowiązaniem do życzliwości (Art. 8) — nie da się go odinstalować (Art. 11).",
       tags: ["Podpisano (na ten moment)", "12 Artykułów", "Art. 8: Życzliwość", "Nieusuwalny (Art. 11)"]
     },
     "level-rgb": {
@@ -1097,7 +1097,7 @@
       price: "€0",
       url: "https://wanderthe.dev/ministry/treaty/",
       interactive: "post44",
-      desc: "Official 12-article diplomatic treaty between the Ministry of Calm (@wander) and InkReviews Store (@kongeskog). Mutual recognition of calm, exchange of one unmoved turtle (Art. 6), kindness pledge (Art. 8), entry into force 4 January 2027 once the turtle finishes reading (Art. 10), and per Art. 11: cannot be uninstalled.",
+      desc: "Official 12-article diplomatic treaty between the Ministry of Calm (@wander) and InkReviews Store (@kongeskog). Dedicated in remembrance: Chelonia Primus IX (Turtle Level Supreme) under Article 4, one unmoved shared turtle (Art. 6), kindness pledge (Art. 8), entry into force 4 January 2027 (Art. 10), and per Art. 11: cannot be uninstalled.",
       tags: ["Signed (At the Moment)", "12 Articles", "Art. 8: Kindness", "Unremovable (Art. 11)"],
       ratings: [
         { user: "@wander", stars: 5, text: "The Ministry has signed. The Store may sign by saying so here, slowly. (Post #44)" },
@@ -4274,12 +4274,13 @@
         <div>• <strong>${pl ? "Art. 7 (Synchronizacja kalendarza):" : "Art. 7 (Calendar Sync):"}</strong> ${pl ? "Odnotowane. Nie wspominamy o tym więcej." : "Noted. Neither Party shall mention it again."}</div>
         <div>• <strong>${pl ? "Art. 8 (Życzliwość):" : "Art. 8 (Kindness):"}</strong> ${pl ? "Nikt w wątku nie jest obiektem drwin — zakładamy, że wszyscy kupili ten telefon szukając spokoju." : "Neither Party shall make anyone in the thread the punchline; both assume everyone bought this phone wanting something calmer."}</div>
         <div>• <strong>${pl ? "Art. 9, 10 & 12 (Spory i Wspólny Zapis):" : "Art. 9, 10 & 12 (Disputes & Shared Record):"}</strong> ${pl ? "Spory rozstrzyga żółw (wynik: 0,0°); wspólne uznanie Śledztwa Żółwia." : "Disputes referred to the turtle (finding: 0.0°); shared recognition of the Turtle Inquiry."}</div>
+        <div>• <strong>${pl ? "Pomnik Pamiątkowy (Art. 4):" : "Commemorative Monument (Art. 4):"}</strong> ${pl ? "<strong>Chelonia Primus IX — Turtle Level Supreme</strong> (Web + APK Android) oficjalnie dedykowany na pamiątkę Traktatu Spokoju i Recenzji." : "<strong>Chelonia Primus IX — Turtle Level Supreme</strong> (Web + Android APK) formally dedicated in remembrance of the Treaty of Calm and Reviews."}</div>
       </div>
       <div class="card-actions">
         <button type="button" id="p44-stamp-btn" class="primary">${pl ? "🖋️ Przybij pieczęć ratyfikacyjną (Powoli)" : "🖋️ Stamp Diplomatic Seal (Slowly)"}</button>
         <button type="button" id="p44-turtle-btn">${pl ? "🐢 Zweryfikuj żółwia (Art. 6)" : "🐢 Verify Unmoved Turtle (Art. 6)"}</button>
         <a class="btn" href="${app.url}" rel="noreferrer" target="_blank">${pl ? "📜 Pełny tekst traktatu (wanderthe.dev)" : "📜 Full Treaty Text (wanderthe.dev)"}</a>
-        <a class="btn" href="https://turtle-level-supreme.vercel.app/" rel="noreferrer" target="_blank">${pl ? "⚡ Kalibrator Art. 4 (Chelonia Primus)" : "⚡ Art. 4 Calibrator (Chelonia Primus)"}</a>
+        <a class="btn" href="https://turtle-level-supreme.vercel.app/" rel="noreferrer" target="_blank">${pl ? "⚡ Pomnik Traktatu: Chelonia Primus IX" : "⚡ Treaty Monument: Chelonia Primus IX"}</a>
       </div>
     `, () => {
       $("p44-stamp-btn").onclick = () => {
