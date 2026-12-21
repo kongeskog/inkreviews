@@ -21,14 +21,14 @@
       crestRight: "Countersigned 21 December 2026",
       heading: "Treaty of Calm and Reviews",
       sub: "between the Ministry of Calm (@wander) and the InkReviews Store (@kongeskog)",
-      statusHtml: "<strong>Status:</strong> Signed by both Parties. Signed by the <a href=\"https://wanderthe.dev/ministry/treaty/\" rel=\"noreferrer\" target=\"_blank\">Ministry of Calm</a> on 20 December 2026; countersigned by the <strong>InkReviews Store</strong> on 21 December 2026, slowly, at the moment (<a href=\"https://github.com/wanderwildwood/wanderwildwood.github.io/pull/1\" rel=\"noreferrer\" target=\"_blank\">PR #1</a>). Enters into force on <strong>4 January 2027</strong> once the turtle finishes reading (Article 10).",
+      statusHtml: "<strong>Status:</strong> Signed by both Parties. Signed by the <a href=\"https://wanderthe.dev/ministry/treaty/\" rel=\"noreferrer\" target=\"_blank\">Ministry of Calm</a> on 20 December 2026 (<a href=\"https://forum.mudita.com/t/16884/44\" rel=\"noreferrer\" target=\"_blank\">#44</a>); countersigned by the <strong>InkReviews Store</strong> on 21 December 2026, slowly, at the moment (<a href=\"https://forum.mudita.com/t/16884/63\" rel=\"noreferrer\" target=\"_blank\">Post #63</a> · <a href=\"https://github.com/wanderwildwood/wanderwildwood.github.io/pull/1\" rel=\"noreferrer\" target=\"_blank\">PR #1</a>). Enters into force on <strong>4 January 2027</strong> once the turtle finishes reading (Article 10).",
       sigsH: "Signatures & Seals",
       p1Name: "The Ministry of Calm",
       p1Date: "Signed 20 December 2026 (@wander · Post #44)",
       p1Note: "Original diplomatic text archived at <a href=\"https://wanderthe.dev/ministry/treaty/\" rel=\"noreferrer\" target=\"_blank\">wanderthe.dev/ministry/treaty/</a>.",
       p2Name: "The InkReviews Store",
-      p2Date: "Countersigned 21 December 2026 (@kongeskog)",
-      p2Note: "Sealed slowly on ReviewOS R 2.0.0 · <a href=\"https://github.com/wanderwildwood/wanderwildwood.github.io/pull/1\" rel=\"noreferrer\" target=\"_blank\">Submitted via PR #1</a> · Shared turtle displacement: <code>0.00 cm</code>.",
+      p2Date: "Countersigned 21 December 2026 (@kongeskog · Post #63)",
+      p2Note: "Sealed slowly on ReviewOS R 2.0.0 · <a href=\"https://forum.mudita.com/t/16884/63\" rel=\"noreferrer\" target=\"_blank\">Countersigned in Post #63</a> · <a href=\"https://github.com/wanderwildwood/wanderwildwood.github.io/pull/1\" rel=\"noreferrer\" target=\"_blank\">PR #1</a> · Shared turtle displacement: <code>0.00 cm</code>.",
       stampMain: "SIGNED",
       stampSub: "AT THE MOMENT",
       restampBtn: "🖋️ Stamp Ink Seal Again (Slowly)",
@@ -38,6 +38,7 @@
       hiddenMsg: "Treaty Series No. 1 is currently hidden (Article 3). Neither Party takes it personally.",
       uninstallBtn: "Uninstall Treaty (Art. 11)",
       linkMinistry: "🏛️ Original Ministry Text",
+      linkPost63: "💬 Forum Countersignature (#63)",
       linkPr1: "PR #1 on GitHub",
       figCap: "Figure 1. Ratification progress. Four steps complete; waiting only for the turtle to finish reading on 4 January 2027.",
       monumentH: "🏛️ Dedicated in Remembrance — Article 4 Commemorative Monument",
@@ -88,14 +89,14 @@
       crestRight: "Kontrasygnowano 21 grudnia 2026",
       heading: "Traktat Spokoju i Recenzji",
       sub: "pomiędzy Ministerstwem Spokoju (@wander) a InkReviews Store (@kongeskog)",
-      statusHtml: "<strong>Status:</strong> Podpisany przez obie Strony. Podpisany przez <a href=\"https://wanderthe.dev/ministry/treaty/\" rel=\"noreferrer\" target=\"_blank\">Ministerstwo Spokoju</a> 20 grudnia 2026; kontrasygnowany przez <strong>InkReviews Store</strong> 21 grudnia 2026, powoli, na ten moment (<a href=\"https://github.com/wanderwildwood/wanderwildwood.github.io/pull/1\" rel=\"noreferrer\" target=\"_blank\">PR #1</a>). Wejście w życie: <strong>4 stycznia 2027</strong>, gdy żółw skończy czytać (Artykuł 10).",
+      statusHtml: "<strong>Status:</strong> Podpisany przez obie Strony. Podpisany przez <a href=\"https://wanderthe.dev/ministry/treaty/\" rel=\"noreferrer\" target=\"_blank\">Ministerstwo Spokoju</a> 20 grudnia 2026 (<a href=\"https://forum.mudita.com/t/16884/44\" rel=\"noreferrer\" target=\"_blank\">#44</a>); kontrasygnowany przez <strong>InkReviews Store</strong> 21 grudnia 2026, powoli, na ten moment (<a href=\"https://forum.mudita.com/t/16884/63\" rel=\"noreferrer\" target=\"_blank\">Post #63</a> · <a href=\"https://github.com/wanderwildwood/wanderwildwood.github.io/pull/1\" rel=\"noreferrer\" target=\"_blank\">PR #1</a>). Wejście w życie: <strong>4 stycznia 2027</strong>, gdy żółw skończy czytać (Artykuł 10).",
       sigsH: "Podpisy i Pieczęcie",
       p1Name: "Ministerstwo Spokoju",
       p1Date: "Podpisano 20 grudnia 2026 (@wander · Post #44)",
       p1Note: "Oryginalny tekst dyplomatyczny: <a href=\"https://wanderthe.dev/ministry/treaty/\" rel=\"noreferrer\" target=\"_blank\">wanderthe.dev/ministry/treaty/</a>.",
       p2Name: "InkReviews Store",
-      p2Date: "Kontrasygnowano 21 grudnia 2026 (@kongeskog)",
-      p2Note: "Opieczętowane powoli w ReviewOS R 2.0.0 · <a href=\"https://github.com/wanderwildwood/wanderwildwood.github.io/pull/1\" rel=\"noreferrer\" target=\"_blank\">Przekazano w PR #1</a> · Przemieszczenie żółwia: <code>0,00 cm</code>.",
+      p2Date: "Kontrasygnowano 21 grudnia 2026 (@kongeskog · Post #63)",
+      p2Note: "Opieczętowane powoli w ReviewOS R 2.0.0 · <a href=\"https://forum.mudita.com/t/16884/63\" rel=\"noreferrer\" target=\"_blank\">Kontrasygnata w Poście #63</a> · <a href=\"https://github.com/wanderwildwood/wanderwildwood.github.io/pull/1\" rel=\"noreferrer\" target=\"_blank\">PR #1</a> · Przemieszczenie żółwia: <code>0,00 cm</code>.",
       stampMain: "PODPISANO",
       stampSub: "NA TEN MOMENT",
       restampBtn: "🖋️ Przybij pieczęć ponownie (Powoli)",
@@ -105,6 +106,7 @@
       hiddenMsg: "Seria Traktatowa Nr 1 jest obecnie ukryta (Artykuł 3). Żadna ze Stron nie bierze tego do siebie.",
       uninstallBtn: "Odinstaluj Traktat (Art. 11)",
       linkMinistry: "🏛️ Oryginał w Ministerstwie",
+      linkPost63: "💬 Kontrasygnata na Forum (#63)",
       linkPr1: "PR #1 na GitHubie",
       figCap: "Rysunek 1. Postęp ratyfikacji. Cztery etapy zakończone; czekamy już tylko, aż żółw skończy czytać 4 stycznia 2027.",
       monumentH: "🏛️ Dedykowane na Pamiątkę — Pomnik Pamiątkowy Artykułu 4",
@@ -204,6 +206,7 @@
     $("hidden-msg").textContent = t.hiddenMsg;
     $("uninstall-treaty-btn").textContent = t.uninstallBtn;
     $("link-ministry-treaty").textContent = t.linkMinistry;
+    $("link-post63").textContent = t.linkPost63;
     $("link-pr1").textContent = t.linkPr1;
     $("fig-caption").textContent = t.figCap;
     $("monument-heading").textContent = t.monumentH;

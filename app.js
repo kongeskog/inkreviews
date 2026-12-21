@@ -4283,6 +4283,7 @@
         <a class="btn primary" href="/treaty">${pl ? "📜 Otwórz Stronę Traktatu (/treaty)" : "📜 Open Treaty Page (/treaty)"}</a>
         <button type="button" id="p44-stamp-btn">${pl ? "🖋️ Przybij pieczęć (Powoli)" : "🖋️ Stamp Seal (Slowly)"}</button>
         <button type="button" id="p44-turtle-btn">${pl ? "🐢 Zweryfikuj żółwia (Art. 6)" : "🐢 Verify Unmoved Turtle (Art. 6)"}</button>
+        <a class="btn" href="https://forum.mudita.com/t/16884/63" rel="noreferrer" target="_blank">${pl ? "💬 Kontrasygnata na Forum (#63)" : "💬 Forum Countersignature (#63)"}</a>
         <a class="btn" href="${app.url}" rel="noreferrer" target="_blank">${pl ? "🏛️ Tekst Ministerstwa (wanderthe.dev)" : "🏛️ Ministry Text (wanderthe.dev)"}</a>
         <a class="btn" href="https://turtle-level-supreme.vercel.app/" rel="noreferrer" target="_blank">${pl ? "⚡ Pomnik Traktatu: Chelonia Primus IX" : "⚡ Treaty Monument: Chelonia Primus IX"}</a>
       </div>
