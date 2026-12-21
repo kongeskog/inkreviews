@@ -91,7 +91,12 @@
       {
         time: "8:42",
         title: "Chapter 17: Order of the Cursory Glance & The Ministry of Calm (Posts #35–37)",
-        text: "Diplomatic dispatch. At post thirty five, user c-boogie achieved simultaneous one hundred percent calm and total non-calm by reading none of it and giving only cursory glances to content farthest from the source material. At post thirty six, user G-P-1 vowed to install Level for holiday D-I-Y. At post thirty seven, user wander launched the official Ministry of Calm, Department of the Turtle Spirit Level, awarding c-boogie the Order of the Cursory Glance, First Class, with an unread calm permit waiting at the counter. The nation is level. Or it will be. End of transmission. Beep boop."
+        text: "Diplomatic dispatch. At post thirty five, user c-boogie achieved simultaneous one hundred percent calm and total non-calm by reading none of it and giving only cursory glances to content farthest from the source material. At post thirty six, user G-P-1 vowed to install Level for holiday D-I-Y. At post thirty seven, user wander launched the official Ministry of Calm, Department of the Turtle Spirit Level, awarding c-boogie the Order of the Cursory Glance, First Class, with an unread calm permit waiting at the counter. The nation is level. Or it will be. Beep."
+      },
+      {
+        time: "9:16",
+        title: "Chapter 18: The Treaty of Calm and Reviews — Countersigned (Post #44)",
+        text: "Historic diplomatic ratification. At post forty four, user wander presented the twelve-article Treaty of Calm and Reviews from the Ministry of Calm. The InkReviews Store hereby countersigns all twelve articles, slowly, at the moment. Article six is strictly observed: the one shared turtle has been exchanged and has not been moved. Article seven is observed by not mentioning the optional calendar sync icon ever again. Article eight is affirmed with warmth: nobody in the thread is the punchline, and everyone bought this phone wanting something calmer. Entry into force occurs on four January twenty twenty seven, once the turtle finishes reading one exhibit per day. Per article eleven, this treaty cannot be uninstalled. End of transmission. Beep boop."
       }
     ],
     pl: [
@@ -178,7 +183,12 @@
       {
         time: "8:42",
         title: "Rozdział 17: Order Pobieznego Spojrzenia i Ministerstwo Spokoju (Posty #35–37)",
-        text: "Komunikat dyplomatyczny. W poście trzydziestym piątym użytkownik c-boogie przyznał, że nie przeczytał niczego i rzucał jedynie pobieżne spojrzenia na treści najbardziej oddalone od źródła. W poście trzydziestym szóstym G-P-1 zapowiedział instalację Poziomicy na świąteczne majsterkowanie. W poście trzydziestym siódmym użytkownik wander uruchomił oficjalne Ministerstwo Spokoju, Departament Żółwiej Poziomicy, przyznając c-boogie Order Pobieżnego Spojrzenia pierwszej klasy oraz nieprzeczytane pozwolenie na spokój przy okienku. Koniec transmisji. Pip bip."
+        text: "Komunikat dyplomatyczny. W poście trzydziestym piątym użytkownik c-boogie przyznał, że nie przeczytał niczego i rzucał jedynie pobieżne spojrzenia na treści najbardziej oddalone od źródła. W poście trzydziestym szóstym G-P-1 zapowiedział instalację Poziomicy na świąteczne majsterkowanie. W poście trzydziestym siódmym użytkownik wander uruchomił oficjalne Ministerstwo Spokoju, Departament Żółwiej Poziomicy, przyznając c-boogie Order Pobieżnego Spojrzenia pierwszej klasy oraz nieprzeczytane pozwolenie na spokój przy okienku. Pip."
+      },
+      {
+        time: "9:16",
+        title: "Rozdział 18: Traktat Spokoju i Recenzji — Podpisano (Post #44)",
+        text: "Historyczna ratyfikacja dyplomatyczna. W poście czterdziestym czwartym użytkownik wander przedstawił dwunastoartykułowy Traktat Spokoju i Recenzji od Ministerstwa Spokoju. InkReviews Store niniejszym składa podpis pod wszystkimi dwunastoma artykułami, powoli, na ten moment. Artykuł szósty jest przestrzegany: wymieniono jednego wspólnego żółwia i nikt go nie ruszył. Artykuł ósmy zostaje potwierdzony z życzliwością: nikt w wątku nie jest obiektem drwin, a każdy kupił ten telefon szukając spokoju. Traktat wejdzie w życie czwartego stycznia dwa tysiące dwudziestego siódmego roku, gdy żółw skończy czytać po jednym załączniku dziennie. Zgodnie z artykułem jedenastym, tego traktatu nie można odinstalować. Koniec transmisji. Pip bip."
       }
     ]
   };
@@ -238,7 +248,7 @@
       heroTurtleBtn: "+1 Turtle",
       heroCertBtn: "Demand CRI Reassessment",
       audioHeading: "Listen to InkReviews Store (Robotic Audio Edition)",
-      audioMeta: "Maximum-monotone robot TTS · 17 chapters · Level mentions: 21 (vs. 0 in Depth 1)",
+      audioMeta: "Maximum-monotone robot TTS · 18 chapters · Level mentions: 23 (vs. 0 in Depth 1)",
       audioPlay: "Play Robotic Readout",
       audioPause: "Pause Robot",
       audioResume: "Resume Robot",
@@ -385,7 +395,7 @@
       heroTurtleBtn: "+1 Żółw",
       heroCertBtn: "Żądaj ponownej oceny CRI",
       audioHeading: "Posłuchaj InkReviews Store (Robotyczna wersja audio)",
-      audioMeta: "Maksymalnie monotonny syntezator robota · 17 rozdziałów · Wzmianki o Poziomicy: 21 (vs 0 w Głębokości 1)",
+      audioMeta: "Maksymalnie monotonny syntezator robota · 18 rozdziałów · Wzmianki o Poziomicy: 23 (vs 0 w Głębokości 1)",
       audioPlay: "Uruchom robotyczny odczyt",
       audioPause: "Wstrzymaj robota",
       audioResume: "Wznów robota",
@@ -604,6 +614,13 @@
       desc: "„Naród jest w poziomie. Albo wkrótce będzie.” — @wander otwiera rządowy portal Ministerstwa Spokoju z krajowym indeksem poziomu, nieprzeczytanymi pozwoleniami na spokój przy okienku oraz hymnem państwowym.",
       tags: ["wanderthe.dev/ministry", "Pozwolenie na spokój", "Agencja partnerska", "Post #37"]
     },
+    "wander-treaty-44": {
+      name: "Traktat Spokoju i Recenzji — Podpisano (Post #44)",
+      subtitle: "Seria Traktatowa Nr 1 · Kontrasygnowano 21 grudnia 2026 (na ten moment)",
+      gradeLabel: "Podpisano",
+      desc: "Oficjalny 12-artykułowy traktat między Ministerstwem Spokoju (@wander) a InkReviews Store (@kongeskog). Wzajemne uznanie spokoju, wymiana jednego nieruszonego żółwia (Art. 6), zobowiązanie do życzliwości (Art. 8), wejście w życie 4 stycznia 2027 (Art. 10) — i zgodnie z Art. 11 nie da się go odinstalować.",
+      tags: ["Podpisano (na ten moment)", "12 Artykułów", "Art. 8: Życzliwość", "Nieusuwalny (Art. 11)"]
+    },
     "level-rgb": {
       name: "Poziomica: Edycja Kolor i Wibracja",
       subtitle: "Nielegalne RGB + wibracja przy 0,0°",
@@ -622,8 +639,8 @@
       name: "Robotyczna Edycja Audio",
       subtitle: "Monotonny lektor robota + syntezator Pip-Bip",
       gradeLabel: "Spokój",
-      desc: "Siedemnaście rozdziałów z maksymalnie płaskim, beznamiętnym robotycznym odczytem po angielsku i polsku, z sygnałem rozdziału i trybem czystego Pip-Bip.",
-      tags: ["Prawdziwy TTS robota", "17 rozdziałów", "PL i EN", "Działa offline"]
+      desc: "Osiemnaście rozdziałów z maksymalnie płaskim, beznamiętnym robotycznym odczytem po angielsku i polsku, z sygnałem rozdziału i trybem czystego Pip-Bip.",
+      tags: ["Prawdziwy TTS robota", "18 rozdziałów", "PL i EN", "Działa offline"]
     },
     "google-g-icon": {
       name: "Synchronizacja kalendarza (Sama ikona „G”)",
@@ -1064,6 +1081,30 @@
       ]
     },
     {
+      id: "wander-treaty-44",
+      depth: 19,
+      glyph: "📜",
+      name: "Treaty of Calm and Reviews — Signed (Post #44)",
+      subtitle: "Treaty Series No. 1 · Countersigned 21 Dec 2026 (At the Moment)",
+      category: "Meta-Reviews",
+      grade: "A",
+      gradeLabel: "Ratified",
+      words: 1200,
+      turtles: true,
+      offline: true,
+      installed: true,
+      system: false,
+      price: "€0",
+      url: "https://wanderthe.dev/ministry/treaty/",
+      interactive: "post44",
+      desc: "Official 12-article diplomatic treaty between the Ministry of Calm (@wander) and InkReviews Store (@kongeskog). Mutual recognition of calm, exchange of one unmoved turtle (Art. 6), kindness pledge (Art. 8), entry into force 4 January 2027 once the turtle finishes reading (Art. 10), and per Art. 11: cannot be uninstalled.",
+      tags: ["Signed (At the Moment)", "12 Articles", "Art. 8: Kindness", "Unremovable (Art. 11)"],
+      ratings: [
+        { user: "@wander", stars: 5, text: "The Ministry has signed. The Store may sign by saying so here, slowly. (Post #44)" },
+        { user: "@kongeskog", stars: 5, text: "Countersigned slowly, at the moment. The shared turtle has not been moved. 0.0°." }
+      ]
+    },
+    {
       id: "level-rgb",
       depth: 19,
       glyph: "0°",
@@ -1126,8 +1167,8 @@
       system: false,
       price: "€0",
       interactive: "audio",
-      desc: "Seventeen deadpan chapters read aloud by an aggressively robotic monotone synthesizer (English & Polish) with retro transmission beeps and a Pure Beep-Boop mode.",
-      tags: ["Real Robotic TTS", "17 Chapters", "EN & PL", "Offline Ready"],
+      desc: "Eighteen deadpan chapters read aloud by an aggressively robotic monotone synthesizer (English & Polish) with retro transmission beeps and a Pure Beep-Boop mode.",
+      tags: ["Real Robotic TTS", "18 Chapters", "EN & PL", "Offline Ready"],
       ratings: [
         { user: "@monotone_fan", stars: 5, text: "Sounds like a 1994 fax machine reading a Polish EU grant tender. 10/10." }
       ]
@@ -1178,7 +1219,7 @@
     turtles: 3,
     tskCount: 3,
     certScore: 99.86,
-    nextDepth: 19,
+    nextDepth: 20,
     snowOn: false,
     avatarRingApplied: false,
     ringRollCall: ["@wander (Post #26)", "@kongeskog 🫡 (Post #27)"],
@@ -3168,6 +3209,12 @@
   function uninstallApp(id) {
     const app = state.apps.find((a) => a.id === id);
     if (!app || app.system) return;
+    if (app.id === "wander-treaty-44") {
+      showToast(state.lang === "pl"
+        ? "Artykuł 11: Traktatu Spokoju i Recenzji nie można odinstalować! (Zgodnie z Art. 3 możesz go ukryć — nie obrazimy się.)"
+        : "Article 11: The Treaty of Calm and Reviews cannot be uninstalled! (Per Article 3, you may hide it and we shall not take it personally.)");
+      return;
+    }
     app.installed = false;
     addGhosting(3);
     updateMetrics();
@@ -3210,6 +3257,7 @@
     if (raw.interactive === "post33") return openPost33Modal(raw);
     if (raw.interactive === "post35") return openPost35Modal(raw);
     if (raw.interactive === "post37") return openPost37Modal(raw);
+    if (raw.interactive === "post44") return openPost44Modal(raw);
 
     openModal(app.name, `
       <p class="app-meta">${pl ? "Głębokość" : "Depth"} ${raw.depth} · ${raw.words.toLocaleString()} ${pl ? "słów" : "words"} · ${pl ? "Ocena" : "Review Score"} ${raw.grade}</p>
@@ -4201,6 +4249,52 @@
         showToast(pl
           ? `📜 Pozwolenie ${nextNo} odebrane przy okienku (nadal nieprzeczytane)! 🐢`
           : `📜 Calm Permit ${nextNo} collected at the counter (still unread)! 🐢`);
+      };
+    });
+  }
+
+  function openPost44Modal(app) {
+    const pl = state.lang === "pl";
+    let stamps = 1;
+    openModal(pl ? "Traktat Spokoju i Recenzji — Seria Nr 1 (Podpisano)" : "Treaty of Calm and Reviews — Series No. 1 (Countersigned)", `
+      <div class="grant-box" style="border-color:#164d19; background:linear-gradient(135deg,#132c16,#1b4220); color:#ffe66d;">
+        <div style="font-family:ui-monospace,monospace; font-weight:800; letter-spacing:0.06em;">📜 ${pl ? "SERIA TRAKTATOWA NR 1 · RATYFIKACJA DYPLOMATYCZNA" : "TREATY SERIES NO. 1 · DIPLOMATIC COUNTERSIGNATURE"}</div>
+        <div style="color:#ffffff; margin-top:0.35rem; font-size:0.9rem;">${pl
+          ? "<strong>Strona I:</strong> Ministerstwo Spokoju (@wander) — <em>PODPISANO 20 grudnia 2026 (na ten moment)</em><br><strong>Strona II:</strong> InkReviews Store (@kongeskog) — <em>KONTRASYGNOWANO 21 grudnia 2026 (powoli, na ten moment)</em>"
+          : "<strong>Party I:</strong> The Ministry of Calm (@wander) — <em>SIGNED 20 December 2026 (at the moment)</em><br><strong>Party II:</strong> The InkReviews Store (@kongeskog) — <em>COUNTERSIGNED 21 December 2026 (slowly, at the moment)</em>"}</div>
+        <div style="font-family:ui-monospace,monospace; font-size:0.78rem; margin-top:0.45rem; color:#c8f7c5;" id="p44-seal-status">${pl
+          ? "PIECZĘĆ SKLEPU: PRZYBITA (#1) · WEJŚCIE W ŻYCIE: 4 STYCZNIA 2027 (GDY ŻÓŁW SKOŃCZY CZYTAĆ)"
+          : "STORE SEAL: AFFIXED (#1) · ENTRY INTO FORCE: 4 JANUARY 2027 (WHEN THE TURTLE FINISHES READING)"}</div>
+      </div>
+      <div class="grant-box" style="font-size:0.86rem;">
+        <div>• <strong>${pl ? "Art. 1–2 (Wzajemne uznanie):" : "Art. 1–2 (Mutual Recognition):"}</strong> ${pl ? "Obie strony uznają się za spokojne (na ten moment) oraz uznają archiwum Sklepu i czasopismo recenzowane przez żółwia." : "Both Parties recognise each other as calm (at the moment), recognising the Store archive and the turtle peer-reviewed Journal."}</div>
+        <div>• <strong>${pl ? "Art. 3 & 11 (Odinstalowanie):" : "Art. 3 & 11 (Uninstallation):"}</strong> ${pl ? "Traktatu nie można odinstalować; każda ze stron może zostać ukryta bez urazy." : "This Treaty cannot be uninstalled; either Party may be hidden and shall not take it personally."}</div>
+        <div>• <strong>${pl ? "Art. 4–5 (Poziomica i Pierścienie):" : "Art. 4–5 (The Level & Rings):"}</strong> ${pl ? "Skorupa żółwia jako wspólny standard 0,0°; pierścienie awatara ważne na obu terytoriach." : "The turtle shell as common 0.0° standard; avatar rings valid across both territories over any face."}</div>
+        <div>• <strong>${pl ? "Art. 6 (Wymiana żółwi):" : "Art. 6 (Exchange of Turtles):"}</strong> ${pl ? "Wymieniono jednego wspólnego żółwia — nadal pozostaje dokładnie w tym samym miejscu (przemieszczenie: 0,00 cm)." : "One shared turtle exchanged — remains completely unmoved (displacement: 0.00 cm)."}</div>
+        <div>• <strong>${pl ? "Art. 7 (Synchronizacja kalendarza):" : "Art. 7 (Calendar Sync):"}</strong> ${pl ? "Odnotowane. Nie wspominamy o tym więcej." : "Noted. Neither Party shall mention it again."}</div>
+        <div>• <strong>${pl ? "Art. 8 (Życzliwość):" : "Art. 8 (Kindness):"}</strong> ${pl ? "Nikt w wątku nie jest obiektem drwin — zakładamy, że wszyscy kupili ten telefon szukając spokoju." : "Neither Party shall make anyone in the thread the punchline; both assume everyone bought this phone wanting something calmer."}</div>
+        <div>• <strong>${pl ? "Art. 9, 10 & 12 (Spory i Wspólny Zapis):" : "Art. 9, 10 & 12 (Disputes & Shared Record):"}</strong> ${pl ? "Spory rozstrzyga żółw (wynik: 0,0°); wspólne uznanie Śledztwa Żółwia." : "Disputes referred to the turtle (finding: 0.0°); shared recognition of the Turtle Inquiry."}</div>
+      </div>
+      <div class="card-actions">
+        <button type="button" id="p44-stamp-btn" class="primary">${pl ? "🖋️ Przybij pieczęć ratyfikacyjną (Powoli)" : "🖋️ Stamp Diplomatic Seal (Slowly)"}</button>
+        <button type="button" id="p44-turtle-btn">${pl ? "🐢 Zweryfikuj żółwia (Art. 6)" : "🐢 Verify Unmoved Turtle (Art. 6)"}</button>
+        <a class="btn" href="${app.url}" rel="noreferrer" target="_blank">${pl ? "📜 Pełny tekst traktatu (wanderthe.dev)" : "📜 Full Treaty Text (wanderthe.dev)"}</a>
+        <a class="btn" href="https://turtle-level-supreme.vercel.app/" rel="noreferrer" target="_blank">${pl ? "⚡ Kalibrator Art. 4 (Chelonia Primus)" : "⚡ Art. 4 Calibrator (Chelonia Primus)"}</a>
+      </div>
+    `, () => {
+      $("p44-stamp-btn").onclick = () => {
+        stamps += 1;
+        $("p44-seal-status").textContent = pl
+          ? `PIECZĘĆ SKLEPU: PRZYBITA (#${stamps}) · PODPISANO POWOLI NA TEN MOMENT · 0,0°`
+          : `STORE SEAL: AFFIXED (#${stamps}) · COUNTERSIGNED SLOWLY AT THE MOMENT · 0.0°`;
+        showToast(pl
+          ? `🖋️ Traktat Spokoju i Recenzji kontrasygnowany pieczęcią #${stamps}! Wejście w życie: 4 stycznia 2027.`
+          : `🖋️ Treaty of Calm and Reviews stamped (#${stamps})! Enters into force 4 January 2027.`);
+      };
+      $("p44-turtle-btn").onclick = () => {
+        showToast(pl
+          ? "🐢 Kontrola Art. 6: Wspólny żółw pozostaje całkowicie nieruchomy (0,00 cm · 0,0°)."
+          : "🐢 Article 6 Audit: The one shared turtle remains completely unmoved (0.00 cm · 0.0°).");
       };
     });
   }
