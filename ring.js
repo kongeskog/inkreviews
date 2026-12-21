@@ -11,6 +11,7 @@
       navStore: "← Store",
       navLevel: "🐢 Spirit Level",
       navRing: "◎ Avatar Ring",
+      navTreaty: "📜 Treaty",
       langBtn: "PL · Polski",
       dark: "Dark Mode",
       light: "Light Mode",
@@ -55,6 +56,7 @@
       navStore: "← Sklep",
       navLevel: "🐢 Poziomica",
       navRing: "◎ Ramka Awatara",
+      navTreaty: "📜 Traktat",
       langBtn: "EN · English",
       dark: "Tryb ciemny",
       light: "Tryb jasny",
@@ -376,6 +378,7 @@
     $("nav-store-link").textContent = t.navStore;
     $("nav-level-link").textContent = t.navLevel;
     $("nav-ring-link").textContent = t.navRing;
+    $("nav-treaty-link").textContent = t.navTreaty;
     $("lang-btn").textContent = t.langBtn;
     $("theme-btn").textContent = state.dark ? t.light : t.dark;
     $("force-refresh-btn").textContent = t.forceRefresh;

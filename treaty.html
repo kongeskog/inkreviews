@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Treaty of Calm and Reviews (Treaty Series No. 1) — Countersigned by the InkReviews Store on 21 December 2026, slowly, at the moment, with Chelonia Primus IX dedicated in remembrance under Article 4.">
+  <meta property="og:title" content="Treaty of Calm and Reviews (Signed) — InkReviews Store">
+  <meta property="og:description" content="Treaty Series No. 1 between the Ministry of Calm and the InkReviews Store. Signed by both Parties; cannot be uninstalled.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://inkreviews.vercel.app/treaty">
+  <title>Treaty of Calm and Reviews — InkReviews Store | ReviewOS R 2.0.0</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <style>
+    .nav-active {
+      background: var(--ink) !important;
+      color: var(--paper) !important;
+    }
+    .treaty-card {
+      border: 2px solid var(--line);
+      background: var(--paper);
+      padding: clamp(1rem, 3vw, 1.75rem);
+      margin-top: 1.1rem;
+    }
+    .treaty-crest {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.4rem 1rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border-bottom: 1.5px solid var(--line);
+      padding-bottom: 0.55rem;
+      margin-bottom: 0.9rem;
+    }
+    .treaty-h1 {
+      margin: 0.15rem 0 0.25rem;
+      font-size: clamp(1.5rem, 4vw, 2.1rem);
+      letter-spacing: -0.02em;
+    }
+    .treaty-sub {
+      margin: 0 0 1rem;
+      color: var(--muted);
+      font-style: italic;
+    }
+    .treaty-status-box {
+      border: 2px solid var(--line);
+      background: var(--tint);
+      padding: 0.85rem 1rem;
+      margin: 0.9rem 0 1.25rem;
+      font-size: 0.95rem;
+    }
+    .treaty-fig {
+      border: 1.5px solid var(--line);
+      background: var(--paper);
+      padding: 0.85rem 0.75rem 0.6rem;
+      margin: 1rem 0 1.25rem;
+    }
+    .treaty-fig svg {
+      display: block;
+      width: 100%;
+      max-width: 38rem;
+      margin: 0 auto;
+      height: auto;
+      color: var(--ink);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    .treaty-fig figcaption {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 0.45rem;
+    }
+    .sigs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+      gap: 1.4rem;
+      margin: 1.2rem 0 1.35rem;
+    }
+    .sig-col {
+      border-top: 3px solid var(--line);
+      padding-top: 0.75rem;
+    }
+    .sig-party {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 1.25rem;
+      font-weight: 800;
+      margin: 0 0 0.35rem;
+    }
+    .sig-meta {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .treaty-stamp {
+      display: inline-block;
+      transform: rotate(-6deg);
+      border: 4px solid #b3261e;
+      color: #b3261e;
+      padding: 5px 14px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 1.15rem;
+      font-weight: 900;
+      line-height: 1.1;
+      letter-spacing: 0.06em;
+      text-align: center;
+      margin: 0.95rem 0 0.55rem;
+      transition: transform 0.16s ease;
+    }
+    body.dark .treaty-stamp {
+      border-color: #ff6b63;
+      color: #ff6b63;
+    }
+    .treaty-stamp.thump {
+      transform: rotate(-6deg) scale(1.12);
+    }
+    .treaty-stamp small {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      margin-top: 2px;
+    }
+    .monument-plaque {
+      border: 2px solid var(--line);
+      background: var(--tint);
+      padding: 1rem 1.15rem;
+      margin: 1.2rem 0;
+    }
+    .monument-plaque h2 {
+      margin: 0 0 0.35rem;
+      font-size: 1.05rem;
+    }
+    .articles-list {
+      list-style: none;
+      padding: 0;
+      margin: 0.75rem 0 1.2rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+      gap: 0.7rem;
+    }
+    .articles-list li {
+      border: 1.5px solid var(--soft-line);
+      padding: 0.7rem 0.8rem;
+      background: var(--paper);
+      font-size: 0.88rem;
+    }
+    .articles-list strong {
+      display: block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.78rem;
+      margin-bottom: 0.25rem;
+      letter-spacing: 0.03em;
+    }
+    .treaty-hidden-banner {
+      display: none;
+      border: 2px dashed var(--line);
+      background: var(--tint);
+      padding: 1.4rem;
+      margin-top: 1.1rem;
+      text-align: center;
+    }
+    .treaty-hidden-banner.visible {
+      display: block;
+    }
+    .standwith-line {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-align: center;
+      margin: 1.35rem 0 0.2rem;
+    }
+  </style>
+</head>
+<body>
+<div class="eink-canvas">
+  <div class="shell">
+
+    <!-- Hardware / OS Top Bar -->
+    <div class="os-strip" role="region" aria-label="Device status bar">
+      <div class="os-strip-group">
+        <span id="os-signal">4G · ZERO GMS</span>
+        <span id="os-battery">BAT 94% (6 DAYS LEFT)</span>
+        <span id="ghost-status">GHOSTING: 0%</span>
+      </div>
+      <div class="os-strip-group">
+        <button type="button" id="force-refresh-btn" title="Simulate E-Ink full screen refresh">Force Refresh</button>
+      </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="topbar">
+      <div class="brand-wrap">
+        <a class="brand" href="/">InkReviews Store</a>
+        <span class="version-pill">ReviewOS R 2.0.0</span>
+        <span class="version-pill" id="treaty-badge-pill">TREATY NO. 1 · SIGNED</span>
+        <span class="parody-note" id="parody-pill">Unofficial parody · not affiliated with Mudita or Google</span>
+      </div>
+      <div class="top-actions">
+        <a class="btn" id="nav-store-link" href="/">← Store</a>
+        <a class="btn" id="nav-level-link" href="/level">🐢 Spirit Level</a>
+        <a class="btn" id="nav-ring-link" href="/ring">◎ Avatar Ring</a>
+        <a class="btn nav-active" id="nav-treaty-link" href="/treaty" aria-current="page">📜 Treaty</a>
+        <button type="button" id="lang-btn" title="Translate page between English and Polish">PL · Polski</button>
+        <button type="button" id="theme-btn">Dark Mode</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hidden State (Article 3: may be hidden, and neither Party shall take it personally) -->
+      <section class="treaty-hidden-banner" id="treaty-hidden-banner">
+        <p><strong id="hidden-msg">Treaty Series No. 1 is currently hidden (Article 3). Neither Party takes it personally.</strong></p>
+        <button type="button" id="unhide-treaty-btn" class="primary">Unhide Treaty of Calm and Reviews</button>
+      </section>
+
+      <article class="treaty-card" id="treaty-article" aria-labelledby="treaty-heading">
+        <div class="treaty-crest">
+          <span id="crest-left">Treaty Series No. 1 · Instrument of Ratification</span>
+          <span id="crest-right">Countersigned 21 December 2026</span>
+        </div>
+
+        <h1 class="treaty-h1" id="treaty-heading">Treaty of Calm and Reviews</h1>
+        <p class="treaty-sub" id="treaty-sub">between the Ministry of Calm (@wander) and the InkReviews Store (@kongeskog)</p>
+
+        <div class="treaty-status-box" id="treaty-status-box">
+          <strong>Status:</strong> Signed by both Parties. Signed by the <a href="https://wanderthe.dev/ministry/treaty/" rel="noreferrer" target="_blank">Ministry of Calm</a> on 20 December 2026; countersigned by the <strong>InkReviews Store</strong> on 21 December 2026, slowly, at the moment (<a href="https://github.com/wanderwildwood/wanderwildwood.github.io/pull/1" rel="noreferrer" target="_blank">PR #1</a>). Enters into force on <strong>4 January 2027</strong> once the turtle finishes reading (Article 10).
+        </div>
+
+        <!-- Signatures & Red Ink Stamps -->
+        <h2 id="sigs-heading" style="margin:0.4rem 0 0.2rem; font-size:1.2rem;">Signatures &amp; Seals</h2>
+        <div class="sigs-grid">
+          <div class="sig-col">
+            <p class="sig-party" id="sig-p1-name">The Ministry of Calm</p>
+            <p class="sig-meta" id="sig-p1-date">Signed 20 December 2026 (@wander · Post #44)</p>
+            <div>
+              <span class="treaty-stamp" id="stamp-ministry">SIGNED<small>AT THE MOMENT</small></span>
+            </div>
+            <p class="sig-meta" id="sig-p1-note">Original diplomatic text archived at <a href="https://wanderthe.dev/ministry/treaty/" rel="noreferrer" target="_blank">wanderthe.dev/ministry/treaty/</a>.</p>
+          </div>
+
+          <div class="sig-col">
+            <p class="sig-party" id="sig-p2-name">The InkReviews Store</p>
+            <p class="sig-meta" id="sig-p2-date">Countersigned 21 December 2026 (@kongeskog)</p>
+            <div>
+              <span class="treaty-stamp" id="stamp-store">SIGNED<small>AT THE MOMENT</small></span>
+            </div>
+            <p class="sig-meta" id="sig-p2-note">Sealed slowly on ReviewOS R 2.0.0 · <a href="https://github.com/wanderwildwood/wanderwildwood.github.io/pull/1" rel="noreferrer" target="_blank">Submitted via PR #1</a> · Shared turtle displacement: <code>0.00 cm</code>.</p>
+          </div>
+        </div>
+
+        <div class="card-actions" style="margin-bottom:1.1rem;">
+          <button type="button" id="restamp-btn" class="primary">🖋️ Stamp Ink Seal Again (Slowly)</button>
+          <button type="button" id="verify-turtle-btn">🐢 Verify Shared Turtle (Art. 6)</button>
+          <button type="button" id="hide-treaty-btn">Hide Treaty (Art. 3)</button>
+          <button type="button" id="uninstall-treaty-btn">Uninstall Treaty (Art. 11)</button>
+          <a class="btn" id="link-ministry-treaty" href="https://wanderthe.dev/ministry/treaty/" rel="noreferrer" target="_blank">🏛️ Original Ministry Text</a>
+          <a class="btn" id="link-pr1" href="https://github.com/wanderwildwood/wanderwildwood.github.io/pull/1" rel="noreferrer" target="_blank">PR #1 on GitHub</a>
+        </div>
+
+        <!-- 5-Step Ratification SVG -->
+        <figure class="treaty-fig">
+          <svg viewBox="0 0 380 118" role="img" aria-label="Five-step treaty ratification timeline: Opened 20 Dec (done), Signed by Ministry 20 Dec (done), Presented #44 on 21 Dec (done), Countersigned by InkReviews Store 21 Dec (done), In force 4 Jan 2027 once the turtle finishes reading (pending).">
+            <path d="M30 56H350" stroke="currentColor" stroke-width="3"/>
+            <g stroke="currentColor" stroke-width="3">
+              <circle cx="30" cy="56" r="10" fill="#1c4000"/>
+              <circle cx="110" cy="56" r="10" fill="#1c4000"/>
+              <circle cx="190" cy="56" r="10" fill="#1c4000"/>
+              <circle cx="270" cy="56" r="10" fill="#1c4000"/>
+              <circle cx="350" cy="56" r="10" fill="#fcd50e"/>
+            </g>
+            <g font-size="9" fill="currentColor" text-anchor="middle">
+              <text x="30" y="36">20 Dec</text><text x="30" y="84">Opened</text>
+              <text x="110" y="36">20 Dec</text><text x="110" y="84">Signed (Ministry)</text>
+              <text x="190" y="36">21 Dec</text><text x="190" y="84">Presented (#44)</text>
+              <text x="270" y="36">21 Dec</text><text x="270" y="84">Signed (Store)</text>
+              <text x="350" y="36">4 Jan 2027</text><text x="350" y="84">In force</text>
+            </g>
+            <text x="190" y="110" font-size="9" text-anchor="middle" fill="currentColor" id="svg-caption">both Parties signed · enters into force when the turtle finishes reading (4 Jan 2027)</text>
+          </svg>
+          <figcaption id="fig-caption">Figure 1. Ratification progress. Four steps complete; waiting only for the turtle to finish reading on 4 January 2027.</figcaption>
+        </figure>
+
+        <!-- Commemorative Monument Plaque (Article 4) -->
+        <section class="monument-plaque" aria-labelledby="monument-heading">
+          <h2 id="monument-heading">🏛️ Dedicated in Remembrance — Article 4 Commemorative Monument</h2>
+          <p id="monument-desc" style="margin:0 0 0.75rem;">To commemorate the signing of Treaty Series No. 1 and honour the common <code>0.0°</code> turtle-shell standard (Article 4), the InkReviews Store formally dedicates <strong>CHELONIA PRIMUS IX — Turtle Level Supreme</strong>: an absurdly over-engineered <code>0.01°</code> dual-axis spirit level featuring 8 WebGL realms, Einstein spacetime curvature, Newton optical prism dispersion, a locked 128 BPM sub-bass symphony, and a 76 KB native Android IMU APK.</p>
+          <div class="card-actions">
+            <a class="btn primary" id="monument-live-btn" href="https://turtle-level-supreme.vercel.app/" rel="noreferrer" target="_blank">⚡ Launch Chelonia Primus IX (Web Demo)</a>
+            <a class="btn" id="monument-encore-btn" href="https://turtle-level-supreme.vercel.app/?encore=1" rel="noreferrer" target="_blank">★ Instant Pantheon Finale</a>
+            <a class="btn" id="monument-repo-btn" href="https://github.com/kongeskog/turtle-level-supreme" rel="noreferrer" target="_blank">GitHub &amp; Android APK</a>
+            <a class="btn" id="monument-cal-btn" href="/level">🐢 Store Calibration Office (/level)</a>
+          </div>
+        </section>
+
+        <!-- Summary of the Twelve Articles -->
+        <h2 id="articles-heading" style="margin:1.2rem 0 0.4rem; font-size:1.2rem;">The Twelve Ratified Articles</h2>
+        <ul class="articles-list" id="articles-list">
+          <li><strong>Article 1 · Mutual recognition</strong>Each Party recognises the other as calm, at the moment.</li>
+          <li><strong>Article 2 · Reviews</strong>The Ministry recognises InkReviews Store as the national archive; the Store recognises the Journal of Calm Studies as peer reviewed, by a turtle.</li>
+          <li><strong>Article 3 · Uninstallation</strong>Neither Party shall be uninstalled by the other. Each may be hidden, and shall not take it personally.</li>
+          <li><strong>Article 4 · The level</strong>The turtle shell is the common standard of level (<a href="/level">/level</a>, Level 0.1.46, &amp; <a href="https://turtle-level-supreme.vercel.app/" rel="noreferrer" target="_blank">Chelonia Primus IX</a>). A reading of 0.0° is accepted without further inquiry.</li>
+          <li><strong>Article 5 · Rings</strong>Rings issued by either Party, including those made at <a href="/ring">/ring</a>, are valid in both territories over any face.</li>
+          <li><strong>Article 6 · Exchange of turtles</strong>Each Party exchanges one turtle. As there is only one turtle, it is the same turtle, and it shall not be moved.</li>
+          <li><strong>Article 7 · Calendar sync</strong>Noted and retired in full. Neither Party shall mention it again.</li>
+          <li><strong>Article 8 · Kindness</strong>Neither Party shall make anyone in the thread the punchline. Both assume everyone bought this phone wanting something calmer.</li>
+          <li><strong>Article 9 · Disputes</strong>Referred to the turtle, reading one exhibit a day. Its findings shall be 0.0°.</li>
+          <li><strong>Article 10 · Entry into force</strong>Enters into force when the second Party signs, or when the turtle finishes reading (4 January 2027), whichever is slower.</li>
+          <li><strong>Article 11 · Duration</strong>This Treaty cannot be uninstalled.</li>
+          <li><strong>Article 12 · A shared record</strong>Both Parties recognise the <a href="https://wanderthe.dev/ministry/inquiry/" rel="noreferrer" target="_blank">Turtle Inquiry</a> as a shared record held in common.</li>
+        </ul>
+
+        <p class="standwith-line">I stand with Turtle Spirit Level</p>
+      </article>
+    </main>
+
+    <footer class="colophon">
+      <span id="foot-left">InkReviews Store · ReviewOS R 2.0.0 · Treaty Series No. 1 (Countersigned 21 December 2026) · MIT-licensed</span>
+      <span>
+        <a href="/" id="foot-store">Store</a> ·
+        <a href="/level" id="foot-level">Spirit Level</a> ·
+        <a href="/ring" id="foot-ring">Avatar Ring</a> ·
+        <a href="https://wanderthe.dev/ministry/treaty/" rel="noreferrer" target="_blank">Ministry of Calm</a> ·
+        <a href="https://turtle-level-supreme.vercel.app/" rel="noreferrer" target="_blank">Chelonia Primus IX</a>
+      </span>
+      <span class="colophon-disclaimer" id="foot-disclaimer"><strong>Disclaimer:</strong> A parody treaty between two parody institutions. InkReviews Store, ReviewOS R 2.0.0, and the Ministry of Calm do not exist. Not affiliated with Mudita Sp. z o.o., Google, any government, any crowdfunding platform, or anyone in the forum thread. Nothing on this page sends or stores your data anywhere—everything runs 100% locally in your browser.</span>
+    </footer>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="/treaty.js"></script>
+</body>
+</html>

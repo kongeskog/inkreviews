@@ -199,6 +199,7 @@
       parodyPill: "Unofficial parody · not affiliated with Mudita or Google",
       navLevel: "🐢 Spirit Level",
       navRing: "◎ Avatar Ring",
+      navTreaty: "📜 Treaty",
       langBtn: "PL · Polski",
       bat: "BAT 94% (6 DAYS LEFT)",
       sigOn: "4G · ZERO GMS",
@@ -346,6 +347,7 @@
       parodyPill: "Nieoficjalna parodia · bez powiązań z Mudita ani Google",
       navLevel: "🐢 Poziomica",
       navRing: "◎ Ramka Awatara",
+      navTreaty: "📜 Traktat",
       langBtn: "EN · English",
       bat: "BAT 94% (6 DNI PRACY)",
       sigOn: "4G · ZERO GMS",
@@ -2812,6 +2814,7 @@
     $("parody-pill").textContent = t.parodyPill;
     $("nav-level-link").textContent = t.navLevel;
     $("nav-ring-link").textContent = t.navRing;
+    $("nav-treaty-link").textContent = t.navTreaty;
     $("lang-btn").textContent = t.langBtn;
     $("os-battery").textContent = t.bat;
     $("os-signal").textContent = state.offline ? t.sigOff : t.sigOn;
@@ -4277,9 +4280,10 @@
         <div>• <strong>${pl ? "Pomnik Pamiątkowy (Art. 4):" : "Commemorative Monument (Art. 4):"}</strong> ${pl ? "<strong>Chelonia Primus IX — Turtle Level Supreme</strong> (Web + APK Android) oficjalnie dedykowany na pamiątkę Traktatu Spokoju i Recenzji." : "<strong>Chelonia Primus IX — Turtle Level Supreme</strong> (Web + Android APK) formally dedicated in remembrance of the Treaty of Calm and Reviews."}</div>
       </div>
       <div class="card-actions">
-        <button type="button" id="p44-stamp-btn" class="primary">${pl ? "🖋️ Przybij pieczęć ratyfikacyjną (Powoli)" : "🖋️ Stamp Diplomatic Seal (Slowly)"}</button>
+        <a class="btn primary" href="/treaty">${pl ? "📜 Otwórz Stronę Traktatu (/treaty)" : "📜 Open Treaty Page (/treaty)"}</a>
+        <button type="button" id="p44-stamp-btn">${pl ? "🖋️ Przybij pieczęć (Powoli)" : "🖋️ Stamp Seal (Slowly)"}</button>
         <button type="button" id="p44-turtle-btn">${pl ? "🐢 Zweryfikuj żółwia (Art. 6)" : "🐢 Verify Unmoved Turtle (Art. 6)"}</button>
-        <a class="btn" href="${app.url}" rel="noreferrer" target="_blank">${pl ? "📜 Pełny tekst traktatu (wanderthe.dev)" : "📜 Full Treaty Text (wanderthe.dev)"}</a>
+        <a class="btn" href="${app.url}" rel="noreferrer" target="_blank">${pl ? "🏛️ Tekst Ministerstwa (wanderthe.dev)" : "🏛️ Ministry Text (wanderthe.dev)"}</a>
         <a class="btn" href="https://turtle-level-supreme.vercel.app/" rel="noreferrer" target="_blank">${pl ? "⚡ Pomnik Traktatu: Chelonia Primus IX" : "⚡ Treaty Monument: Chelonia Primus IX"}</a>
       </div>
     `, () => {
